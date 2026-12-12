@@ -1,0 +1,30 @@
+C++ CappStone #3 Project Requirements:
+1. Class Hierarchy Design
+    You'll design a comprehensive class hierarchy for a 
+    library management system including:
+
+    Library Items:
+        Base class: LibraryItem (Item)
+        Derived classes: Book, Magazine, DVD, etc.
+        Each with appropriate attributes and behaviors
+
+    Library Users:
+        Base class: LibraryPatron
+        Different types of patrons (Student, Senior, Adult) with varying borrowing privileges
+        User authentication and profile management
+
+    Library Transactions:
+        Classes to handle checkouts, returns, reservations, etc.
+        Transaction history and reporting
+
+
+2. Implementation Requirements
+Your implementation must demonstrate:
+    - Inheritance and Polymorphism: Create a well-designed class hierarchy with virtual functions
+    - Encapsulation: Protect data with appropriate access modifiers and getters/setters
+    - Memory Management: Use smart pointers (std::unique_ptr, std::shared_ptr) and RAII principles
+    - Error Handling: Implement a custom exception hierarchy and proper error recovery
+    - Unit Testing: Create comprehensive tests for key components
+    - GenAI Integration: Use a GenAI tool to review your code and apply improvements
+    
+    
