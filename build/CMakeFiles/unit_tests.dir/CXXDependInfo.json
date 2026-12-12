@@ -1,0 +1,57 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "",
+	"cxx-modules" : 
+	{
+		"CMakeFiles/unit_tests.dir/module1.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"compile-features" : 
+			[
+				"cxx_std_17"
+			],
+			"compile-options" : [],
+			"definitions" : 
+			[
+				"GTEST_LINKED_AS_SHARED_LIBRARY=1"
+			],
+			"destination" : null,
+			"include-directories" : 
+			[
+				"/usr/include"
+			],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "",
+			"source" : "/home/badblob/coding/cppdev/cppCapstone3/module1.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		}
+	},
+	"database-info" : null,
+	"dir-cur-bld" : "/home/badblob/coding/cppdev/cppCapstone3/build",
+	"dir-cur-src" : "/home/badblob/coding/cppdev/cppCapstone3",
+	"dir-top-bld" : "/home/badblob/coding/cppdev/cppCapstone3/build",
+	"dir-top-src" : "/home/badblob/coding/cppdev/cppCapstone3",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir",
+	"sources" : 
+	{
+		"CMakeFiles/unit_tests.dir/module1_impl.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/badblob/coding/cppdev/cppCapstone3/module1_impl.cpp"
+		},
+		"CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+		}
+	}
+}

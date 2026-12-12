@@ -1,0 +1,8 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/myapp.dir/main.cpp.o: dyndep | CMakeFiles/myapp.dir/module1.gcm
+
+build CMakeFiles/myapp.dir/module1_impl.cpp.o: dyndep | CMakeFiles/myapp.dir/module1.gcm
+
+build CMakeFiles/myapp.dir/module1.cppm.o | CMakeFiles/myapp.dir/module1.gcm: dyndep
+  restat = 1
+

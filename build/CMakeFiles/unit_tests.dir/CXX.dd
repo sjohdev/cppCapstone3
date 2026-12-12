@@ -1,0 +1,8 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o: dyndep | CMakeFiles/unit_tests.dir/module1.gcm
+
+build CMakeFiles/unit_tests.dir/module1_impl.cpp.o: dyndep | CMakeFiles/unit_tests.dir/module1.gcm
+
+build CMakeFiles/unit_tests.dir/module1.cppm.o | CMakeFiles/unit_tests.dir/module1.gcm: dyndep
+  restat = 1
+

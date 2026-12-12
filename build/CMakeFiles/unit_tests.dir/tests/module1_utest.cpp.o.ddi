@@ -1,0 +1,14 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o",
+"requires": [
+{
+"logical-name": "module1"
+}
+]
+}
+],
+"version": 0,
+"revision": 0
+}

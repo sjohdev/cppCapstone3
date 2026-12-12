@@ -1,0 +1,19 @@
+{
+	"modules" : 
+	{
+		"module1" : 
+		{
+			"bmi" : "/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.gcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"module1" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/unit_tests.dir/module1.gcm"
+		}
+	},
+	"usages" : {}
+}

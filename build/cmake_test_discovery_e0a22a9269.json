@@ -1,0 +1,17 @@
+{
+  "tests": 1,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "TestSuiteName",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "TestName",
+          "file": "\/home\/badblob\/coding\/cppdev\/cppCapstone3\/tests\/module1_utest.cpp",
+          "line": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/myapp.dir/main.cpp.o",
+"requires": [
+{
+"logical-name": "module1"
+}
+]
+}
+],
+"version": 0,
+"revision": 0
+}
