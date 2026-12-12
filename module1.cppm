@@ -47,7 +47,7 @@ public:
     int getYear() const { return year; }
 };
 
-
+//class Book
 export class Book : public Item {
 private:
     string author;
