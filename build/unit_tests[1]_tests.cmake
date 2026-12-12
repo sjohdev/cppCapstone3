@@ -1,3 +1,5 @@
-add_test([=[TestSuiteName.TestName]=]  /home/badblob/coding/cppdev/cppCapstone3/build/unit_tests [==[--gtest_filter=TestSuiteName.TestName]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[TestSuiteName.TestName]=]  PROPERTIES DEF_SOURCE_LINE /home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp:5 WORKING_DIRECTORY /home/badblob/coding/cppdev/cppCapstone3/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-set(  unit_tests_TESTS TestSuiteName.TestName)
+add_test([=[LibManagerTests.BookTests]=]  /home/badblob/coding/cppdev/cppCapstone3/build/unit_tests [==[--gtest_filter=LibManagerTests.BookTests]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[LibManagerTests.BookTests]=]  PROPERTIES DEF_SOURCE_LINE /home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp:7 WORKING_DIRECTORY /home/badblob/coding/cppdev/cppCapstone3/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[LibManagerTests.ManagerTests]=]  /home/badblob/coding/cppdev/cppCapstone3/build/unit_tests [==[--gtest_filter=LibManagerTests.ManagerTests]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[LibManagerTests.ManagerTests]=]  PROPERTIES DEF_SOURCE_LINE /home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp:33 WORKING_DIRECTORY /home/badblob/coding/cppdev/cppCapstone3/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  unit_tests_TESTS LibManagerTests.BookTests LibManagerTests.ManagerTests)

@@ -1,8 +1,7 @@
 #include <iostream>
 
-import module1;
+import LibItems;
 
 int main() {
-    Helpers::fun1();
     return 0;
 }

@@ -1,18 +1,18 @@
 {
 	"modules" : 
 	{
-		"module1" : 
+		"LibItems" : 
 		{
-			"bmi" : "/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.gcm",
+			"bmi" : "/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/LibItems.gcm",
 			"is-private" : false
 		}
 	},
 	"references" : 
 	{
-		"module1" : 
+		"LibItems" : 
 		{
 			"lookup-method" : "by-name",
-			"path" : "CMakeFiles/unit_tests.dir/module1.gcm"
+			"path" : "CMakeFiles/unit_tests.dir/LibItems.gcm"
 		}
 	},
 	"usages" : {}

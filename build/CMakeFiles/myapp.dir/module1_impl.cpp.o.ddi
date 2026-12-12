@@ -4,7 +4,7 @@
 "primary-output": "CMakeFiles/myapp.dir/module1_impl.cpp.o",
 "requires": [
 {
-"logical-name": "module1"
+"logical-name": "LibItems"
 }
 ]
 }

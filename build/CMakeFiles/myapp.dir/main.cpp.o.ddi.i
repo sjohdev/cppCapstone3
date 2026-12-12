@@ -44969,9 +44969,8 @@ namespace std __attribute__ ((__visibility__ ("default")))
 
 
 # 3 "/home/badblob/coding/cppdev/cppCapstone3/main.cpp"
-import module1;
+import LibItems;
 
 int main() {
-    Helpers::fun1();
     return 0;
 }

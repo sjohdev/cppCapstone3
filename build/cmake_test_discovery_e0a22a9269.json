@@ -1,15 +1,20 @@
 {
-  "tests": 1,
+  "tests": 2,
   "name": "AllTests",
   "testsuites": [
     {
-      "name": "TestSuiteName",
-      "tests": 1,
+      "name": "LibManagerTests",
+      "tests": 2,
       "testsuite": [
         {
-          "name": "TestName",
+          "name": "BookTests",
           "file": "\/home\/badblob\/coding\/cppdev\/cppCapstone3\/tests\/module1_utest.cpp",
-          "line": 5
+          "line": 7
+        },
+        {
+          "name": "ManagerTests",
+          "file": "\/home\/badblob\/coding\/cppdev\/cppCapstone3\/tests\/module1_utest.cpp",
+          "line": 33
         }
       ]
     }
