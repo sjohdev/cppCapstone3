@@ -1,10 +1,10 @@
 {
-  "tests": 2,
+  "tests": 3,
   "name": "AllTests",
   "testsuites": [
     {
       "name": "LibManagerTests",
-      "tests": 2,
+      "tests": 3,
       "testsuite": [
         {
           "name": "BookTests",
@@ -12,9 +12,14 @@
           "line": 7
         },
         {
+          "name": "MagTests",
+          "file": "\/home\/badblob\/coding\/cppdev\/cppCapstone3\/tests\/module1_utest.cpp",
+          "line": 32
+        },
+        {
           "name": "ManagerTests",
           "file": "\/home\/badblob\/coding\/cppdev\/cppCapstone3\/tests\/module1_utest.cpp",
-          "line": 33
+          "line": 52
         }
       ]
     }

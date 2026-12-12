@@ -29,6 +29,25 @@ TEST(LibManagerTests, BookTests) {
     EXPECT_TRUE(book.getPages() == pages);
 }
 
+TEST(LibManagerTests, MagTests) {
+
+    // Create object: Book
+    std::string title = "Spiderman the 3rd one";
+    std::string id = "X01";
+    int year = 1990;
+    int issueNr = 1;
+    std::string month = "November";
+    Magazine mag(title, id, year, month, issueNr); 
+    
+    // Test 1: getType
+    EXPECT_TRUE(mag.getType() == "Magazine");
+    
+    // Test 2: 
+    std::string infoStr = "Magazine: " + month;
+    EXPECT_TRUE(mag.getDisplayInfo() == infoStr);
+    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+    
+}
 
 TEST(LibManagerTests, ManagerTests) {
       

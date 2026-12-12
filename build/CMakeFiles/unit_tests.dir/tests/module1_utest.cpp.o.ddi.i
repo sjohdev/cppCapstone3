@@ -102193,82 +102193,217 @@ LibManagerTests_BookTests_Test
 }
 
 
-
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 static_assert(sizeof(
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
 "LibManagerTests"
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 ) > 1, "test_suite_name must not be empty"); static_assert(sizeof(
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-"ManagerTests"
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+"MagTests"
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 ) > 1, "test_name must not be empty"); class 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 : public ::testing::Test { public: 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 () = default; ~
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 () override = default; 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 (const 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 &) = delete; 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 & operator=( const 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 &) = delete; 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 (
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 &&) noexcept = delete; 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 & operator=( 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test 
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 &&) noexcept = delete; private: void TestBody() override; [[maybe_unused]] static ::testing::TestInfo* const test_info_; }; ::testing::TestInfo* const 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 ::test_info_ = ::testing::internal::MakeAndRegisterTestInfo( 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
 "LibManagerTests"
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 , 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-"ManagerTests"
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-, nullptr, nullptr, ::testing::internal::CodeLocation("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 33), (::testing::internal::GetTestTypeId()), ::testing::internal::SuiteApiResolver< ::testing::Test>::GetSetUpCaseOrSuite("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 33), ::testing::internal::SuiteApiResolver< ::testing::Test>::GetTearDownCaseOrSuite("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 33), new ::testing::internal::TestFactoryImpl<
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+"MagTests"
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+, nullptr, nullptr, ::testing::internal::CodeLocation("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 32), (::testing::internal::GetTestTypeId()), ::testing::internal::SuiteApiResolver< ::testing::Test>::GetSetUpCaseOrSuite("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 32), ::testing::internal::SuiteApiResolver< ::testing::Test>::GetTearDownCaseOrSuite("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 32), new ::testing::internal::TestFactoryImpl<
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 >); void 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
-LibManagerTests_ManagerTests_Test
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_MagTests_Test
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
 ::TestBody() 
-# 33 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 32 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+                               {
+
+
+    std::string title = "Spiderman the 3rd one";
+    std::string id = "X01";
+    int year = 1990;
+    int issueNr = 1;
+    std::string month = "November";
+    Magazine mag(title, id, year, month, issueNr);
+
+
+    
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar_ = ::testing::AssertionResult(
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+   mag.getType() == "Magazine"
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   )) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 43, ::testing::internal::GetBoolAssertionFailureMessage( gtest_ar_, 
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+   "mag.getType() == \"Magazine\""
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   , 
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+   "false"
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   , 
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+   "true"
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ) .c_str()) = ::testing::Message()
+# 43 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+                                           ;
+
+
+    std::string infoStr = "Magazine: " + month;
+    
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar_ = ::testing::AssertionResult(
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+   mag.getDisplayInfo() == infoStr
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   )) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 47, ::testing::internal::GetBoolAssertionFailureMessage( gtest_ar_, 
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+   "mag.getDisplayInfo() == infoStr"
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   , 
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+   "false"
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   , 
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+   "true"
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ) .c_str()) = ::testing::Message()
+# 47 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+                                               ;
+    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+
+}
+
+
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+static_assert(sizeof(
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+"LibManagerTests"
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+) > 1, "test_suite_name must not be empty"); static_assert(sizeof(
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+"ManagerTests"
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+) > 1, "test_name must not be empty"); class 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+: public ::testing::Test { public: 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+() = default; ~
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+() override = default; 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+(const 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+&) = delete; 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+& operator=( const 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+&) = delete; 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+(
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+&&) noexcept = delete; 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+& operator=( 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+&&) noexcept = delete; private: void TestBody() override; [[maybe_unused]] static ::testing::TestInfo* const test_info_; }; ::testing::TestInfo* const 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+::test_info_ = ::testing::internal::MakeAndRegisterTestInfo( 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+"LibManagerTests"
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+, 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+"ManagerTests"
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+, nullptr, nullptr, ::testing::internal::CodeLocation("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 52), (::testing::internal::GetTestTypeId()), ::testing::internal::SuiteApiResolver< ::testing::Test>::GetSetUpCaseOrSuite("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 52), ::testing::internal::SuiteApiResolver< ::testing::Test>::GetTearDownCaseOrSuite("/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 52), new ::testing::internal::TestFactoryImpl<
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+>); void 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+LibManagerTests_ManagerTests_Test
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+::TestBody() 
+# 52 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                    {
 
 
@@ -102300,365 +102435,365 @@ LibManagerTests_ManagerTests_Test
     size_t nbrOfBooks = 2;
     size_t checkedOut = 0;
     
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getTotalItems()"
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "nbrOfBooks"
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getTotalItems()
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    nbrOfBooks
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 63, gtest_ar.failure_message()) = ::testing::Message()
-# 63 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 82, gtest_ar.failure_message()) = ::testing::Message()
+# 82 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                 ;
     
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getAvailableCount()"
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "nbrOfBooks"
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getAvailableCount()
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    nbrOfBooks
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 64, gtest_ar.failure_message()) = ::testing::Message()
-# 64 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 83, gtest_ar.failure_message()) = ::testing::Message()
+# 83 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                     ;
     
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getCheckedOutCount()"
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "checkedOut"
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getCheckedOutCount()
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    checkedOut
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 65, gtest_ar.failure_message()) = ::testing::Message()
-# 65 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 84, gtest_ar.failure_message()) = ::testing::Message()
+# 84 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                      ;
 
 
     Item* itemPtr = libMan.findItemById(id);
     
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "itemPtr->getId()"
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "id"
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    itemPtr->getId()
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    id
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 69, gtest_ar.failure_message()) = ::testing::Message()
-# 69 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 88, gtest_ar.failure_message()) = ::testing::Message()
+# 88 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                   ;
 
     itemPtr = libMan.findItemById("C01");
     
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "itemPtr"
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "nullptr"
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    itemPtr
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    nullptr
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 72, gtest_ar.failure_message()) = ::testing::Message()
-# 72 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 91, gtest_ar.failure_message()) = ::testing::Message()
+# 91 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                               ;
 
     size_t numItems = 1;
     std::vector<Item*> items = libMan.findItemsByTitle("2nd");
     
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "items.size()"
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "numItems"
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    items.size()
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    numItems
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 76, gtest_ar.failure_message()) = ::testing::Message()
-# 76 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 95, gtest_ar.failure_message()) = ::testing::Message()
+# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                     ;
     std::cout << "Found: " << numItems << " items." << std::endl;
 
     numItems = 2;
     std::vector<Item*> items2 = libMan.findItemsByTitle("Title");
     
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "items2.size()"
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "numItems"
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    items2.size()
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    numItems
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 81, gtest_ar.failure_message()) = ::testing::Message()
-# 81 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 100, gtest_ar.failure_message()) = ::testing::Message()
+# 100 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                      ;
     std::cout << "Found: " << numItems << " items." << std::endl;
 
     numItems = 0;
     std::vector<Item*> items3 = libMan.findItemsByTitle("Lord of The Rings");
     
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "items3.size()"
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "numItems"
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    items3.size()
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    numItems
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 86, gtest_ar.failure_message()) = ::testing::Message()
-# 86 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 105, gtest_ar.failure_message()) = ::testing::Message()
+# 105 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                      ;
     std::cout << "Found: " << numItems << " items." << std::endl;
 
     
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar_ = ::testing::AssertionResult(
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.checkoutItem(id2)
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   )) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 89, ::testing::internal::GetBoolAssertionFailureMessage( gtest_ar_, 
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   )) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 108, ::testing::internal::GetBoolAssertionFailureMessage( gtest_ar_, 
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.checkoutItem(id2)"
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "false"
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "true"
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    ) .c_str()) = ::testing::Message()
-# 89 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 108 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                         ;
     nbrOfBooks = 2;
     checkedOut = 1;
     size_t numAvailable = 1;
     
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getTotalItems()"
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "nbrOfBooks"
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getTotalItems()
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    nbrOfBooks
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 93, gtest_ar.failure_message()) = ::testing::Message()
-# 93 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 112, gtest_ar.failure_message()) = ::testing::Message()
+# 112 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                 ;
     
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getAvailableCount()"
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "numAvailable"
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getAvailableCount()
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    numAvailable
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 94, gtest_ar.failure_message()) = ::testing::Message()
-# 94 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 113, gtest_ar.failure_message()) = ::testing::Message()
+# 113 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                       ;
     
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getCheckedOutCount()"
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "checkedOut"
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getCheckedOutCount()
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    checkedOut
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 95, gtest_ar.failure_message()) = ::testing::Message()
-# 95 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 114, gtest_ar.failure_message()) = ::testing::Message()
+# 114 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                      ;
 
     
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar_ = ::testing::AssertionResult(
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.returnItem(id2)
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   )) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 97, ::testing::internal::GetBoolAssertionFailureMessage( gtest_ar_, 
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   )) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 116, ::testing::internal::GetBoolAssertionFailureMessage( gtest_ar_, 
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.returnItem(id2)"
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "false"
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "true"
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    ) .c_str()) = ::testing::Message()
-# 97 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 116 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                       ;
     nbrOfBooks = 2;
     checkedOut = 0;
     numAvailable = 2;
     
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getTotalItems()"
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "nbrOfBooks"
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getTotalItems()
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    nbrOfBooks
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 101, gtest_ar.failure_message()) = ::testing::Message()
-# 101 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 120, gtest_ar.failure_message()) = ::testing::Message()
+# 120 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                 ;
     
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getAvailableCount()"
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "numAvailable"
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getAvailableCount()
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    numAvailable
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 102, gtest_ar.failure_message()) = ::testing::Message()
-# 102 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 121, gtest_ar.failure_message()) = ::testing::Message()
+# 121 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                       ;
     
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    switch (0) case 0: default: if (const ::testing::AssertionResult gtest_ar = (::testing::internal::EqHelper::Compare(
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "libMan.getCheckedOutCount()"
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    "checkedOut"
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    libMan.getCheckedOutCount()
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
    , 
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
    checkedOut
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
-   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 103, gtest_ar.failure_message()) = ::testing::Message()
-# 103 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp" 3
+   ))) ; else ::testing::internal::AssertHelper(::testing::TestPartResult::kNonFatalFailure, "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp", 122, gtest_ar.failure_message()) = ::testing::Message()
+# 122 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
                                                      ;
-# 119 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
+# 138 "/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp"
 }
