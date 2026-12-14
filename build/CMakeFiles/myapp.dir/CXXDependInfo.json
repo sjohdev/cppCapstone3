@@ -10,7 +10,11 @@
 		{
 			"bmi-only" : false,
 			"compile-features" : [],
-			"compile-options" : [],
+			"compile-options" : 
+			[
+				"--coverage",
+				"-O0"
+			],
 			"definitions" : [],
 			"destination" : null,
 			"include-directories" : [],

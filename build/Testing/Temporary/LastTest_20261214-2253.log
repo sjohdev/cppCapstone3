@@ -1,0 +1,126 @@
+Start testing: Dec 14 23:53 CET
+----------------------------------------------------------
+1/4 Testing: LibManagerTests.BookTests
+1/4 Test: LibManagerTests.BookTests
+Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.BookTests" "--gtest_also_run_disabled_tests"
+Directory: /home/badblob/coding/cppdev/cppCapstone3/build
+"LibManagerTests.BookTests" start time: Dec 14 23:53 CET
+Output:
+----------------------------------------------------------
+Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LibManagerTests.BookTests
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LibManagerTests
+[ RUN      ] LibManagerTests.BookTests
+DisplayInfo() output:
+Book: My Book Title
+Author: Aristotle
+[       OK ] LibManagerTests.BookTests (0 ms)
+[----------] 1 test from LibManagerTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LibManagerTests.BookTests" end time: Dec 14 23:53 CET
+"LibManagerTests.BookTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: LibManagerTests.MagTests
+2/4 Test: LibManagerTests.MagTests
+Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.MagTests" "--gtest_also_run_disabled_tests"
+Directory: /home/badblob/coding/cppdev/cppCapstone3/build
+"LibManagerTests.MagTests" start time: Dec 14 23:53 CET
+Output:
+----------------------------------------------------------
+Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LibManagerTests.MagTests
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LibManagerTests
+[ RUN      ] LibManagerTests.MagTests
+DisplayInfo() output:
+Magazine: November
+[       OK ] LibManagerTests.MagTests (0 ms)
+[----------] 1 test from LibManagerTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LibManagerTests.MagTests" end time: Dec 14 23:53 CET
+"LibManagerTests.MagTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: LibManagerTests.dvdTests
+3/4 Test: LibManagerTests.dvdTests
+Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.dvdTests" "--gtest_also_run_disabled_tests"
+Directory: /home/badblob/coding/cppdev/cppCapstone3/build
+"LibManagerTests.dvdTests" start time: Dec 14 23:53 CET
+Output:
+----------------------------------------------------------
+Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LibManagerTests.dvdTests
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LibManagerTests
+[ RUN      ] LibManagerTests.dvdTests
+DisplayInfo() output:
+DVD: Noo, not the goat!
+director: the Spielberg
+rating: MASTERPIECE!
+[       OK ] LibManagerTests.dvdTests (0 ms)
+[----------] 1 test from LibManagerTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LibManagerTests.dvdTests" end time: Dec 14 23:53 CET
+"LibManagerTests.dvdTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: LibManagerTests.ManagerTests
+4/4 Test: LibManagerTests.ManagerTests
+Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.ManagerTests" "--gtest_also_run_disabled_tests"
+Directory: /home/badblob/coding/cppdev/cppCapstone3/build
+"LibManagerTests.ManagerTests" start time: Dec 14 23:53 CET
+Output:
+----------------------------------------------------------
+Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LibManagerTests.ManagerTests
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LibManagerTests
+[ RUN      ] LibManagerTests.ManagerTests
+No item with id 'C01' found in Library!
+Found: 1 items.
+Found: 2 items.
+No item with title 'Lord of The Rings' found in Library!
+Found: 0 items.
+No checkedOut items
+[       OK ] LibManagerTests.ManagerTests (0 ms)
+[----------] 1 test from LibManagerTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LibManagerTests.ManagerTests" end time: Dec 14 23:53 CET
+"LibManagerTests.ManagerTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 14 23:53 CET

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Linux-c++"
+	BuildStamp="20261214-2253-Experimental"
+	Name="lv426"
+	Generator="ctest-4.3.0"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="16.2.1"
+	OSName="Linux"
+	Hostname="lv426"
+	OSRelease="7.3.8-200.fc44.x86_64"
+	OSVersion="#1 SMP PREEMPT_DYNAMIC Sun Dec  6 18:00:04 UTC 2026"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="58"
+	ModelName="Intel(R) Core(TM) i7-3517U CPU @ 1.90GHz"
+	ProcessorCacheSize="4096"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="2"
+	TotalVirtualMemory="3783"
+	TotalPhysicalMemory="3784"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="2793.787109"
+	>
+	<Testing>
+		<StartDateTime>Dec 14 23:53 CET</StartDateTime>
+		<StartTestTime>1797288814</StartTestTime>
+		<TestList>
+			<Test>./LibManagerTests.BookTests</Test>
+			<Test>./LibManagerTests.MagTests</Test>
+			<Test>./LibManagerTests.dvdTests</Test>
+			<Test>./LibManagerTests.ManagerTests</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>LibManagerTests.BookTests</Name>
+			<Path>.</Path>
+			<FullName>./LibManagerTests.BookTests</FullName>
+			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.BookTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<StartTestTime>1797288814.649097</StartTestTime>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.006951</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.BookTests" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNUMGKwjAQvecr5tgemuppoeBB6SKy6i5VT0WWqLEbNs2UZLKLf7+kEVFhxTk93nsz83iVN0aZBlqhTJLC0WIL+c4rfTgoG0E+2czmZd6QdJQN+fCFD7IoNIiNllf8FZM7u487n+E23+/ZEkkWMO0tsJaO4Kg0SQsjmKvdQhjRSBt4xyeI3z1i9egyW6jOaYdA/XpIe8bOK5Kc1dlltjDVuBM66tL8KIumlYbAScp8d2e+vnkXh9VQbZbQz/ZB1lK5TovTzBwxSQE9dZ4KFvQCFicIANaKtGRjT19oCxhb5QgDU8fz8P726AUkA2hd+nTy6AdCEjplz7VDUtjsgL/mtvv/OgcrDL/9UwN8jFer1zLUFb2c/QGhlMcn====</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<Test Status="passed">
+			<Name>LibManagerTests.MagTests</Name>
+			<Path>.</Path>
+			<FullName>./LibManagerTests.MagTests</FullName>
+			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.MagTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<StartTestTime>1797288814.656666</StartTestTime>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.003575</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.MagTests" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNUEFqwzAQvOsVe4wPlpNTwZBDi0sITdLiNCdjimyvhUCWgrROaV9fbIXgBFIyp2F3dnaYvDdGGQmdUGYWQetsB0nVK900ygWSvBzWmyyRhJ7iBV888XkcFtJaqXEyn0wS7+pw8zV487pmO0uYwmqUwCd6glZpQgdL2KhqK4yQ6Ia551shR8KK5QUl5OewC6Dxegh75r5XhJwV8QUlrLSthA57NCflrOnQEHikuD/eiKeeN2lYAflhByPK+1Ez5Y9a/KxNa2cR2J6OPaVsK6T4VQZT2NkTdhU6VgQreH/7xw5mc+h89HDIoAeyJHTEHiuCULi4sd/muuZ79YIThl//KQA+nvf712xoJmg5+wPhnL+D====</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<Test Status="passed">
+			<Name>LibManagerTests.dvdTests</Name>
+			<Path>.</Path>
+			<FullName>./LibManagerTests.dvdTests</FullName>
+			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.dvdTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<StartTestTime>1797288814.660629</StartTestTime>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.003150</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.dvdTests" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNUcFqwkAQve9XjDcDTaKnQsCDbYJI1UqivQQpm2TcLmx2w+7E0r8vSURUaPGdhjdvZt7MpK3WUguoudRjD47W1BAWrVRVJe0QhC/75SoOBaEjfxpMn4OJPySEMULhFX/FhM6WQ81n1zsoS7YxhBEsegns0BEcpSK0MIOVLNZcc4G2411Qnao+YPnsggOkZ7NToL66M3uOXSsJA5b7FxxgoUzB1ZBHfZLW6Bo1gUPy2+ZOfN3zzg3LId1voMfhb6uxdI3iP0t9NGMPTEtNSxGLP+IINsY8gTYE9IUgDKcRq6TFkoyNei5rJKoCrWCWk9QigvU82yXpdpm8JiOWD8Ph/e0fAzCeQO28h9ca9ECGuPLYY6cj5NavzLe+fcxfDwHLdXA7JwfYzrMsibtbDtqA/QLMnM+C====</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<Test Status="passed">
+			<Name>LibManagerTests.ManagerTests</Name>
+			<Path>.</Path>
+			<FullName>./LibManagerTests.ManagerTests</FullName>
+			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.ManagerTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<StartTestTime>1797288814.664123</StartTestTime>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.003295</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.ManagerTests" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNUcFOwkAQve9XPE/AodvWiwkJBxUlRgRT4NQQs7TbsrHdNbtTiX9v2gIpJCJzmnnz5u2bnajSWukcpVC6P0BmTQl/U6kiTZVtE/9h9TId+zlJR17IwzseeG0jNyYvZAfvIL6zSTvzUWvzJGEzQ3KISUPBUjpCpgqSFiNM1eZNaJFLW+OOdwsWj46xRrQ3HIIahdrwPneVIslZ7B1jjUlhNqJo+1J/K2t0KTXBSfKqrzNyV/PMEYsRrWZoYn3Z7sxAkSyxU7SFStF7DMIeMlPpFErXs1bYnxv2XCNDhA3b8UN9e6hPdEhRIdGbGpvCZFhuJSKlc3dBOOgIJVuZfMp0XlELsrhdBfPXf9ZBP0DpBld/VMsHGRLFgF13DJLCeqnZ6dNT/3ViWKH56Tsx8H6/WDyN6+u0XM5+AWzh7Bk=</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Dec 14 23:53 CET</EndDateTime>
+		<EndTestTime>1797288814</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

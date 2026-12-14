@@ -1,0 +1,243 @@
+        -:    0:Source:/home/badblob/coding/cppdev/cppCapstone3/module1.cppm
+        -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.cppm.gcno
+        -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.cppm.gcda
+        -:    0:Runs:5
+        -:    1:module;
+        -:    2:
+        -:    3:#include <iostream>
+        -:    4:#include <vector>
+        -:    5:#include <string>
+        -:    6:#include <memory>
+        -:    7:#include <algorithm>
+        -:    8:#include <stdexcept>
+        -:    9:#include <chrono>
+        -:   10:#include <fstream>
+        -:   11:
+        -:   12:export module LibItems;
+        -:   13:
+        -:   14:using namespace std;
+        -:   15:
+        -:   16:export class Item {
+        -:   17:protected:
+        -:   18:    // TODO: Add protected members
+        -:   19:    string title;
+        -:   20:    string id;
+        -:   21:    bool isAvailable;
+        -:   22:    int year;
+        -:   23:    
+        -:   24:public:
+        -:   25:    // TODO: Constructor
+        5:   26:    Item(const string& itemTitle, const string& itemId, int publicationYear)
+        5:   27:        : title(itemTitle), id(itemId), year(publicationYear) {
+        5:   28:        isAvailable = true;
+        5:   29:    }
+        -:   30:    
+        -:   31:    // TODO: Virtual destructor
+    #####:   32:    virtual ~Item() = default;
+------------------
+_ZNW8LibItems4ItemD0Ev:
+    #####:   32:    virtual ~Item() = default;
+------------------
+_ZNW8LibItems4ItemD2Ev:
+    #####:   32:    virtual ~Item() = default;
+------------------
+        -:   33:    
+        -:   34:    // TODO: Pure virtual functions
+        -:   35:    virtual string getType() const = 0;
+        -:   36:    virtual double calculateLateFee(int daysLate) const = 0;
+        -:   37:    virtual string getDisplayInfo() const = 0;
+        -:   38:    
+        -:   39:    // TODO: Regular virtual functions
+        2:   40:    virtual void checkout() { isAvailable = false; }
+        4:   41:    virtual void returnItem() { isAvailable = true; }
+        -:   42:    
+        -:   43:    // TODO: Non-virtual functions
+        9:   44:    string getId() const { return id; }
+        7:   45:    string getTitle() const { return title; }
+       13:   46:    bool getIsAvailable() const { return isAvailable; }
+        1:   47:    int getYear() const { return year; }
+        -:   48:};
+        -:   49:
+        -:   50:// class Book
+        -:   51:export class Book : public Item {
+        -:   52:private:
+        -:   53:    string author;
+        -:   54:    string isbn;
+        -:   55:    int pages;
+        -:   56:    
+        -:   57:public:
+        3:   58:    Book(const string& title, const string& id, int year, 
+        -:   59:    const string& bookAuthor, const string& bookIsbn, int pageCount) 
+        3:   60:        : Item(title, id, year), author(bookAuthor), isbn(bookIsbn), pages(pageCount) {}
+        -:   61:    
+        3:   62:    string getType() const override { return "Book"; }
+        2:   63:    double calculateLateFee(int daysLate) const override { 
+        2:   64:        return (static_cast<double>(daysLate) * 50.0); 
+        -:   65:    }
+        1:   66:    string getDisplayInfo() const override { 
+        1:   67:        return ("Book: " + title 
+        3:   68:            + "\nAuthor: " + author);
+        -:   69:    }
+        -:   70:    
+        1:   71:    string getAuthor() const { return author; }
+        1:   72:    string getIsbn() const { return isbn; }
+        1:   73:    int getPages() const { return pages; }
+        -:   74:};
+        -:   75:
+        -:   76:export class Magazine : public Item {
+        -:   77:private:
+        -:   78:    int issueNumber;
+        -:   79:    string month;
+        -:   80:    
+        -:   81:public:
+        1:   82:    Magazine(const string& title, const string& id, int year, 
+        -:   83:        string& month, int number)
+        1:   84:        : Item(title, id, year), month(month), issueNumber(number) {}
+        -:   85:        
+        3:   86:    string getType() const override { return "Magazine"; }
+        -:   87:    
+        1:   88:    double calculateLateFee(int daysLate) const override { 
+        1:   89:        return (static_cast<double>(daysLate) * 30.0);
+        -:   90:    }
+        1:   91:    string getDisplayInfo() const override { 
+        1:   92:        return ("Magazine: " + month);
+        -:   93:    }
+        -:   94:};
+        -:   95:
+        -:   96:export class DVD : public Item {
+        -:   97:private:
+        -:   98:    string director;
+        -:   99:    int duration; // in minutes
+        -:  100:    string rating;
+        -:  101:    
+        -:  102:public:
+        1:  103:    DVD(const string& title, const string& id, int year, 
+        -:  104:        string& director, int dur, string& rating)
+        1:  105:        : Item(title, id, year), director(director), duration(dur), rating(rating) {}
+        -:  106:        
+        3:  107:    string getType() const override { return "DVD"; }
+        -:  108:    
+        1:  109:    double calculateLateFee(int daysLate) const override { 
+        1:  110:        return (static_cast<double>(daysLate) * 100.0);
+        -:  111:    }
+        1:  112:    string getDisplayInfo() const override { 
+        2:  113:        return ("DVD: " + title + "\ndirector: " + director + "\nrating: " + rating);
+        -:  114:    }
+        -:  115:};
+        -:  116:
+        -:  117:export class Library {
+        -:  118:private:
+        -:  119:    vector<unique_ptr<Item>> items;
+        -:  120:    string libraryName;
+        -:  121:    int maxItems;
+        -:  122:    int checkedOutItems;
+        -:  123:    int availableItems;
+        -:  124:    
+        -:  125:public:
+        1:  126:    Library(const string& name, int capacity = 1000)
+        1:  127:        : libraryName(name), maxItems(capacity), checkedOutItems(0), availableItems(0)
+        -:  128:    {
+        1:  129:        items.reserve(capacity);
+        1:  130:    }
+        -:  131:    
+        2:  132:    void addItem(unique_ptr<Item>& item) { 
+        -:  133:        // make sure item is not pointing to nullptr
+        2:  134:        if (item) {
+        -:  135:            // add item to vector
+        2:  136:            item->returnItem();
+        4:  137:            items.push_back(move(item)); 
+        2:  138:            availableItems++;
+        -:  139:        }
+        2:  140:    }
+        -:  141:    
+        4:  142:    Item* findItemById(const string& id) { 
+       12:  143:        for (const auto& item : items) {
+        7:  144:            if (item->getId() == id) {
+        3:  145:                return item.get();
+        -:  146:            }
+        -:  147:        }
+        1:  148:        cout << "No item with id '" + id + "' found in Library!" << endl;
+        1:  149:        return nullptr;
+        -:  150:    }
+        -:  151:    
+        3:  152:    vector<Item*> findItemsByTitle(const string& title) { 
+        3:  153:        vector<Item*> matches;
+        3:  154:        matches.reserve(3);
+       12:  155:        for (const auto& item : items) {
+        6:  156:            if ( (item->getTitle()).find(title) != string::npos ) {
+        3:  157:                matches.push_back(item.get());
+        -:  158:            }
+        -:  159:        }
+        3:  160:        if (matches.size() == 0) {
+        1:  161:            cout << "No item with title '" + title + "' found in Library!" << endl;
+        -:  162:        }
+        3:  163:        return matches;
+    =====:  164:    }
+        -:  165:    
+        1:  166:    bool checkoutItem(const string& id) { 
+        1:  167:        Item* item = findItemById(id);
+        1:  168:        if (item == nullptr) {
+    #####:  169:            return false;
+        -:  170:        }
+        1:  171:        item->checkout();
+        1:  172:        checkedOutItems++;
+        1:  173:        availableItems--;
+        1:  174:        return true;
+        -:  175:    }
+        -:  176:    
+        1:  177:    bool returnItem(const string& id) { 
+        1:  178:        Item* item = findItemById(id);
+        1:  179:        if (item == nullptr) {
+    #####:  180:            return false;
+        -:  181:        }
+        1:  182:        item->returnItem();
+        1:  183:        availableItems++;
+        1:  184:        checkedOutItems--;
+        1:  185:        return true;
+        -:  186:    }
+        -:  187:    
+        1:  188:    vector<Item*> getAvailableItems() const { 
+        1:  189:        vector<Item*> availableItems;
+        1:  190:        availableItems.reserve(6);
+        4:  191:        for (const auto& item : items) {
+        2:  192:            if (item->getIsAvailable()) {
+        2:  193:                availableItems.push_back(item.get());
+        -:  194:            }
+        -:  195:        }
+        1:  196:        if (availableItems.size() == 0) {
+    #####:  197:            cout << "No available items" << endl;
+        -:  198:        }
+        1:  199:        return availableItems;
+    =====:  200:    }
+        -:  201:    
+        2:  202:    vector<Item*> getCheckedOutItems() const { 
+        2:  203:        vector<Item*> checkedItems;
+        2:  204:        checkedItems.reserve(6);
+        8:  205:        for (const auto& item : items) {
+        4:  206:            if (!(item->getIsAvailable())) {
+        1:  207:                checkedItems.push_back(item.get());
+        -:  208:            }
+        -:  209:        }
+        2:  210:        if (checkedItems.size() == 0) {
+        1:  211:            cout << "No checkedOut items" << endl;
+        -:  212:        }
+        2:  213:        return checkedItems;
+    =====:  214:    }
+        -:  215:    
+        3:  216:    size_t getTotalItems() const { return items.size(); }
+        -:  217:    
+        3:  218:    size_t getAvailableCount() const { return availableItems; }
+        -:  219:    
+        3:  220:    size_t getCheckedOutCount() const { return checkedOutItems; }
+        -:  221:    
+        2:  222:    double calculateTotalLateFees(int daysLate) const { 
+        2:  223:        double lateFees = 0;
+        8:  224:        for (const auto& item : items) {
+        4:  225:            if (!(item->getIsAvailable())) {
+        1:  226:                lateFees += item->calculateLateFee(daysLate);
+        -:  227:            }
+        -:  228:        }
+        2:  229:        return lateFees;
+        -:  230:    }
+        -:  231:};
+        -:  232:

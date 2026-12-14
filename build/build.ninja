@@ -47,14 +47,14 @@ build cmake_object_order_depends_target_myapp: phony || .
 build CMakeFiles/myapp.dir/main.cpp.o.ddi: CXX_SCAN__myapp_ /home/badblob/coding/cppdev/cppCapstone3/main.cpp || cmake_object_order_depends_target_myapp
   DEP_FILE = CMakeFiles/myapp.dir/main.cpp.o.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles/myapp.dir/main.cpp.o.ddi
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJ_FILE = CMakeFiles/myapp.dir/main.cpp.o
   PREPROCESSED_OUTPUT_FILE = CMakeFiles/myapp.dir/main.cpp.o.ddi.i
 
 build CMakeFiles/myapp.dir/main.cpp.o: CXX_COMPILER__myapp_scanned_ /home/badblob/coding/cppdev/cppCapstone3/main.cpp | CMakeFiles/myapp.dir/main.cpp.o.modmap || cmake_object_order_depends_target_myapp CMakeFiles/myapp.dir/CXX.dd
   DEP_FILE = CMakeFiles/myapp.dir/main.cpp.o.d
   DYNDEP_MODULE_MAP_FILE = CMakeFiles/myapp.dir/main.cpp.o.modmap
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJECT_DIR = CMakeFiles/myapp.dir
   OBJECT_FILE_DIR = CMakeFiles/myapp.dir
   TARGET_COMPILE_PDB = CMakeFiles/myapp.dir/
@@ -65,14 +65,14 @@ build CMakeFiles/myapp.dir/main.cpp.o: CXX_COMPILER__myapp_scanned_ /home/badblo
 build CMakeFiles/myapp.dir/module1_impl.cpp.o.ddi: CXX_SCAN__myapp_ /home/badblob/coding/cppdev/cppCapstone3/module1_impl.cpp || cmake_object_order_depends_target_myapp
   DEP_FILE = CMakeFiles/myapp.dir/module1_impl.cpp.o.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles/myapp.dir/module1_impl.cpp.o.ddi
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJ_FILE = CMakeFiles/myapp.dir/module1_impl.cpp.o
   PREPROCESSED_OUTPUT_FILE = CMakeFiles/myapp.dir/module1_impl.cpp.o.ddi.i
 
 build CMakeFiles/myapp.dir/module1_impl.cpp.o: CXX_COMPILER__myapp_scanned_ /home/badblob/coding/cppdev/cppCapstone3/module1_impl.cpp | CMakeFiles/myapp.dir/module1_impl.cpp.o.modmap || cmake_object_order_depends_target_myapp CMakeFiles/myapp.dir/CXX.dd
   DEP_FILE = CMakeFiles/myapp.dir/module1_impl.cpp.o.d
   DYNDEP_MODULE_MAP_FILE = CMakeFiles/myapp.dir/module1_impl.cpp.o.modmap
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJECT_DIR = CMakeFiles/myapp.dir
   OBJECT_FILE_DIR = CMakeFiles/myapp.dir
   TARGET_COMPILE_PDB = CMakeFiles/myapp.dir/
@@ -83,14 +83,14 @@ build CMakeFiles/myapp.dir/module1_impl.cpp.o: CXX_COMPILER__myapp_scanned_ /hom
 build CMakeFiles/myapp.dir/module1.cppm.o.ddi: CXX_SCAN__myapp_ /home/badblob/coding/cppdev/cppCapstone3/module1.cppm || cmake_object_order_depends_target_myapp
   DEP_FILE = CMakeFiles/myapp.dir/module1.cppm.o.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles/myapp.dir/module1.cppm.o.ddi
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJ_FILE = CMakeFiles/myapp.dir/module1.cppm.o
   PREPROCESSED_OUTPUT_FILE = CMakeFiles/myapp.dir/module1.cppm.o.ddi.i
 
 build CMakeFiles/myapp.dir/module1.cppm.o: CXX_COMPILER__myapp_scanned_ /home/badblob/coding/cppdev/cppCapstone3/module1.cppm | CMakeFiles/myapp.dir/module1.cppm.o.modmap || cmake_object_order_depends_target_myapp CMakeFiles/myapp.dir/CXX.dd
   DEP_FILE = CMakeFiles/myapp.dir/module1.cppm.o.d
   DYNDEP_MODULE_MAP_FILE = CMakeFiles/myapp.dir/module1.cppm.o.modmap
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJECT_DIR = CMakeFiles/myapp.dir
   OBJECT_FILE_DIR = CMakeFiles/myapp.dir
   TARGET_COMPILE_PDB = CMakeFiles/myapp.dir/
@@ -110,7 +110,7 @@ build CMakeFiles/myapp.dir/CXX.dd | CMakeFiles/myapp.dir/CXXModules.json CMakeFi
 
 build myapp: CXX_EXECUTABLE_LINKER__myapp_ CMakeFiles/myapp.dir/main.cpp.o CMakeFiles/myapp.dir/module1_impl.cpp.o CMakeFiles/myapp.dir/module1.cppm.o
   DEP_FILE = CMakeFiles/myapp.dir/link.d
-  LINK_FLAGS = -Wl,--dependency-file=CMakeFiles/myapp.dir/link.d
+  LINK_FLAGS = --coverage -Wl,--dependency-file=CMakeFiles/myapp.dir/link.d
   OBJECT_DIR = CMakeFiles/myapp.dir
   POST_BUILD = :
   PRE_LINK = :
@@ -300,7 +300,7 @@ build CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o.ddi: CXX_SCAN__unit_te
   DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
   DEP_FILE = CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o.ddi
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJ_FILE = CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o
   PREPROCESSED_OUTPUT_FILE = CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o.ddi.i
 
@@ -308,7 +308,7 @@ build CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o: CXX_COMPILER__unit_te
   DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
   DEP_FILE = CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o.d
   DYNDEP_MODULE_MAP_FILE = CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o.modmap
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJECT_DIR = CMakeFiles/unit_tests.dir
   OBJECT_FILE_DIR = CMakeFiles/unit_tests.dir/tests
   TARGET_COMPILE_PDB = CMakeFiles/unit_tests.dir/
@@ -320,7 +320,7 @@ build CMakeFiles/unit_tests.dir/module1_impl.cpp.o.ddi: CXX_SCAN__unit_tests_ /h
   DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
   DEP_FILE = CMakeFiles/unit_tests.dir/module1_impl.cpp.o.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles/unit_tests.dir/module1_impl.cpp.o.ddi
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJ_FILE = CMakeFiles/unit_tests.dir/module1_impl.cpp.o
   PREPROCESSED_OUTPUT_FILE = CMakeFiles/unit_tests.dir/module1_impl.cpp.o.ddi.i
 
@@ -328,7 +328,7 @@ build CMakeFiles/unit_tests.dir/module1_impl.cpp.o: CXX_COMPILER__unit_tests_sca
   DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
   DEP_FILE = CMakeFiles/unit_tests.dir/module1_impl.cpp.o.d
   DYNDEP_MODULE_MAP_FILE = CMakeFiles/unit_tests.dir/module1_impl.cpp.o.modmap
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJECT_DIR = CMakeFiles/unit_tests.dir
   OBJECT_FILE_DIR = CMakeFiles/unit_tests.dir
   TARGET_COMPILE_PDB = CMakeFiles/unit_tests.dir/
@@ -340,7 +340,7 @@ build CMakeFiles/unit_tests.dir/module1.cppm.o.ddi: CXX_SCAN__unit_tests_ /home/
   DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
   DEP_FILE = CMakeFiles/unit_tests.dir/module1.cppm.o.ddi.d
   DYNDEP_INTERMEDIATE_FILE = CMakeFiles/unit_tests.dir/module1.cppm.o.ddi
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJ_FILE = CMakeFiles/unit_tests.dir/module1.cppm.o
   PREPROCESSED_OUTPUT_FILE = CMakeFiles/unit_tests.dir/module1.cppm.o.ddi.i
 
@@ -348,7 +348,7 @@ build CMakeFiles/unit_tests.dir/module1.cppm.o: CXX_COMPILER__unit_tests_scanned
   DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
   DEP_FILE = CMakeFiles/unit_tests.dir/module1.cppm.o.d
   DYNDEP_MODULE_MAP_FILE = CMakeFiles/unit_tests.dir/module1.cppm.o.modmap
-  FLAGS = -std=gnu++20
+  FLAGS = -std=gnu++20 --coverage -O0
   OBJECT_DIR = CMakeFiles/unit_tests.dir
   OBJECT_FILE_DIR = CMakeFiles/unit_tests.dir
   TARGET_COMPILE_PDB = CMakeFiles/unit_tests.dir/
@@ -368,7 +368,7 @@ build CMakeFiles/unit_tests.dir/CXX.dd | CMakeFiles/unit_tests.dir/CXXModules.js
 
 build unit_tests unit_tests[1]_tests.cmake | ${cmake_ninja_workdir}unit_tests[1]_tests.cmake: CXX_EXECUTABLE_LINKER__unit_tests_ CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.o CMakeFiles/unit_tests.dir/module1_impl.cpp.o CMakeFiles/unit_tests.dir/module1.cppm.o | /usr/lib64/libgtest_main.so.1.17.0 /usr/lib64/libgtest.so.1.17.0
   DEP_FILE = CMakeFiles/unit_tests.dir/link.d
-  LINK_FLAGS = -Wl,--dependency-file=CMakeFiles/unit_tests.dir/link.d
+  LINK_FLAGS = --coverage -Wl,--dependency-file=CMakeFiles/unit_tests.dir/link.d
   LINK_LIBRARIES = /usr/lib64/libgtest_main.so.1.17.0  /usr/lib64/libgtest.so.1.17.0
   OBJECT_DIR = CMakeFiles/unit_tests.dir
   POST_BUILD = cd /home/badblob/coding/cppdev/cppCapstone3/build && /usr/bin/cmake -D TEST_TARGET=unit_tests -D TEST_EXECUTABLE=/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests -D TEST_EXECUTOR= -D TEST_WORKING_DIR=/home/badblob/coding/cppdev/cppCapstone3/build -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=unit_tests_TESTS -D CTEST_FILE=/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P /usr/share/cmake/Modules/GoogleTestAddTests.cmake

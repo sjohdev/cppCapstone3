@@ -1,10 +1,10 @@
 {
-  "tests": 3,
+  "tests": 4,
   "name": "AllTests",
   "testsuites": [
     {
       "name": "LibManagerTests",
-      "tests": 3,
+      "tests": 4,
       "testsuite": [
         {
           "name": "BookTests",
@@ -14,12 +14,17 @@
         {
           "name": "MagTests",
           "file": "\/home\/badblob\/coding\/cppdev\/cppCapstone3\/tests\/module1_utest.cpp",
-          "line": 32
+          "line": 47
+        },
+        {
+          "name": "dvdTests",
+          "file": "\/home\/badblob\/coding\/cppdev\/cppCapstone3\/tests\/module1_utest.cpp",
+          "line": 71
         },
         {
           "name": "ManagerTests",
           "file": "\/home\/badblob\/coding\/cppdev\/cppCapstone3\/tests\/module1_utest.cpp",
-          "line": 52
+          "line": 96
         }
       ]
     }

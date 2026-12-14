@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Linux-c++"
+	BuildStamp="20261214-2253-Experimental"
+	Name="lv426"
+	Generator="ctest-4.3.0"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="16.2.1"
+	OSName="Linux"
+	Hostname="lv426"
+	OSRelease="7.3.8-200.fc44.x86_64"
+	OSVersion="#1 SMP PREEMPT_DYNAMIC Sun Dec  6 18:00:04 UTC 2026"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="58"
+	ModelName="Intel(R) Core(TM) i7-3517U CPU @ 1.90GHz"
+	ProcessorCacheSize="4096"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="2"
+	TotalVirtualMemory="3783"
+	TotalPhysicalMemory="3784"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="1297.96"
+	>
+	<Coverage>
+		<StartDateTime>Dec 14 23:53 CET</StartDateTime>
+		<StartTime>1797288814</StartTime>
+		<File Name="module1.cppm" FullPath="./module1.cppm" Covered="true">
+			<LOCTested>101</LOCTested>
+			<LOCUnTested>3</LOCUnTested>
+			<PercentCoverage>97.12</PercentCoverage>
+			<CoverageMetric>0.97</CoverageMetric>
+		</File>
+		<File Name="module1_utest.cpp" FullPath="./tests/module1_utest.cpp" Covered="true">
+			<LOCTested>125</LOCTested>
+			<LOCUnTested>0</LOCUnTested>
+			<PercentCoverage>100.00</PercentCoverage>
+			<CoverageMetric>1.00</CoverageMetric>
+		</File>
+		<LOCTested>226</LOCTested>
+		<LOCUntested>3</LOCUntested>
+		<LOC>229</LOC>
+		<PercentCoverage>98.69</PercentCoverage>
+		<EndDateTime>Dec 14 23:53 CET</EndDateTime>
+		<EndTime>1797288814</EndTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Coverage>
+</Site>

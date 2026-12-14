@@ -99039,7 +99039,7 @@ public:
     string getType() const override { return "Magazine"; }
 
     double calculateLateFee(int daysLate) const override {
-        return (static_cast<double>(daysLate) * 50.0);
+        return (static_cast<double>(daysLate) * 30.0);
     }
     string getDisplayInfo() const override {
         return ("Magazine: " + month);

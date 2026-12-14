@@ -13,7 +13,11 @@
 			[
 				"cxx_std_17"
 			],
-			"compile-options" : [],
+			"compile-options" : 
+			[
+				"--coverage",
+				"-O0"
+			],
 			"definitions" : 
 			[
 				"GTEST_LINKED_AS_SHARED_LIBRARY=1"

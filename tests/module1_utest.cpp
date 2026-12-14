@@ -27,6 +27,21 @@ TEST(LibManagerTests, BookTests) {
     EXPECT_TRUE(book.getAuthor() == author);
     EXPECT_TRUE(book.getIsbn() == isbn);
     EXPECT_TRUE(book.getPages() == pages);
+    double delta = 0.0001;
+    double result = book.calculateLateFee(2);
+    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
+    
+    // Test 4: base class methods: 
+    EXPECT_EQ(book.getId(), id); 
+    EXPECT_EQ(book.getTitle(), title);
+    EXPECT_TRUE(book.getIsAvailable());
+    EXPECT_EQ(book.getYear(), year);
+    
+    // Test 5: base virtual methods: 
+    book.checkout();
+    EXPECT_FALSE(book.getIsAvailable());
+    book.returnItem();
+    EXPECT_TRUE(book.getIsAvailable());
 }
 
 TEST(LibManagerTests, MagTests) {
@@ -42,11 +57,40 @@ TEST(LibManagerTests, MagTests) {
     // Test 1: getType
     EXPECT_TRUE(mag.getType() == "Magazine");
     
-    // Test 2: 
+    // Test 2: displayInfo
     std::string infoStr = "Magazine: " + month;
     EXPECT_TRUE(mag.getDisplayInfo() == infoStr);
     std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
     
+    // Test 3: calculateLateFee
+    double delta = 0.0001;
+    double result = mag.calculateLateFee(2);
+    EXPECT_TRUE((result > 60.0 - delta) && (result < 60.0 + delta));
+}
+
+TEST(LibManagerTests, dvdTests) {
+
+    // Create object: Book
+    std::string title = "Noo, not the goat!";
+    std::string director = "the Spielberg";
+    std::string id = "W01";
+    int year = 1993;
+    int duration = 126;
+    std::string rating = "MASTERPIECE!";
+    DVD dvd(title, id, year, director, duration, rating); 
+    
+    // Test 1: getType
+    EXPECT_TRUE(dvd.getType() == "DVD");
+    
+    // Test 2: displayInfo
+    std::string infoStr = "DVD: " + title + "\ndirector: " + director + "\nrating: " + rating;
+    EXPECT_TRUE(dvd.getDisplayInfo() == infoStr);
+    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+    
+    // Test 3: calculateLateFee
+    double delta = 0.0001;
+    double result = dvd.calculateLateFee(2);
+    EXPECT_TRUE((result > 200.0 - delta) && (result < 200.0 + delta));
 }
 
 TEST(LibManagerTests, ManagerTests) {
@@ -113,6 +157,14 @@ TEST(LibManagerTests, ManagerTests) {
     EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
     EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
     
+    std::vector<Item*> checkedItems = libMan.getCheckedOutItems();
+    EXPECT_EQ(checkedItems.size(), 1);
+    
+    // calculateTotalLateFees
+    double delta = 0.0001;
+    double result = libMan.calculateTotalLateFees(2);
+    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
+    
     EXPECT_TRUE(libMan.returnItem(id2));
     nbrOfBooks = 2;
     checkedOut = 0;
@@ -120,6 +172,16 @@ TEST(LibManagerTests, ManagerTests) {
     EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
     EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
     EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
+    
+    std::vector<Item*> availableItems = libMan.getAvailableItems();
+    EXPECT_EQ(availableItems.size(), 2);
+    
+    std::vector<Item*> checkedItems2 = libMan.getCheckedOutItems();
+    EXPECT_EQ(checkedItems2.size(), 0);
+    
+    // calculateTotalLateFees
+    result = libMan.calculateTotalLateFees(2);
+    EXPECT_TRUE((result > 0.0 - delta) && (result < 0.0 + delta));
     
     /*double result = calculator.calculateCompoundInterest(100.0, 3);
     

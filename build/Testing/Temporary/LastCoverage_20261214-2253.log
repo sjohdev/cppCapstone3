@@ -1,0 +1,219 @@
+Performing coverage: 11667670165326
+* Run coverage for: /home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests
+  Command: /usr/bin/gcov -l -o /home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests /home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
+  Output: File '/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp'
+Lines executed:100.00% of 262
+Creating 'module1_utest.cpp.gcda##module1_utest.cpp.gcov'
+
+File '/usr/include/gtest/internal/gtest-internal.h'
+Lines executed:88.00% of 25
+Creating 'module1_utest.cpp.gcda##gtest-internal.h.gcov'
+
+File '/usr/include/c++/16/bits/new_allocator.h'
+Lines executed:94.12% of 17
+Creating 'module1_utest.cpp.gcda##new_allocator.h.gcov'
+
+File '/usr/include/c++/16/bits/allocator.h'
+Lines executed:100.00% of 5
+Creating 'module1_utest.cpp.gcda##allocator.h.gcov'
+
+File '/usr/include/gtest/gtest-printers.h'
+Lines executed:0.00% of 158
+Creating 'module1_utest.cpp.gcda##gtest-printers.h.gcov'
+
+File '/usr/include/c++/16/bits/unique_ptr.h'
+Lines executed:64.13% of 92
+Creating 'module1_utest.cpp.gcda##unique_ptr.h.gcov'
+
+File '/usr/include/c++/16/tuple'
+Lines executed:77.78% of 108
+Creating 'module1_utest.cpp.gcda##tuple.gcov'
+
+File '/usr/include/c++/16/bits/move.h'
+Lines executed:100.00% of 3
+Creating 'module1_utest.cpp.gcda##move.h.gcov'
+
+File '/usr/include/gtest/gtest.h'
+Lines executed:50.85% of 59
+Creating 'module1_utest.cpp.gcda##gtest.h.gcov'
+
+File '/usr/include/c++/16/bits/basic_string.h'
+Lines executed:93.80% of 129
+Creating 'module1_utest.cpp.gcda##basic_string.h.gcov'
+
+File '/usr/include/c++/16/bits/alloc_traits.h'
+Lines executed:100.00% of 5
+Creating 'module1_utest.cpp.gcda##alloc_traits.h.gcov'
+
+File '/usr/include/c++/16/ext/alloc_traits.h'
+Lines executed:100.00% of 1
+Creating 'module1_utest.cpp.gcda##alloc_traits.h.gcov'
+
+File '/usr/include/gtest/gtest-assertion-result.h'
+Lines executed:50.00% of 6
+Creating 'module1_utest.cpp.gcda##gtest-assertion-result.h.gcov'
+
+File '/home/badblob/coding/cppdev/cppCapstone3/module1.cppm'
+Lines executed:66.67% of 3
+Creating 'module1_utest.cpp.gcda##module1.cppm.gcov'
+
+File '/usr/include/c++/16/bits/stl_vector.h'
+Lines executed:94.59% of 37
+Creating 'module1_utest.cpp.gcda##stl_vector.h.gcov'
+
+File '/usr/include/c++/16/bits/stl_construct.h'
+Lines executed:100.00% of 16
+Creating 'module1_utest.cpp.gcda##stl_construct.h.gcov'
+
+File '/usr/include/c++/16/bits/basic_string.tcc'
+Lines executed:89.58% of 48
+Creating 'module1_utest.cpp.gcda##basic_string.tcc.gcov'
+
+File '/usr/include/c++/16/bits/stl_iterator_base_funcs.h'
+Lines executed:100.00% of 1
+Creating 'module1_utest.cpp.gcda##stl_iterator_base_funcs.h.gcov'
+
+File '/usr/include/c++/16/bits/stl_iterator.h'
+Lines executed:100.00% of 1
+Creating 'module1_utest.cpp.gcda##stl_iterator.h.gcov'
+
+File '/usr/include/c++/16/bits/ptr_traits.h'
+Lines executed:100.00% of 6
+Creating 'module1_utest.cpp.gcda##ptr_traits.h.gcov'
+
+File '/usr/include/c++/16/bits/stl_algobase.h'
+Lines executed:75.00% of 4
+Creating 'module1_utest.cpp.gcda##stl_algobase.h.gcov'
+
+File '/usr/include/gtest/gtest-message.h'
+No executable lines
+Removing 'module1_utest.cpp.gcda##gtest-message.h.gcov'
+
+File '/usr/include/gtest/internal/gtest-port.h'
+Lines executed:0.00% of 1
+Creating 'module1_utest.cpp.gcda##gtest-port.h.gcov'
+
+File '/usr/include/c++/16/bits/char_traits.h'
+Lines executed:84.62% of 13
+Creating 'module1_utest.cpp.gcda##char_traits.h.gcov'
+
+Lines executed:72.90% of 1000
+
+  Errors: 
+  produced in source dir: /home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp
+  Something went wrong. Cannot find file: /usr/include/gtest/internal/gtest-internal.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/new_allocator.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/allocator.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/gtest/gtest-printers.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/unique_ptr.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/tuple in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/move.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/gtest/gtest.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/basic_string.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/alloc_traits.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/ext/alloc_traits.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/gtest/gtest-assertion-result.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  produced in source dir: /home/badblob/coding/cppdev/cppCapstone3/module1.cppm
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/stl_vector.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/stl_construct.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/basic_string.tcc in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/stl_iterator_base_funcs.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/stl_iterator.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/ptr_traits.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/stl_algobase.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/gtest/gtest-message.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/gtest/internal/gtest-port.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/char_traits.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+* Run coverage for: /home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir
+  Command: /usr/bin/gcov -l -o /home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir /home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.cppm.gcda
+  Output: File '/home/badblob/coding/cppdev/cppCapstone3/module1.cppm'
+Lines executed:91.74% of 109
+Creating 'module1.cppm.gcda##module1.cppm.gcov'
+
+File '/usr/include/c++/16/tuple'
+Lines executed:38.46% of 26
+Creating 'module1.cppm.gcda##tuple.gcov'
+
+File '/usr/include/c++/16/bits/unique_ptr.h'
+Lines executed:48.00% of 25
+Creating 'module1.cppm.gcda##unique_ptr.h.gcov'
+
+File '/usr/include/c++/16/bits/new_allocator.h'
+Lines executed:32.43% of 37
+Creating 'module1.cppm.gcda##new_allocator.h.gcov'
+
+File '/usr/include/c++/16/bits/move.h'
+Lines executed:66.67% of 3
+Creating 'module1.cppm.gcda##move.h.gcov'
+
+File '/usr/include/c++/16/bits/stl_vector.h'
+Lines executed:52.04% of 196
+Creating 'module1.cppm.gcda##stl_vector.h.gcov'
+
+File '/usr/include/c++/16/bits/stl_iterator.h'
+Lines executed:100.00% of 8
+Creating 'module1.cppm.gcda##stl_iterator.h.gcov'
+
+File '/usr/include/c++/16/bits/stl_construct.h'
+Lines executed:36.00% of 25
+Creating 'module1.cppm.gcda##stl_construct.h.gcov'
+
+File '/usr/include/c++/16/bits/stl_uninitialized.h'
+Lines executed:73.91% of 23
+Creating 'module1.cppm.gcda##stl_uninitialized.h.gcov'
+
+File '/usr/include/c++/16/bits/alloc_traits.h'
+Lines executed:44.44% of 9
+Creating 'module1.cppm.gcda##alloc_traits.h.gcov'
+
+File '/usr/include/c++/16/bits/basic_string.tcc'
+Lines executed:29.49% of 78
+Creating 'module1.cppm.gcda##basic_string.tcc.gcov'
+
+File '/usr/include/c++/16/bits/basic_string.h'
+Lines executed:6.11% of 131
+Creating 'module1.cppm.gcda##basic_string.h.gcov'
+
+File '/usr/include/c++/16/bits/allocator.h'
+Lines executed:80.00% of 5
+Creating 'module1.cppm.gcda##allocator.h.gcov'
+
+File '/usr/include/c++/16/bits/ptr_traits.h'
+Lines executed:0.00% of 8
+Creating 'module1.cppm.gcda##ptr_traits.h.gcov'
+
+File '/usr/include/c++/16/bits/vector.tcc'
+Lines executed:44.19% of 129
+Creating 'module1.cppm.gcda##vector.tcc.gcov'
+
+File '/usr/include/c++/16/bits/stl_algobase.h'
+Lines executed:0.00% of 8
+Creating 'module1.cppm.gcda##stl_algobase.h.gcov'
+
+File '/usr/include/c++/16/ext/alloc_traits.h'
+Lines executed:100.00% of 1
+Creating 'module1.cppm.gcda##alloc_traits.h.gcov'
+
+File '/usr/include/c++/16/bits/stl_iterator_base_funcs.h'
+Lines executed:0.00% of 1
+Creating 'module1.cppm.gcda##stl_iterator_base_funcs.h.gcov'
+
+File '/usr/include/c++/16/bits/char_traits.h'
+Lines executed:17.65% of 17
+Creating 'module1.cppm.gcda##char_traits.h.gcov'
+
+File '/usr/include/c++/16/new'
+Lines executed:50.00% of 4
+Creating 'module1.cppm.gcda##new.gcov'
+
+Lines executed:44.37% of 843
+
+  Errors: 
+  produced in source dir: /home/badblob/coding/cppdev/cppCapstone3/module1.cppm
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/stl_uninitialized.h in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/bits/vector.tcc in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+  Something went wrong. Cannot find file: /usr/include/c++/16/new in source dir: /home/badblob/coding/cppdev/cppCapstone3 or binary dir: /home/badblob/coding/cppdev/cppCapstone3/build
+	Covered LOC:         226
+	Not covered LOC:     3
+	Total LOC:           229
+	Percentage Coverage: 98.69%

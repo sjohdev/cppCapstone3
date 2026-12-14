@@ -20,6 +20,14 @@ add_executable(unit_tests
     tests/module1_utest.cpp
     module1_impl.cpp
 )
+#if (CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+    target_compile_options(myapp PRIVATE --coverage -O0)
+    target_link_options(myapp PRIVATE --coverage)
+    
+    target_compile_options(unit_tests PRIVATE --coverage -O0)
+    target_link_options(unit_tests PRIVATE --coverage)
+#endif()
+
 target_sources(unit_tests
     PUBLIC
         FILE_SET CXX_MODULES 
