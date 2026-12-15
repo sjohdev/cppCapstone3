@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/gtest/gtest.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Copyright 2005, Google Inc.
         -:    2:// All rights reserved.
         -:    3://
@@ -1419,6 +1419,15 @@ _ZN7testing8internal18CmpHelperEQFailureIiiEENS_15AssertionResultEPKcS4_RKT_RKT0
     #####: 1379:                   FormatForComparisonFailureMessage(rhs, lhs), false);
         -: 1380:}
 ------------------
+_ZN7testing8internal18CmpHelperEQFailureIW8LibItems10ActionTypeS3_EENS_15AssertionResultEPKcS6_RKT_RKT0_:
+    #####: 1374:AssertionResult CmpHelperEQFailure(const char* lhs_expression,
+        -: 1375:                                   const char* rhs_expression, const T1& lhs,
+        -: 1376:                                   const T2& rhs) {
+        -: 1377:  return EqFailure(lhs_expression, rhs_expression,
+    #####: 1378:                   FormatForComparisonFailureMessage(lhs, rhs),
+    #####: 1379:                   FormatForComparisonFailureMessage(rhs, lhs), false);
+        -: 1380:}
+------------------
 _ZN7testing8internal18CmpHelperEQFailureINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_EENS_15AssertionResultEPKcSA_RKT_RKT0_:
     #####: 1374:AssertionResult CmpHelperEQFailure(const char* lhs_expression,
         -: 1375:                                   const char* rhs_expression, const T1& lhs,
@@ -1438,11 +1447,11 @@ _ZN7testing8internal18CmpHelperEQFailureINSt7__cxx1112basic_stringIcSt11char_tra
         -: 1388:
         -: 1389:// The helper function for {ASSERT|EXPECT}_EQ.
         -: 1390:template <typename T1, typename T2>
-       20: 1391:AssertionResult CmpHelperEQ(const char* lhs_expression,
+       24: 1391:AssertionResult CmpHelperEQ(const char* lhs_expression,
         -: 1392:                            const char* rhs_expression, const T1& lhs,
         -: 1393:                            const T2& rhs) {
-       20: 1394:  if (lhs == rhs) {
-       20: 1395:    return AssertionSuccess();
+       24: 1394:  if (lhs == rhs) {
+       24: 1395:    return AssertionSuccess();
         -: 1396:  }
         -: 1397:
     #####: 1398:  return CmpHelperEQFailure(lhs_expression, rhs_expression, lhs, rhs);
@@ -1492,12 +1501,23 @@ _ZN7testing8internal11CmpHelperEQIiiEENS_15AssertionResultEPKcS4_RKT_RKT0_:
     #####: 1398:  return CmpHelperEQFailure(lhs_expression, rhs_expression, lhs, rhs);
         -: 1399:}
 ------------------
-_ZN7testing8internal11CmpHelperEQINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_EENS_15AssertionResultEPKcSA_RKT_RKT0_:
-        3: 1391:AssertionResult CmpHelperEQ(const char* lhs_expression,
+_ZN7testing8internal11CmpHelperEQIW8LibItems10ActionTypeS3_EENS_15AssertionResultEPKcS6_RKT_RKT0_:
+        1: 1391:AssertionResult CmpHelperEQ(const char* lhs_expression,
         -: 1392:                            const char* rhs_expression, const T1& lhs,
         -: 1393:                            const T2& rhs) {
-        3: 1394:  if (lhs == rhs) {
-        3: 1395:    return AssertionSuccess();
+        1: 1394:  if (lhs == rhs) {
+        1: 1395:    return AssertionSuccess();
+        -: 1396:  }
+        -: 1397:
+    #####: 1398:  return CmpHelperEQFailure(lhs_expression, rhs_expression, lhs, rhs);
+        -: 1399:}
+------------------
+_ZN7testing8internal11CmpHelperEQINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_EENS_15AssertionResultEPKcSA_RKT_RKT0_:
+        6: 1391:AssertionResult CmpHelperEQ(const char* lhs_expression,
+        -: 1392:                            const char* rhs_expression, const T1& lhs,
+        -: 1393:                            const T2& rhs) {
+        6: 1394:  if (lhs == rhs) {
+        6: 1395:    return AssertionSuccess();
         -: 1396:  }
         -: 1397:
     #####: 1398:  return CmpHelperEQFailure(lhs_expression, rhs_expression, lhs, rhs);
@@ -1513,10 +1533,10 @@ _ZN7testing8internal11CmpHelperEQINSt7__cxx1112basic_stringIcSt11char_traitsIcES
         -: 1407:      // and the other is the null pointer constant.
         -: 1408:      typename std::enable_if<!std::is_integral<T1>::value ||
         -: 1409:                              !std::is_pointer<T2>::value>::type* = nullptr>
-       20: 1410:  static AssertionResult Compare(const char* lhs_expression,
+       24: 1410:  static AssertionResult Compare(const char* lhs_expression,
         -: 1411:                                 const char* rhs_expression, const T1& lhs,
         -: 1412:                                 const T2& rhs) {
-       20: 1413:    return CmpHelperEQ(lhs_expression, rhs_expression, lhs, rhs);
+       24: 1413:    return CmpHelperEQ(lhs_expression, rhs_expression, lhs, rhs);
         -: 1414:  }
 ------------------
 _ZN7testing8internal8EqHelper7CompareImiLPv0EEENS_15AssertionResultEPKcS6_RKT_RKT0_:
@@ -1547,11 +1567,18 @@ _ZN7testing8internal8EqHelper7CompareIiiLPv0EEENS_15AssertionResultEPKcS6_RKT_RK
         1: 1413:    return CmpHelperEQ(lhs_expression, rhs_expression, lhs, rhs);
         -: 1414:  }
 ------------------
-_ZN7testing8internal8EqHelper7CompareINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_LPv0EEENS_15AssertionResultEPKcSC_RKT_RKT0_:
-        3: 1410:  static AssertionResult Compare(const char* lhs_expression,
+_ZN7testing8internal8EqHelper7CompareIW8LibItems10ActionTypeS4_LPv0EEENS_15AssertionResultEPKcS8_RKT_RKT0_:
+        1: 1410:  static AssertionResult Compare(const char* lhs_expression,
         -: 1411:                                 const char* rhs_expression, const T1& lhs,
         -: 1412:                                 const T2& rhs) {
-        3: 1413:    return CmpHelperEQ(lhs_expression, rhs_expression, lhs, rhs);
+        1: 1413:    return CmpHelperEQ(lhs_expression, rhs_expression, lhs, rhs);
+        -: 1414:  }
+------------------
+_ZN7testing8internal8EqHelper7CompareINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES8_LPv0EEENS_15AssertionResultEPKcSC_RKT_RKT0_:
+        6: 1410:  static AssertionResult Compare(const char* lhs_expression,
+        -: 1411:                                 const char* rhs_expression, const T1& lhs,
+        -: 1412:                                 const T2& rhs) {
+        6: 1413:    return CmpHelperEQ(lhs_expression, rhs_expression, lhs, rhs);
         -: 1414:  }
 ------------------
         -: 1415:

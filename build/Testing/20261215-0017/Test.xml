@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Site BuildName="Linux-c++"
-	BuildStamp="20261214-2253-Experimental"
+	BuildStamp="20261215-0017-Experimental"
 	Name="lv426"
 	Generator="ctest-4.3.0"
 	CompilerName="/usr/bin/c++"
@@ -22,26 +22,54 @@
 	TotalVirtualMemory="3783"
 	TotalPhysicalMemory="3784"
 	LogicalProcessorsPerPhysical="2"
-	ProcessorClockFrequency="2793.787109"
+	ProcessorClockFrequency="2793.745117"
 	>
 	<Testing>
-		<StartDateTime>Dec 14 23:53 CET</StartDateTime>
-		<StartTestTime>1797288814</StartTestTime>
+		<StartDateTime>Dec 15 01:17 CET</StartDateTime>
+		<StartTestTime>1797293835</StartTestTime>
 		<TestList>
+			<Test>./LibManagerTests.TransactionTests</Test>
 			<Test>./LibManagerTests.BookTests</Test>
 			<Test>./LibManagerTests.MagTests</Test>
 			<Test>./LibManagerTests.dvdTests</Test>
 			<Test>./LibManagerTests.ManagerTests</Test>
 		</TestList>
 		<Test Status="passed">
+			<Name>LibManagerTests.TransactionTests</Name>
+			<Path>.</Path>
+			<FullName>./LibManagerTests.TransactionTests</FullName>
+			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.TransactionTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<StartTestTime>1797293835.220304</StartTestTime>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.003396</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.TransactionTests" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNUEFqwzAQvOsVe4wPluNToJBDS0ooTdPiJCdjimxvhEBeBWndfr/YCsEJFDynZXY0O5qiJzKkoVOGFgmcvesgq3tj29b4OGQvp7fdJtOMgdNc5iu5TONCO6ctTvgJkwXfxDffg7dsGrF3jE+wHSVwxMBwNpbRwxp2pv5QpDT6gQ/y6BUF1bBxNBKiXN9QQXENnQOPLkPo6xx6wyhFmd5Qwda6Wtm4R/ox3lGHxBCQ0/7yIJ56PqQSJRSnPYyoZkSOSvh8n6GGxRK6kMzOEvXAjpVNxLz/Miqftu6X7tv8r0XwiuT9nRLg6/lweN0MBUStFH+05rtA====</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<Test Status="passed">
 			<Name>LibManagerTests.BookTests</Name>
 			<Path>.</Path>
 			<FullName>./LibManagerTests.BookTests</FullName>
 			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.BookTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
-			<StartTestTime>1797288814.649097</StartTestTime>
+			<StartTestTime>1797293835.224262</StartTestTime>
 			<Results>
 				<NamedMeasurement type="numeric/double" name="Execution Time">
-					<Value>0.006951</Value>
+					<Value>0.003172</Value>
 				</NamedMeasurement>
 				<NamedMeasurement type="numeric/double" name="Processors">
 					<Value>1</Value>
@@ -65,10 +93,10 @@
 			<Path>.</Path>
 			<FullName>./LibManagerTests.MagTests</FullName>
 			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.MagTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
-			<StartTestTime>1797288814.656666</StartTestTime>
+			<StartTestTime>1797293835.227861</StartTestTime>
 			<Results>
 				<NamedMeasurement type="numeric/double" name="Execution Time">
-					<Value>0.003575</Value>
+					<Value>0.003132</Value>
 				</NamedMeasurement>
 				<NamedMeasurement type="numeric/double" name="Processors">
 					<Value>1</Value>
@@ -92,10 +120,10 @@
 			<Path>.</Path>
 			<FullName>./LibManagerTests.dvdTests</FullName>
 			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.dvdTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
-			<StartTestTime>1797288814.660629</StartTestTime>
+			<StartTestTime>1797293835.231372</StartTestTime>
 			<Results>
 				<NamedMeasurement type="numeric/double" name="Execution Time">
-					<Value>0.003150</Value>
+					<Value>0.003172</Value>
 				</NamedMeasurement>
 				<NamedMeasurement type="numeric/double" name="Processors">
 					<Value>1</Value>
@@ -119,10 +147,10 @@
 			<Path>.</Path>
 			<FullName>./LibManagerTests.ManagerTests</FullName>
 			<FullCommandLine>/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests "--gtest_filter=LibManagerTests.ManagerTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
-			<StartTestTime>1797288814.664123</StartTestTime>
+			<StartTestTime>1797293835.234942</StartTestTime>
 			<Results>
 				<NamedMeasurement type="numeric/double" name="Execution Time">
-					<Value>0.003295</Value>
+					<Value>0.003375</Value>
 				</NamedMeasurement>
 				<NamedMeasurement type="numeric/double" name="Processors">
 					<Value>1</Value>
@@ -141,8 +169,8 @@
 				</Measurement>
 			</Results>
 		</Test>
-		<EndDateTime>Dec 14 23:53 CET</EndDateTime>
-		<EndTestTime>1797288814</EndTestTime>
+		<EndDateTime>Dec 15 01:17 CET</EndDateTime>
+		<EndTestTime>1797293835</EndTestTime>
 		<ElapsedMinutes>0</ElapsedMinutes>
 	</Testing>
 </Site>

@@ -1,5 +1,6 @@
-LibManagerTests.BookTests 1 0.00695091
-LibManagerTests.MagTests 1 0.00357529
-LibManagerTests.dvdTests 1 0.00314956
-LibManagerTests.ManagerTests 1 0.00329453
+LibManagerTests.TransactionTests 1 0.00339648
+LibManagerTests.BookTests 1 0.00317217
+LibManagerTests.MagTests 1 0.00313234
+LibManagerTests.dvdTests 1 0.00317202
+LibManagerTests.ManagerTests 1 0.00337518
 ---

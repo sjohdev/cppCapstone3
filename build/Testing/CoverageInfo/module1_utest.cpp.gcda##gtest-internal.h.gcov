@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/gtest/internal/gtest-internal.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Copyright 2005, Google Inc.
         -:    2:// All rights reserved.
         -:    3://
@@ -430,13 +430,13 @@
         -:  426:// of a Test object.
         -:  427:class TestFactoryBase {
         -:  428: public:
-      20*:  429:  virtual ~TestFactoryBase() = default;
+      30*:  429:  virtual ~TestFactoryBase() = default;
 ------------------
 _ZN7testing8internal15TestFactoryBaseD0Ev:
     #####:  429:  virtual ~TestFactoryBase() = default;
 ------------------
 _ZN7testing8internal15TestFactoryBaseD2Ev:
-       20:  429:  virtual ~TestFactoryBase() = default;
+       30:  429:  virtual ~TestFactoryBase() = default;
 ------------------
         -:  430:
         -:  431:  // Creates a test instance to run. The instance is both created and destroyed
@@ -444,7 +444,7 @@ _ZN7testing8internal15TestFactoryBaseD2Ev:
         -:  433:  virtual Test* CreateTest() = 0;
         -:  434:
         -:  435: protected:
-       20:  436:  TestFactoryBase() {}
+       30:  436:  TestFactoryBase() {}
         -:  437:
         -:  438: private:
         -:  439:  TestFactoryBase(const TestFactoryBase&) = delete;
@@ -456,7 +456,10 @@ _ZN7testing8internal15TestFactoryBaseD2Ev:
         -:  445:template <class TestClass>
         -:  446:class TestFactoryImpl : public TestFactoryBase {
         -:  447: public:
-       8*:  448:  Test* CreateTest() override { return new TestClass; }
+      10*:  448:  Test* CreateTest() override { return new TestClass; }
+------------------
+_ZN7testing8internal15TestFactoryImplI37LibManagerTests_TransactionTests_TestE10CreateTestEv:
+       2*:  448:  Test* CreateTest() override { return new TestClass; }
 ------------------
 _ZN7testing8internal15TestFactoryImplI30LibManagerTests_BookTests_TestE10CreateTestEv:
        2*:  448:  Test* CreateTest() override { return new TestClass; }
@@ -490,8 +493,8 @@ _ZN7testing8internal15TestFactoryImplI33LibManagerTests_ManagerTests_TestE10Crea
         -:  466:using TearDownTestSuiteFunc = void (*)();
         -:  467:
         -:  468:struct CodeLocation {
-       20:  469:  CodeLocation(std::string a_file, int a_line)
-       40:  470:      : file(std::move(a_file)), line(a_line) {}
+       30:  469:  CodeLocation(std::string a_file, int a_line)
+       60:  470:      : file(std::move(a_file)), line(a_line) {}
         -:  471:
         -:  472:  std::string file;
         -:  473:  int line;
@@ -503,9 +506,9 @@ _ZN7testing8internal15TestFactoryImplI33LibManagerTests_ManagerTests_TestE10Crea
         -:  479:// Utility functions to help SuiteApiResolver
         -:  480:using SetUpTearDownSuiteFuncType = void (*)();
         -:  481:
-       80:  482:inline SetUpTearDownSuiteFuncType GetNotDefaultOrNull(
+      120:  482:inline SetUpTearDownSuiteFuncType GetNotDefaultOrNull(
         -:  483:    SetUpTearDownSuiteFuncType a, SetUpTearDownSuiteFuncType def) {
-      80*:  484:  return a == def ? nullptr : a;
+     120*:  484:  return a == def ? nullptr : a;
         -:  485:}
         -:  486:
         -:  487:template <typename T>
@@ -518,20 +521,20 @@ _ZN7testing8internal15TestFactoryImplI33LibManagerTests_ManagerTests_TestE10Crea
         -:  494:  using Test =
         -:  495:      typename std::conditional<sizeof(T) != 0, ::testing::Test, void>::type;
         -:  496:
-       20:  497:  static SetUpTearDownSuiteFuncType GetSetUpCaseOrSuite(const char* filename,
+       30:  497:  static SetUpTearDownSuiteFuncType GetSetUpCaseOrSuite(const char* filename,
         -:  498:                                                        int line_num) {
         -:  499:#ifndef GTEST_REMOVE_LEGACY_TEST_CASEAPI_
         -:  500:    SetUpTearDownSuiteFuncType test_case_fp =
-       20:  501:        GetNotDefaultOrNull(&T::SetUpTestCase, &Test::SetUpTestCase);
+       30:  501:        GetNotDefaultOrNull(&T::SetUpTestCase, &Test::SetUpTestCase);
         -:  502:    SetUpTearDownSuiteFuncType test_suite_fp =
-       20:  503:        GetNotDefaultOrNull(&T::SetUpTestSuite, &Test::SetUpTestSuite);
+       30:  503:        GetNotDefaultOrNull(&T::SetUpTestSuite, &Test::SetUpTestSuite);
         -:  504:
-      20*:  505:    GTEST_CHECK_(!test_case_fp || !test_suite_fp)
+      30*:  505:    GTEST_CHECK_(!test_case_fp || !test_suite_fp)
         -:  506:        << "Test can not provide both SetUpTestSuite and SetUpTestCase, please "
         -:  507:           "make sure there is only one present at "
     #####:  508:        << filename << ":" << line_num;
         -:  509:
-      40*:  510:    return test_case_fp != nullptr ? test_case_fp : test_suite_fp;
+      60*:  510:    return test_case_fp != nullptr ? test_case_fp : test_suite_fp;
         -:  511:#else
         -:  512:    (void)(filename);
         -:  513:    (void)(line_num);
@@ -539,20 +542,20 @@ _ZN7testing8internal15TestFactoryImplI33LibManagerTests_ManagerTests_TestE10Crea
         -:  515:#endif
         -:  516:  }
         -:  517:
-       20:  518:  static SetUpTearDownSuiteFuncType GetTearDownCaseOrSuite(const char* filename,
+       30:  518:  static SetUpTearDownSuiteFuncType GetTearDownCaseOrSuite(const char* filename,
         -:  519:                                                           int line_num) {
         -:  520:#ifndef GTEST_REMOVE_LEGACY_TEST_CASEAPI_
         -:  521:    SetUpTearDownSuiteFuncType test_case_fp =
-       20:  522:        GetNotDefaultOrNull(&T::TearDownTestCase, &Test::TearDownTestCase);
+       30:  522:        GetNotDefaultOrNull(&T::TearDownTestCase, &Test::TearDownTestCase);
         -:  523:    SetUpTearDownSuiteFuncType test_suite_fp =
-       20:  524:        GetNotDefaultOrNull(&T::TearDownTestSuite, &Test::TearDownTestSuite);
+       30:  524:        GetNotDefaultOrNull(&T::TearDownTestSuite, &Test::TearDownTestSuite);
         -:  525:
-      20*:  526:    GTEST_CHECK_(!test_case_fp || !test_suite_fp)
+      30*:  526:    GTEST_CHECK_(!test_case_fp || !test_suite_fp)
         -:  527:        << "Test can not provide both TearDownTestSuite and TearDownTestCase,"
         -:  528:           " please make sure there is only one present at"
     #####:  529:        << filename << ":" << line_num;
         -:  530:
-      40*:  531:    return test_case_fp != nullptr ? test_case_fp : test_suite_fp;
+      60*:  531:    return test_case_fp != nullptr ? test_case_fp : test_suite_fp;
         -:  532:#else
         -:  533:    (void)(filename);
         -:  534:    (void)(line_num);

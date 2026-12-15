@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/new_allocator.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Allocator that wraps operator new -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2001-2026 Free Software Foundation, Inc.
@@ -89,11 +89,11 @@
         -:   85:
         -:   86:      __attribute__((__always_inline__))
         -:   87:      _GLIBCXX20_CONSTEXPR
-       24:   88:      __new_allocator() _GLIBCXX_USE_NOEXCEPT { }
+       27:   88:      __new_allocator() _GLIBCXX_USE_NOEXCEPT { }
         -:   89:
         -:   90:      __attribute__((__always_inline__))
         -:   91:      _GLIBCXX20_CONSTEXPR
-      163:   92:      __new_allocator(const __new_allocator&) _GLIBCXX_USE_NOEXCEPT { }
+      252:   92:      __new_allocator(const __new_allocator&) _GLIBCXX_USE_NOEXCEPT { }
         -:   93:
         -:   94:      template<typename _Tp1>
         -:   95:	__attribute__((__always_inline__))
@@ -130,7 +130,7 @@
         -:  126:      // NB: __n is permitted to be 0.  The C++ standard says nothing
         -:  127:      // about what the return value is when __n == 0.
         -:  128:      _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR _Tp*
-      217:  129:      allocate(size_type __n, const void* = static_cast<const void*>(0))
+      262:  129:      allocate(size_type __n, const void* = static_cast<const void*>(0))
         -:  130:      {
         -:  131:#if __cplusplus >= 201103L
         -:  132:	// _GLIBCXX_RESOLVE_LIB_DEFECTS
@@ -146,7 +146,7 @@
         -:  142:	else
         -:  143:#endif
         -:  144:#endif
-      217:  145:	if (__builtin_expect(__n > this->_M_max_size(), false))
+      262:  145:	if (__builtin_expect(__n > this->_M_max_size(), false))
         -:  146:	  {
         -:  147:	    // _GLIBCXX_RESOLVE_LIB_DEFECTS
         -:  148:	    // 3190. allocator::allocate sometimes returns too little storage
@@ -163,7 +163,7 @@
         -:  159:	  }
         -:  160:#endif
         -:  161:	else
-      217:  162:	  return static_cast<_Tp*>(_GLIBCXX_OPERATOR_NEW(__n * sizeof(_Tp)));
+      262:  162:	  return static_cast<_Tp*>(_GLIBCXX_OPERATOR_NEW(__n * sizeof(_Tp)));
         -:  163:      }
         -:  164:
         -:  165:      // __p is not permitted to be a null pointer.
@@ -290,7 +290,7 @@ _ZNSt15__new_allocatorIcE10deallocateEPcm:
         -:  242:      _M_max_size() const _GLIBCXX_USE_NOEXCEPT
         -:  243:      {
         -:  244:#if __PTRDIFF_MAX__ < __SIZE_MAX__
-      217:  245:	return std::size_t(__PTRDIFF_MAX__) / sizeof(_Tp);
+      262:  245:	return std::size_t(__PTRDIFF_MAX__) / sizeof(_Tp);
         -:  246:#else
         -:  247:	return std::size_t(-1) / sizeof(_Tp);
         -:  248:#endif

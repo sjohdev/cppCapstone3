@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/basic_string.tcc
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.cppm.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.cppm.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Components for manipulating sequences of characters -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 1997-2026 Free Software Foundation, Inc.
@@ -287,24 +287,24 @@
         -:  283:    template<bool _Terminated>
         -:  284:    _GLIBCXX20_CONSTEXPR 
         -:  285:    void
-       38:  286:    basic_string<_CharT, _Traits, _Alloc>::
+    #####:  286:    basic_string<_CharT, _Traits, _Alloc>::
         -:  287:    _M_construct(const _CharT* __str, size_type __n)
         -:  288:    {
-       38:  289:      if (__n > size_type(_S_local_capacity))
+    #####:  289:      if (__n > size_type(_S_local_capacity))
         -:  290:	{
-        6:  291:	  _M_data(_M_create(__n, size_type(0)));
-        6:  292:	  _M_capacity(__n);
+    #####:  291:	  _M_data(_M_create(__n, size_type(0)));
+    #####:  292:	  _M_capacity(__n);
         -:  293:	}
         -:  294:      else
         -:  295:	_M_init_local_buf();
         -:  296:
         -:  297:      if (__n || _Terminated)
-       38:  298:	this->_S_copy(_M_data(), __str, __n + _Terminated);
+    #####:  298:	this->_S_copy(_M_data(), __str, __n + _Terminated);
         -:  299:
-       38:  300:      _M_length(__n);
+    #####:  300:      _M_length(__n);
         -:  301:      if (!_Terminated)
         -:  302:	traits_type::assign(_M_data()[__n], _CharT());
-       38:  303:    }
+    #####:  303:    }
         -:  304:
         -:  305:#if __cplusplus >= 202302L
         -:  306:  template<typename _CharT, typename _Traits, typename _Alloc>

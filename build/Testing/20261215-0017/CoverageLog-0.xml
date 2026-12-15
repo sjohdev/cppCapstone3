@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Linux-c++"
+	BuildStamp="20261215-0017-Experimental"
+	Name="lv426"
+	Generator="ctest-4.3.0"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="16.2.1"
+	OSName="Linux"
+	Hostname="lv426"
+	OSRelease="7.3.8-200.fc44.x86_64"
+	OSVersion="#1 SMP PREEMPT_DYNAMIC Sun Dec  6 18:00:04 UTC 2026"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="58"
+	ModelName="Intel(R) Core(TM) i7-3517U CPU @ 1.90GHz"
+	ProcessorCacheSize="4096"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="2"
+	TotalVirtualMemory="3783"
+	TotalPhysicalMemory="3784"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="1575.06"
+	>
+	<CoverageLog>
+		<StartDateTime>Dec 15 01:17 CET</StartDateTime>
+		<StartTime>1797293835</StartTime>
+		<File Name="module1.cppm" FullPath="./module1.cppm">
+			<Report>
+				<Line Number="0" Count="-1">module;</Line>
+				<Line Number="1" Count="-1"></Line>
+				<Line Number="2" Count="-1">#include &lt;iostream&gt;</Line>
+				<Line Number="3" Count="-1">#include &lt;vector&gt;</Line>
+				<Line Number="4" Count="-1">#include &lt;string&gt;</Line>
+				<Line Number="5" Count="-1">#include &lt;memory&gt;</Line>
+				<Line Number="6" Count="-1">#include &lt;algorithm&gt;</Line>
+				<Line Number="7" Count="-1">#include &lt;stdexcept&gt;</Line>
+				<Line Number="8" Count="-1">#include &lt;chrono&gt;</Line>
+				<Line Number="9" Count="-1">#include &lt;fstream&gt;</Line>
+				<Line Number="10" Count="-1"></Line>
+				<Line Number="11" Count="-1">export module LibItems;</Line>
+				<Line Number="12" Count="-1"></Line>
+				<Line Number="13" Count="-1">using namespace std;</Line>
+				<Line Number="14" Count="-1"></Line>
+				<Line Number="15" Count="-1">export enum class ActionType { borrowItem, returnItem };</Line>
+				<Line Number="16" Count="-1"></Line>
+				<Line Number="17" Count="-1">export class Transaction {</Line>
+				<Line Number="18" Count="-1">private: </Line>
+				<Line Number="19" Count="-1">    string itemId;</Line>
+				<Line Number="20" Count="-1">    string userId;</Line>
+				<Line Number="21" Count="-1">    string date;</Line>
+				<Line Number="22" Count="-1">    ActionType actionType;</Line>
+				<Line Number="23" Count="-1">public:</Line>
+				<Line Number="24" Count="-1">    // Constructor: </Line>
+				<Line Number="25" Count="1">    Transaction(string itemid, string userid, string date, ActionType type)</Line>
+				<Line Number="26" Count="1">     : itemId(itemid), userId(userid), date(date), actionType(type) {}</Line>
+				<Line Number="27" Count="-1">     </Line>
+				<Line Number="28" Count="-1">    // Getters: </Line>
+				<Line Number="29" Count="1">    string getItemId() { return itemId; }</Line>
+				<Line Number="30" Count="1">    string getUserId() { return userId; }</Line>
+				<Line Number="31" Count="1">    string getDate() { return date; }</Line>
+				<Line Number="32" Count="1">    ActionType getType() { return actionType; }</Line>
+				<Line Number="33" Count="-1">};</Line>
+				<Line Number="34" Count="-1"></Line>
+				<Line Number="35" Count="-1">export class Item {</Line>
+				<Line Number="36" Count="-1">protected:</Line>
+				<Line Number="37" Count="-1">    // TODO: Add protected members</Line>
+				<Line Number="38" Count="-1">    string title;</Line>
+				<Line Number="39" Count="-1">    string id;</Line>
+				<Line Number="40" Count="-1">    bool isAvailable;</Line>
+				<Line Number="41" Count="-1">    int year;</Line>
+				<Line Number="42" Count="-1">    </Line>
+				<Line Number="43" Count="-1">public:</Line>
+				<Line Number="44" Count="-1">    // TODO: Constructor</Line>
+				<Line Number="45" Count="5">    Item(const string&amp; itemTitle, const string&amp; itemId, int publicationYear)</Line>
+				<Line Number="46" Count="5">        : title(itemTitle), id(itemId), year(publicationYear) {</Line>
+				<Line Number="47" Count="5">        isAvailable = true;</Line>
+				<Line Number="48" Count="5">    }</Line>
+				<Line Number="49" Count="-1">    </Line>
+				<Line Number="50" Count="-1">    // TODO: Virtual destructor</Line>
+				<Line Number="51" Count="10">    virtual ~Item() = default;</Line>
+				<Line Number="52" Count="-1">    </Line>
+				<Line Number="53" Count="-1">    // TODO: Pure virtual functions</Line>
+				<Line Number="54" Count="-1">    virtual string getType() const = 0;</Line>
+				<Line Number="55" Count="-1">    virtual double calculateLateFee(int daysLate) const = 0;</Line>
+				<Line Number="56" Count="-1">    virtual string getDisplayInfo() const = 0;</Line>
+				<Line Number="57" Count="-1">    </Line>
+				<Line Number="58" Count="-1">    // TODO: Regular virtual functions</Line>
+				<Line Number="59" Count="2">    virtual void checkout() { isAvailable = false; }</Line>
+				<Line Number="60" Count="4">    virtual void returnItem() { isAvailable = true; }</Line>
+				<Line Number="61" Count="-1">    </Line>
+				<Line Number="62" Count="-1">    // TODO: Non-virtual functions</Line>
+				<Line Number="63" Count="9">    string getId() const { return id; }</Line>
+				<Line Number="64" Count="7">    string getTitle() const { return title; }</Line>
+				<Line Number="65" Count="13">    bool getIsAvailable() const { return isAvailable; }</Line>
+				<Line Number="66" Count="1">    int getYear() const { return year; }</Line>
+				<Line Number="67" Count="-1">};</Line>
+				<Line Number="68" Count="-1"></Line>
+				<Line Number="69" Count="-1">// class Book</Line>
+				<Line Number="70" Count="-1">export class Book : public Item {</Line>
+				<Line Number="71" Count="-1">private:</Line>
+				<Line Number="72" Count="-1">    string author;</Line>
+				<Line Number="73" Count="-1">    string isbn;</Line>
+				<Line Number="74" Count="-1">    int pages;</Line>
+				<Line Number="75" Count="-1">    </Line>
+				<Line Number="76" Count="-1">public:</Line>
+				<Line Number="77" Count="3">    Book(const string&amp; title, const string&amp; id, int year, </Line>
+				<Line Number="78" Count="-1">    const string&amp; bookAuthor, const string&amp; bookIsbn, int pageCount) </Line>
+				<Line Number="79" Count="3">        : Item(title, id, year), author(bookAuthor), isbn(bookIsbn), pages(pageCount) {}</Line>
+				<Line Number="80" Count="-1">    </Line>
+				<Line Number="81" Count="3">    string getType() const override { return "Book"; }</Line>
+				<Line Number="82" Count="2">    double calculateLateFee(int daysLate) const override { </Line>
+				<Line Number="83" Count="2">        return (static_cast&lt;double&gt;(daysLate) * 50.0); </Line>
+				<Line Number="84" Count="-1">    }</Line>
+				<Line Number="85" Count="1">    string getDisplayInfo() const override { </Line>
+				<Line Number="86" Count="1">        return ("Book: " + title </Line>
+				<Line Number="87" Count="3">            + "\nAuthor: " + author);</Line>
+				<Line Number="88" Count="-1">    }</Line>
+				<Line Number="89" Count="-1">    </Line>
+				<Line Number="90" Count="1">    string getAuthor() const { return author; }</Line>
+				<Line Number="91" Count="1">    string getIsbn() const { return isbn; }</Line>
+				<Line Number="92" Count="1">    int getPages() const { return pages; }</Line>
+				<Line Number="93" Count="-1">};</Line>
+				<Line Number="94" Count="-1"></Line>
+				<Line Number="95" Count="-1">export class Magazine : public Item {</Line>
+				<Line Number="96" Count="-1">private:</Line>
+				<Line Number="97" Count="-1">    int issueNumber;</Line>
+				<Line Number="98" Count="-1">    string month;</Line>
+				<Line Number="99" Count="-1">    </Line>
+				<Line Number="100" Count="-1">public:</Line>
+				<Line Number="101" Count="1">    Magazine(const string&amp; title, const string&amp; id, int year, </Line>
+				<Line Number="102" Count="-1">        string&amp; month, int number)</Line>
+				<Line Number="103" Count="1">        : Item(title, id, year), month(month), issueNumber(number) {}</Line>
+				<Line Number="104" Count="-1">        </Line>
+				<Line Number="105" Count="3">    string getType() const override { return "Magazine"; }</Line>
+				<Line Number="106" Count="-1">    </Line>
+				<Line Number="107" Count="1">    double calculateLateFee(int daysLate) const override { </Line>
+				<Line Number="108" Count="1">        return (static_cast&lt;double&gt;(daysLate) * 30.0);</Line>
+				<Line Number="109" Count="-1">    }</Line>
+				<Line Number="110" Count="1">    string getDisplayInfo() const override { </Line>
+				<Line Number="111" Count="1">        return ("Magazine: " + month);</Line>
+				<Line Number="112" Count="-1">    }</Line>
+				<Line Number="113" Count="-1">};</Line>
+				<Line Number="114" Count="-1"></Line>
+				<Line Number="115" Count="-1">export class DVD : public Item {</Line>
+				<Line Number="116" Count="-1">private:</Line>
+				<Line Number="117" Count="-1">    string director;</Line>
+				<Line Number="118" Count="-1">    int duration; // in minutes</Line>
+				<Line Number="119" Count="-1">    string rating;</Line>
+				<Line Number="120" Count="-1">    </Line>
+				<Line Number="121" Count="-1">public:</Line>
+				<Line Number="122" Count="1">    DVD(const string&amp; title, const string&amp; id, int year, </Line>
+				<Line Number="123" Count="-1">        string&amp; director, int dur, string&amp; rating)</Line>
+				<Line Number="124" Count="1">        : Item(title, id, year), director(director), duration(dur), rating(rating) {}</Line>
+				<Line Number="125" Count="-1">        </Line>
+				<Line Number="126" Count="3">    string getType() const override { return "DVD"; }</Line>
+				<Line Number="127" Count="-1">    </Line>
+				<Line Number="128" Count="1">    double calculateLateFee(int daysLate) const override { </Line>
+				<Line Number="129" Count="1">        return (static_cast&lt;double&gt;(daysLate) * 100.0);</Line>
+				<Line Number="130" Count="-1">    }</Line>
+				<Line Number="131" Count="1">    string getDisplayInfo() const override { </Line>
+				<Line Number="132" Count="2">        return ("DVD: " + title + "\ndirector: " + director + "\nrating: " + rating);</Line>
+				<Line Number="133" Count="-1">    }</Line>
+				<Line Number="134" Count="-1">};</Line>
+				<Line Number="135" Count="-1"></Line>
+				<Line Number="136" Count="-1">export class Library {</Line>
+				<Line Number="137" Count="-1">private:</Line>
+				<Line Number="138" Count="-1">    vector&lt;unique_ptr&lt;Item&gt;&gt; items;</Line>
+				<Line Number="139" Count="-1">    string libraryName;</Line>
+				<Line Number="140" Count="-1">    int maxItems;</Line>
+				<Line Number="141" Count="-1">    int checkedOutItems;</Line>
+				<Line Number="142" Count="-1">    int availableItems;</Line>
+				<Line Number="143" Count="-1">    </Line>
+				<Line Number="144" Count="-1">public:</Line>
+				<Line Number="145" Count="1">    Library(const string&amp; name, int capacity = 1000)</Line>
+				<Line Number="146" Count="1">        : libraryName(name), maxItems(capacity), checkedOutItems(0), availableItems(0)</Line>
+				<Line Number="147" Count="-1">    {</Line>
+				<Line Number="148" Count="1">        items.reserve(capacity);</Line>
+				<Line Number="149" Count="1">    }</Line>
+				<Line Number="150" Count="-1">    </Line>
+				<Line Number="151" Count="2">    void addItem(unique_ptr&lt;Item&gt;&amp; item) { </Line>
+				<Line Number="152" Count="-1">        // make sure item is not pointing to nullptr</Line>
+				<Line Number="153" Count="2">        if (item) {</Line>
+				<Line Number="154" Count="-1">            // add item to vector</Line>
+				<Line Number="155" Count="2">            item-&gt;returnItem();</Line>
+				<Line Number="156" Count="4">            items.push_back(move(item)); </Line>
+				<Line Number="157" Count="2">            availableItems++;</Line>
+				<Line Number="158" Count="-1">        }</Line>
+				<Line Number="159" Count="2">    }</Line>
+				<Line Number="160" Count="-1">    </Line>
+				<Line Number="161" Count="4">    Item* findItemById(const string&amp; id) { </Line>
+				<Line Number="162" Count="12">        for (const auto&amp; item : items) {</Line>
+				<Line Number="163" Count="7">            if (item-&gt;getId() == id) {</Line>
+				<Line Number="164" Count="3">                return item.get();</Line>
+				<Line Number="165" Count="-1">            }</Line>
+				<Line Number="166" Count="-1">        }</Line>
+				<Line Number="167" Count="1">        cout &lt;&lt; "No item with id '" + id + "' found in Library!" &lt;&lt; endl;</Line>
+				<Line Number="168" Count="1">        return nullptr;</Line>
+				<Line Number="169" Count="-1">    }</Line>
+				<Line Number="170" Count="-1">    </Line>
+				<Line Number="171" Count="3">    vector&lt;Item*&gt; findItemsByTitle(const string&amp; title) { </Line>
+				<Line Number="172" Count="3">        vector&lt;Item*&gt; matches;</Line>
+				<Line Number="173" Count="3">        matches.reserve(3);</Line>
+				<Line Number="174" Count="12">        for (const auto&amp; item : items) {</Line>
+				<Line Number="175" Count="6">            if ( (item-&gt;getTitle()).find(title) != string::npos ) {</Line>
+				<Line Number="176" Count="3">                matches.push_back(item.get());</Line>
+				<Line Number="177" Count="-1">            }</Line>
+				<Line Number="178" Count="-1">        }</Line>
+				<Line Number="179" Count="3">        if (matches.size() == 0) {</Line>
+				<Line Number="180" Count="1">            cout &lt;&lt; "No item with title '" + title + "' found in Library!" &lt;&lt; endl;</Line>
+				<Line Number="181" Count="-1">        }</Line>
+				<Line Number="182" Count="3">        return matches;</Line>
+				<Line Number="183" Count="-1">    }</Line>
+				<Line Number="184" Count="-1">    </Line>
+				<Line Number="185" Count="1">    bool checkoutItem(const string&amp; id) { </Line>
+				<Line Number="186" Count="1">        Item* item = findItemById(id);</Line>
+				<Line Number="187" Count="1">        if (item == nullptr) {</Line>
+				<Line Number="188" Count="0">            return false;</Line>
+				<Line Number="189" Count="-1">        }</Line>
+				<Line Number="190" Count="1">        item-&gt;checkout();</Line>
+				<Line Number="191" Count="1">        checkedOutItems++;</Line>
+				<Line Number="192" Count="1">        availableItems--;</Line>
+				<Line Number="193" Count="1">        return true;</Line>
+				<Line Number="194" Count="-1">    }</Line>
+				<Line Number="195" Count="-1">    </Line>
+				<Line Number="196" Count="1">    bool returnItem(const string&amp; id) { </Line>
+				<Line Number="197" Count="1">        Item* item = findItemById(id);</Line>
+				<Line Number="198" Count="1">        if (item == nullptr) {</Line>
+				<Line Number="199" Count="0">            return false;</Line>
+				<Line Number="200" Count="-1">        }</Line>
+				<Line Number="201" Count="1">        item-&gt;returnItem();</Line>
+				<Line Number="202" Count="1">        availableItems++;</Line>
+				<Line Number="203" Count="1">        checkedOutItems--;</Line>
+				<Line Number="204" Count="1">        return true;</Line>
+				<Line Number="205" Count="-1">    }</Line>
+				<Line Number="206" Count="-1">    </Line>
+				<Line Number="207" Count="1">    vector&lt;Item*&gt; getAvailableItems() const { </Line>
+				<Line Number="208" Count="1">        vector&lt;Item*&gt; availableItems;</Line>
+				<Line Number="209" Count="1">        availableItems.reserve(6);</Line>
+				<Line Number="210" Count="4">        for (const auto&amp; item : items) {</Line>
+				<Line Number="211" Count="2">            if (item-&gt;getIsAvailable()) {</Line>
+				<Line Number="212" Count="2">                availableItems.push_back(item.get());</Line>
+				<Line Number="213" Count="-1">            }</Line>
+				<Line Number="214" Count="-1">        }</Line>
+				<Line Number="215" Count="1">        if (availableItems.size() == 0) {</Line>
+				<Line Number="216" Count="0">            cout &lt;&lt; "No available items" &lt;&lt; endl;</Line>
+				<Line Number="217" Count="-1">        }</Line>
+				<Line Number="218" Count="1">        return availableItems;</Line>
+				<Line Number="219" Count="-1">    }</Line>
+				<Line Number="220" Count="-1">    </Line>
+				<Line Number="221" Count="2">    vector&lt;Item*&gt; getCheckedOutItems() const { </Line>
+				<Line Number="222" Count="2">        vector&lt;Item*&gt; checkedItems;</Line>
+				<Line Number="223" Count="2">        checkedItems.reserve(6);</Line>
+				<Line Number="224" Count="8">        for (const auto&amp; item : items) {</Line>
+				<Line Number="225" Count="4">            if (!(item-&gt;getIsAvailable())) {</Line>
+				<Line Number="226" Count="1">                checkedItems.push_back(item.get());</Line>
+				<Line Number="227" Count="-1">            }</Line>
+				<Line Number="228" Count="-1">        }</Line>
+				<Line Number="229" Count="2">        if (checkedItems.size() == 0) {</Line>
+				<Line Number="230" Count="1">            cout &lt;&lt; "No checkedOut items" &lt;&lt; endl;</Line>
+				<Line Number="231" Count="-1">        }</Line>
+				<Line Number="232" Count="2">        return checkedItems;</Line>
+				<Line Number="233" Count="-1">    }</Line>
+				<Line Number="234" Count="-1">    </Line>
+				<Line Number="235" Count="3">    size_t getTotalItems() const { return items.size(); }</Line>
+				<Line Number="236" Count="-1">    </Line>
+				<Line Number="237" Count="3">    size_t getAvailableCount() const { return availableItems; }</Line>
+				<Line Number="238" Count="-1">    </Line>
+				<Line Number="239" Count="3">    size_t getCheckedOutCount() const { return checkedOutItems; }</Line>
+				<Line Number="240" Count="-1">    </Line>
+				<Line Number="241" Count="2">    double calculateTotalLateFees(int daysLate) const { </Line>
+				<Line Number="242" Count="2">        double lateFees = 0;</Line>
+				<Line Number="243" Count="8">        for (const auto&amp; item : items) {</Line>
+				<Line Number="244" Count="4">            if (!(item-&gt;getIsAvailable())) {</Line>
+				<Line Number="245" Count="1">                lateFees += item-&gt;calculateLateFee(daysLate);</Line>
+				<Line Number="246" Count="-1">            }</Line>
+				<Line Number="247" Count="-1">        }</Line>
+				<Line Number="248" Count="2">        return lateFees;</Line>
+				<Line Number="249" Count="-1">    }</Line>
+				<Line Number="250" Count="-1">};</Line>
+				<Line Number="251" Count="-1"></Line>
+			</Report>
+		</File>
+		<File Name="module1_utest.cpp" FullPath="./tests/module1_utest.cpp">
+			<Report>
+				<Line Number="0" Count="-1">#include &lt;iostream&gt;</Line>
+				<Line Number="1" Count="-1">#include &lt;vector&gt;</Line>
+				<Line Number="2" Count="-1">#include &lt;gtest/gtest.h&gt;</Line>
+				<Line Number="3" Count="-1"></Line>
+				<Line Number="4" Count="-1">import LibItems;</Line>
+				<Line Number="5" Count="-1"></Line>
+				<Line Number="6" Count="55">TEST(LibManagerTests, TransactionTests) {</Line>
+				<Line Number="7" Count="-1">    // Create object: </Line>
+				<Line Number="8" Count="4">    std::string itemId = "A01";</Line>
+				<Line Number="9" Count="4">    std::string userId = "JS02";</Line>
+				<Line Number="10" Count="4">    std::string date = "2025-11-09";</Line>
+				<Line Number="11" Count="2">    ActionType actionType = ActionType::borrowItem;</Line>
+				<Line Number="12" Count="2">    Transaction newTransaction(itemId, userId, date, actionType);</Line>
+				<Line Number="13" Count="-1">    </Line>
+				<Line Number="14" Count="-1">    // Test object: </Line>
+				<Line Number="15" Count="2">    EXPECT_EQ(newTransaction.getItemId(), itemId);</Line>
+				<Line Number="16" Count="2">    EXPECT_EQ(newTransaction.getUserId(), userId);</Line>
+				<Line Number="17" Count="2">    EXPECT_EQ(newTransaction.getDate(), date);</Line>
+				<Line Number="18" Count="2">    EXPECT_EQ(newTransaction.getType(), ActionType::borrowItem);</Line>
+				<Line Number="19" Count="2">}</Line>
+				<Line Number="20" Count="-1"></Line>
+				<Line Number="21" Count="8">TEST(LibManagerTests, BookTests) {</Line>
+				<Line Number="22" Count="-1"></Line>
+				<Line Number="23" Count="-1">    // Create object: Book</Line>
+				<Line Number="24" Count="4">    std::string title = "My Book Title";</Line>
+				<Line Number="25" Count="4">    std::string id = "A01";</Line>
+				<Line Number="26" Count="2">    int year = 1958;</Line>
+				<Line Number="27" Count="4">    std::string author = "Aristotle";</Line>
+				<Line Number="28" Count="4">    std::string isbn = "123456";</Line>
+				<Line Number="29" Count="2">    int pages = 256;</Line>
+				<Line Number="30" Count="2">    Book book(title, id, year, author, isbn, pages); </Line>
+				<Line Number="31" Count="-1">    </Line>
+				<Line Number="32" Count="-1">    // Test 1: getType</Line>
+				<Line Number="33" Count="2">    EXPECT_TRUE(book.getType() == "Book");</Line>
+				<Line Number="34" Count="-1">    </Line>
+				<Line Number="35" Count="-1">    // Test 2: </Line>
+				<Line Number="36" Count="4">    std::string infoStr = "Book: " + title + "\nAuthor: " + author;</Line>
+				<Line Number="37" Count="2">    EXPECT_TRUE(book.getDisplayInfo() == infoStr);</Line>
+				<Line Number="38" Count="2">    std::cout &lt;&lt; "DisplayInfo() output:\n" &lt;&lt; infoStr &lt;&lt; std::endl;</Line>
+				<Line Number="39" Count="-1">    </Line>
+				<Line Number="40" Count="-1">    // Test 3: Item pure virtual function implementations</Line>
+				<Line Number="41" Count="2">    EXPECT_TRUE(book.getAuthor() == author);</Line>
+				<Line Number="42" Count="2">    EXPECT_TRUE(book.getIsbn() == isbn);</Line>
+				<Line Number="43" Count="2">    EXPECT_TRUE(book.getPages() == pages);</Line>
+				<Line Number="44" Count="2">    double delta = 0.0001;</Line>
+				<Line Number="45" Count="2">    double result = book.calculateLateFee(2);</Line>
+				<Line Number="46" Count="2">    EXPECT_TRUE((result &gt; 100.0 - delta) &amp;&amp; (result &lt; 100.0 + delta));</Line>
+				<Line Number="47" Count="-1">    </Line>
+				<Line Number="48" Count="-1">    // Test 4: base class methods: </Line>
+				<Line Number="49" Count="2">    EXPECT_EQ(book.getId(), id); </Line>
+				<Line Number="50" Count="2">    EXPECT_EQ(book.getTitle(), title);</Line>
+				<Line Number="51" Count="2">    EXPECT_TRUE(book.getIsAvailable());</Line>
+				<Line Number="52" Count="2">    EXPECT_EQ(book.getYear(), year);</Line>
+				<Line Number="53" Count="-1">    </Line>
+				<Line Number="54" Count="-1">    // Test 5: base virtual methods: </Line>
+				<Line Number="55" Count="2">    book.checkout();</Line>
+				<Line Number="56" Count="2">    EXPECT_FALSE(book.getIsAvailable());</Line>
+				<Line Number="57" Count="2">    book.returnItem();</Line>
+				<Line Number="58" Count="2">    EXPECT_TRUE(book.getIsAvailable());</Line>
+				<Line Number="59" Count="2">}</Line>
+				<Line Number="60" Count="-1"></Line>
+				<Line Number="61" Count="8">TEST(LibManagerTests, MagTests) {</Line>
+				<Line Number="62" Count="-1"></Line>
+				<Line Number="63" Count="-1">    // Create object: Book</Line>
+				<Line Number="64" Count="4">    std::string title = "Spiderman the 3rd one";</Line>
+				<Line Number="65" Count="4">    std::string id = "X01";</Line>
+				<Line Number="66" Count="2">    int year = 1990;</Line>
+				<Line Number="67" Count="2">    int issueNr = 1;</Line>
+				<Line Number="68" Count="4">    std::string month = "November";</Line>
+				<Line Number="69" Count="2">    Magazine mag(title, id, year, month, issueNr); </Line>
+				<Line Number="70" Count="-1">    </Line>
+				<Line Number="71" Count="-1">    // Test 1: getType</Line>
+				<Line Number="72" Count="2">    EXPECT_TRUE(mag.getType() == "Magazine");</Line>
+				<Line Number="73" Count="-1">    </Line>
+				<Line Number="74" Count="-1">    // Test 2: displayInfo</Line>
+				<Line Number="75" Count="4">    std::string infoStr = "Magazine: " + month;</Line>
+				<Line Number="76" Count="2">    EXPECT_TRUE(mag.getDisplayInfo() == infoStr);</Line>
+				<Line Number="77" Count="2">    std::cout &lt;&lt; "DisplayInfo() output:\n" &lt;&lt; infoStr &lt;&lt; std::endl;</Line>
+				<Line Number="78" Count="-1">    </Line>
+				<Line Number="79" Count="-1">    // Test 3: calculateLateFee</Line>
+				<Line Number="80" Count="2">    double delta = 0.0001;</Line>
+				<Line Number="81" Count="2">    double result = mag.calculateLateFee(2);</Line>
+				<Line Number="82" Count="2">    EXPECT_TRUE((result &gt; 60.0 - delta) &amp;&amp; (result &lt; 60.0 + delta));</Line>
+				<Line Number="83" Count="2">}</Line>
+				<Line Number="84" Count="-1"></Line>
+				<Line Number="85" Count="8">TEST(LibManagerTests, dvdTests) {</Line>
+				<Line Number="86" Count="-1"></Line>
+				<Line Number="87" Count="-1">    // Create object: Book</Line>
+				<Line Number="88" Count="4">    std::string title = "Noo, not the goat!";</Line>
+				<Line Number="89" Count="4">    std::string director = "the Spielberg";</Line>
+				<Line Number="90" Count="4">    std::string id = "W01";</Line>
+				<Line Number="91" Count="2">    int year = 1993;</Line>
+				<Line Number="92" Count="2">    int duration = 126;</Line>
+				<Line Number="93" Count="4">    std::string rating = "MASTERPIECE!";</Line>
+				<Line Number="94" Count="2">    DVD dvd(title, id, year, director, duration, rating); </Line>
+				<Line Number="95" Count="-1">    </Line>
+				<Line Number="96" Count="-1">    // Test 1: getType</Line>
+				<Line Number="97" Count="2">    EXPECT_TRUE(dvd.getType() == "DVD");</Line>
+				<Line Number="98" Count="-1">    </Line>
+				<Line Number="99" Count="-1">    // Test 2: displayInfo</Line>
+				<Line Number="100" Count="4">    std::string infoStr = "DVD: " + title + "\ndirector: " + director + "\nrating: " + rating;</Line>
+				<Line Number="101" Count="2">    EXPECT_TRUE(dvd.getDisplayInfo() == infoStr);</Line>
+				<Line Number="102" Count="2">    std::cout &lt;&lt; "DisplayInfo() output:\n" &lt;&lt; infoStr &lt;&lt; std::endl;</Line>
+				<Line Number="103" Count="-1">    </Line>
+				<Line Number="104" Count="-1">    // Test 3: calculateLateFee</Line>
+				<Line Number="105" Count="2">    double delta = 0.0001;</Line>
+				<Line Number="106" Count="2">    double result = dvd.calculateLateFee(2);</Line>
+				<Line Number="107" Count="2">    EXPECT_TRUE((result &gt; 200.0 - delta) &amp;&amp; (result &lt; 200.0 + delta));</Line>
+				<Line Number="108" Count="2">}</Line>
+				<Line Number="109" Count="-1"></Line>
+				<Line Number="110" Count="8">TEST(LibManagerTests, ManagerTests) {</Line>
+				<Line Number="111" Count="-1">      </Line>
+				<Line Number="112" Count="-1">    // Create objects: Book 1 &amp; 2</Line>
+				<Line Number="113" Count="4">    std::string title = "My Book Title";</Line>
+				<Line Number="114" Count="4">    std::string id = "A01";</Line>
+				<Line Number="115" Count="2">    int year = 1958;</Line>
+				<Line Number="116" Count="4">    std::string author = "Aristotle";</Line>
+				<Line Number="117" Count="4">    std::string isbn = "123456";</Line>
+				<Line Number="118" Count="2">    int pages = 256;</Line>
+				<Line Number="119" Count="-1">    //auto rateProvider = std::make_shared&lt;MarketRateProvider&gt;(0.05);</Line>
+				<Line Number="120" Count="2">    std::unique_ptr&lt;Item&gt; bookPtr1</Line>
+				<Line Number="121" Count="2">        = std::make_unique&lt;Book&gt;(title, id, year, author, isbn, pages);  </Line>
+				<Line Number="122" Count="-1">    </Line>
+				<Line Number="123" Count="4">    std::string title2 = "My 2nd Book Title";</Line>
+				<Line Number="124" Count="4">    std::string id2 = "B02";</Line>
+				<Line Number="125" Count="2">    int year2 = 1966;</Line>
+				<Line Number="126" Count="4">    std::string author2 = "Plato";</Line>
+				<Line Number="127" Count="4">    std::string isbn2 = "987654";</Line>
+				<Line Number="128" Count="2">    int pages2 = 512; </Line>
+				<Line Number="129" Count="2">    std::unique_ptr&lt;Item&gt; bookPtr2 </Line>
+				<Line Number="130" Count="2">        = std::make_unique&lt;Book&gt;(title2, id2, year2, author2, isbn2, pages2);   </Line>
+				<Line Number="131" Count="-1">    </Line>
+				<Line Number="132" Count="-1">    // Add books to libraryManager: </Line>
+				<Line Number="133" Count="12">    Library libMan("MyMan", 100); </Line>
+				<Line Number="134" Count="2">    libMan.addItem(bookPtr1);</Line>
+				<Line Number="135" Count="2">    libMan.addItem(bookPtr2);</Line>
+				<Line Number="136" Count="-1">    </Line>
+				<Line Number="137" Count="-1">    // Test 1: </Line>
+				<Line Number="138" Count="2">    size_t nbrOfBooks = 2;</Line>
+				<Line Number="139" Count="2">    size_t checkedOut = 0;</Line>
+				<Line Number="140" Count="2">    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);</Line>
+				<Line Number="141" Count="2">    EXPECT_EQ(libMan.getAvailableCount(), nbrOfBooks);</Line>
+				<Line Number="142" Count="2">    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);</Line>
+				<Line Number="143" Count="-1">    </Line>
+				<Line Number="144" Count="-1">    // Test : find-functions: </Line>
+				<Line Number="145" Count="2">    Item* itemPtr = libMan.findItemById(id);</Line>
+				<Line Number="146" Count="2">    EXPECT_EQ(itemPtr-&gt;getId(), id);</Line>
+				<Line Number="147" Count="-1">    </Line>
+				<Line Number="148" Count="2">    itemPtr = libMan.findItemById("C01");</Line>
+				<Line Number="149" Count="2">    EXPECT_EQ(itemPtr, nullptr);</Line>
+				<Line Number="150" Count="-1">    </Line>
+				<Line Number="151" Count="2">    size_t numItems = 1;</Line>
+				<Line Number="152" Count="6">    std::vector&lt;Item*&gt; items = libMan.findItemsByTitle("2nd");</Line>
+				<Line Number="153" Count="2">    EXPECT_EQ(items.size(), numItems);</Line>
+				<Line Number="154" Count="2">    std::cout &lt;&lt; "Found: " &lt;&lt; numItems &lt;&lt; " items." &lt;&lt; std::endl;</Line>
+				<Line Number="155" Count="-1">    </Line>
+				<Line Number="156" Count="2">    numItems = 2;</Line>
+				<Line Number="157" Count="6">    std::vector&lt;Item*&gt; items2 = libMan.findItemsByTitle("Title");</Line>
+				<Line Number="158" Count="2">    EXPECT_EQ(items2.size(), numItems);</Line>
+				<Line Number="159" Count="2">    std::cout &lt;&lt; "Found: " &lt;&lt; numItems &lt;&lt; " items." &lt;&lt; std::endl;</Line>
+				<Line Number="160" Count="-1">    </Line>
+				<Line Number="161" Count="2">    numItems = 0;</Line>
+				<Line Number="162" Count="6">    std::vector&lt;Item*&gt; items3 = libMan.findItemsByTitle("Lord of The Rings");</Line>
+				<Line Number="163" Count="2">    EXPECT_EQ(items3.size(), numItems);</Line>
+				<Line Number="164" Count="2">    std::cout &lt;&lt; "Found: " &lt;&lt; numItems &lt;&lt; " items." &lt;&lt; std::endl;</Line>
+				<Line Number="165" Count="-1">    </Line>
+				<Line Number="166" Count="2">    EXPECT_TRUE(libMan.checkoutItem(id2));</Line>
+				<Line Number="167" Count="2">    nbrOfBooks = 2;</Line>
+				<Line Number="168" Count="2">    checkedOut = 1;</Line>
+				<Line Number="169" Count="2">    size_t numAvailable = 1;</Line>
+				<Line Number="170" Count="2">    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);</Line>
+				<Line Number="171" Count="2">    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);</Line>
+				<Line Number="172" Count="2">    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);</Line>
+				<Line Number="173" Count="-1">    </Line>
+				<Line Number="174" Count="4">    std::vector&lt;Item*&gt; checkedItems = libMan.getCheckedOutItems();</Line>
+				<Line Number="175" Count="2">    EXPECT_EQ(checkedItems.size(), 1);</Line>
+				<Line Number="176" Count="-1">    </Line>
+				<Line Number="177" Count="-1">    // calculateTotalLateFees</Line>
+				<Line Number="178" Count="2">    double delta = 0.0001;</Line>
+				<Line Number="179" Count="2">    double result = libMan.calculateTotalLateFees(2);</Line>
+				<Line Number="180" Count="2">    EXPECT_TRUE((result &gt; 100.0 - delta) &amp;&amp; (result &lt; 100.0 + delta));</Line>
+				<Line Number="181" Count="-1">    </Line>
+				<Line Number="182" Count="2">    EXPECT_TRUE(libMan.returnItem(id2));</Line>
+				<Line Number="183" Count="2">    nbrOfBooks = 2;</Line>
+				<Line Number="184" Count="2">    checkedOut = 0;</Line>
+				<Line Number="185" Count="2">    numAvailable = 2;</Line>
+				<Line Number="186" Count="2">    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);</Line>
+				<Line Number="187" Count="2">    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);</Line>
+				<Line Number="188" Count="2">    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);</Line>
+				<Line Number="189" Count="-1">    </Line>
+				<Line Number="190" Count="4">    std::vector&lt;Item*&gt; availableItems = libMan.getAvailableItems();</Line>
+				<Line Number="191" Count="2">    EXPECT_EQ(availableItems.size(), 2);</Line>
+				<Line Number="192" Count="-1">    </Line>
+				<Line Number="193" Count="4">    std::vector&lt;Item*&gt; checkedItems2 = libMan.getCheckedOutItems();</Line>
+				<Line Number="194" Count="2">    EXPECT_EQ(checkedItems2.size(), 0);</Line>
+				<Line Number="195" Count="-1">    </Line>
+				<Line Number="196" Count="-1">    // calculateTotalLateFees</Line>
+				<Line Number="197" Count="2">    result = libMan.calculateTotalLateFees(2);</Line>
+				<Line Number="198" Count="2">    EXPECT_TRUE((result &gt; 0.0 - delta) &amp;&amp; (result &lt; 0.0 + delta));</Line>
+				<Line Number="199" Count="-1">    </Line>
+				<Line Number="200" Count="-1">    /*double result = calculator.calculateCompoundInterest(100.0, 3);</Line>
+				<Line Number="201" Count="-1">    </Line>
+				<Line Number="202" Count="-1">    // This test fails due to inevitable round-off errors:</Line>
+				<Line Number="203" Count="-1">    //EXPECT_DOUBLE_EQ(result, 21.0);</Line>
+				<Line Number="204" Count="-1">    </Line>
+				<Line Number="205" Count="-1">    // This test will instead pass without errors: </Line>
+				<Line Number="206" Count="-1">    double delta = 0.0001;</Line>
+				<Line Number="207" Count="-1">    EXPECT_TRUE((result &gt; 21.0 - delta) &amp;&amp; (result &lt; 21.0 + delta));</Line>
+				<Line Number="208" Count="-1">    </Line>
+				<Line Number="209" Count="-1">    // portfolio sum test: </Line>
+				<Line Number="210" Count="-1">    std::array&lt;double, 2&gt; investments = {50, 80};</Line>
+				<Line Number="211" Count="-1">    double result2 = calculator.calculatePortfolioValue(investments);</Line>
+				<Line Number="212" Count="-1">    EXPECT_TRUE((result2 &gt; 130.0 - delta) &amp;&amp; (result2 &lt; 130.0 + delta));</Line>
+				<Line Number="213" Count="-1">    */</Line>
+				<Line Number="214" Count="2">}</Line>
+				<Line Number="215" Count="-1"></Line>
+			</Report>
+		</File>
+		<EndDateTime>Dec 15 01:17 CET</EndDateTime>
+		<EndTime>1797293835</EndTime>
+	</CoverageLog>
+</Site>

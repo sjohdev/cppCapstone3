@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/gtest/gtest-assertion-result.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Copyright 2005, Google Inc.
         -:    2:// All rights reserved.
         -:    3://
@@ -182,7 +182,7 @@
         -:  178:  }
         -:  179:
         -:  180:  // Returns true if and only if the assertion succeeded.
-       39:  181:  operator bool() const { return success_; }  // NOLINT
+       43:  181:  operator bool() const { return success_; }  // NOLINT
         -:  182:
         -:  183:  // Returns the assertion's negation. Used with EXPECT/ASSERT_FALSE.
         -:  184:  AssertionResult operator!() const;

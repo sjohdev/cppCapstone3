@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/allocator.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.cppm.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/module1.cppm.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Allocators -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2001-2026 Free Software Foundation, Inc.
@@ -174,7 +174,7 @@
         -:  170:      __attribute__((__always_inline__))
         -:  171:      _GLIBCXX20_CONSTEXPR
         -:  172:      allocator(const allocator& __a) _GLIBCXX_NOTHROW
-      38*:  173:      : __allocator_base<_Tp>(__a) { }
+    #####:  173:      : __allocator_base<_Tp>(__a) { }
         -:  174:
         -:  175:#if __cplusplus >= 201103L
         -:  176:      // Avoid implicit deprecation.
@@ -190,7 +190,7 @@
         -:  186:#if __cpp_constexpr_dynamic_alloc
         -:  187:      constexpr
         -:  188:#endif
-      41*:  189:      ~allocator() _GLIBCXX_NOTHROW { }
+       3*:  189:      ~allocator() _GLIBCXX_NOTHROW { }
         -:  190:
         -:  191:#if __cpp_constexpr_dynamic_alloc // >= C++20
         -:  192:      [[nodiscard,__gnu__::__always_inline__]]

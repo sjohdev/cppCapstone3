@@ -1,10 +1,37 @@
-Start testing: Dec 14 23:53 CET
+Start testing: Dec 15 01:17 CET
 ----------------------------------------------------------
-1/4 Testing: LibManagerTests.BookTests
-1/4 Test: LibManagerTests.BookTests
+1/5 Testing: LibManagerTests.TransactionTests
+1/5 Test: LibManagerTests.TransactionTests
+Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.TransactionTests" "--gtest_also_run_disabled_tests"
+Directory: /home/badblob/coding/cppdev/cppCapstone3/build
+"LibManagerTests.TransactionTests" start time: Dec 15 01:17 CET
+Output:
+----------------------------------------------------------
+Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = LibManagerTests.TransactionTests
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LibManagerTests
+[ RUN      ] LibManagerTests.TransactionTests
+[       OK ] LibManagerTests.TransactionTests (0 ms)
+[----------] 1 test from LibManagerTests (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LibManagerTests.TransactionTests" end time: Dec 15 01:17 CET
+"LibManagerTests.TransactionTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: LibManagerTests.BookTests
+2/5 Test: LibManagerTests.BookTests
 Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.BookTests" "--gtest_also_run_disabled_tests"
 Directory: /home/badblob/coding/cppdev/cppCapstone3/build
-"LibManagerTests.BookTests" start time: Dec 14 23:53 CET
+"LibManagerTests.BookTests" start time: Dec 15 01:17 CET
 Output:
 ----------------------------------------------------------
 Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
@@ -23,18 +50,18 @@ Author: Aristotle
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"LibManagerTests.BookTests" end time: Dec 14 23:53 CET
+"LibManagerTests.BookTests" end time: Dec 15 01:17 CET
 "LibManagerTests.BookTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/4 Testing: LibManagerTests.MagTests
-2/4 Test: LibManagerTests.MagTests
+3/5 Testing: LibManagerTests.MagTests
+3/5 Test: LibManagerTests.MagTests
 Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.MagTests" "--gtest_also_run_disabled_tests"
 Directory: /home/badblob/coding/cppdev/cppCapstone3/build
-"LibManagerTests.MagTests" start time: Dec 14 23:53 CET
+"LibManagerTests.MagTests" start time: Dec 15 01:17 CET
 Output:
 ----------------------------------------------------------
 Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
@@ -55,15 +82,15 @@ Magazine: November
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"LibManagerTests.MagTests" end time: Dec 14 23:53 CET
+"LibManagerTests.MagTests" end time: Dec 15 01:17 CET
 "LibManagerTests.MagTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/4 Testing: LibManagerTests.dvdTests
-3/4 Test: LibManagerTests.dvdTests
+4/5 Testing: LibManagerTests.dvdTests
+4/5 Test: LibManagerTests.dvdTests
 Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.dvdTests" "--gtest_also_run_disabled_tests"
 Directory: /home/badblob/coding/cppdev/cppCapstone3/build
-"LibManagerTests.dvdTests" start time: Dec 14 23:53 CET
+"LibManagerTests.dvdTests" start time: Dec 15 01:17 CET
 Output:
 ----------------------------------------------------------
 Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
@@ -86,15 +113,15 @@ rating: MASTERPIECE!
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"LibManagerTests.dvdTests" end time: Dec 14 23:53 CET
+"LibManagerTests.dvdTests" end time: Dec 15 01:17 CET
 "LibManagerTests.dvdTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/4 Testing: LibManagerTests.ManagerTests
-4/4 Test: LibManagerTests.ManagerTests
+5/5 Testing: LibManagerTests.ManagerTests
+5/5 Test: LibManagerTests.ManagerTests
 Command: "/home/badblob/coding/cppdev/cppCapstone3/build/unit_tests" "--gtest_filter=LibManagerTests.ManagerTests" "--gtest_also_run_disabled_tests"
 Directory: /home/badblob/coding/cppdev/cppCapstone3/build
-"LibManagerTests.ManagerTests" start time: Dec 14 23:53 CET
+"LibManagerTests.ManagerTests" start time: Dec 15 01:17 CET
 Output:
 ----------------------------------------------------------
 Running main() from /builddir/build/BUILD/gtest-1.17.0-build/googletest-1.17.0/googletest/src/gtest_main.cc
@@ -119,8 +146,8 @@ No checkedOut items
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"LibManagerTests.ManagerTests" end time: Dec 14 23:53 CET
+"LibManagerTests.ManagerTests" end time: Dec 15 01:17 CET
 "LibManagerTests.ManagerTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 14 23:53 CET
+End testing: Dec 15 01:17 CET

@@ -1,444 +1,485 @@
         -:    0:Source:/home/badblob/coding/cppdev/cppCapstone3/tests/module1_utest.cpp
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:#include <iostream>
         -:    2:#include <vector>
         -:    3:#include <gtest/gtest.h>
         -:    4:
         -:    5:import LibItems;
         -:    6:
-       4*:    7:TEST(LibManagerTests, BookTests) {
-        -:    8:
-        -:    9:    // Create object: Book
-        2:   10:    std::string title = "My Book Title";
-        2:   11:    std::string id = "A01";
-        1:   12:    int year = 1958;
-        2:   13:    std::string author = "Aristotle";
-        2:   14:    std::string isbn = "123456";
-        1:   15:    int pages = 256;
-        1:   16:    Book book(title, id, year, author, isbn, pages); 
-        -:   17:    
-        -:   18:    // Test 1: getType
-       1*:   19:    EXPECT_TRUE(book.getType() == "Book");
-        -:   20:    
-        -:   21:    // Test 2: 
-        2:   22:    std::string infoStr = "Book: " + title + "\nAuthor: " + author;
-       1*:   23:    EXPECT_TRUE(book.getDisplayInfo() == infoStr);
-        1:   24:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
-        -:   25:    
-        -:   26:    // Test 3: Item pure virtual function implementations
-       1*:   27:    EXPECT_TRUE(book.getAuthor() == author);
-       1*:   28:    EXPECT_TRUE(book.getIsbn() == isbn);
-       1*:   29:    EXPECT_TRUE(book.getPages() == pages);
-        1:   30:    double delta = 0.0001;
-        1:   31:    double result = book.calculateLateFee(2);
-       1*:   32:    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
-        -:   33:    
-        -:   34:    // Test 4: base class methods: 
-       1*:   35:    EXPECT_EQ(book.getId(), id); 
-       1*:   36:    EXPECT_EQ(book.getTitle(), title);
-       1*:   37:    EXPECT_TRUE(book.getIsAvailable());
-       1*:   38:    EXPECT_EQ(book.getYear(), year);
-        -:   39:    
-        -:   40:    // Test 5: base virtual methods: 
-        1:   41:    book.checkout();
-       1*:   42:    EXPECT_FALSE(book.getIsAvailable());
-        1:   43:    book.returnItem();
-       1*:   44:    EXPECT_TRUE(book.getIsAvailable());
-        1:   45:}
+      51*:    7:TEST(LibManagerTests, TransactionTests) {
+        -:    8:    // Create object: 
+        2:    9:    std::string itemId = "A01";
+        2:   10:    std::string userId = "JS02";
+        2:   11:    std::string date = "2025-11-09";
+        1:   12:    ActionType actionType = ActionType::borrowItem;
+        1:   13:    Transaction newTransaction(itemId, userId, date, actionType);
+        -:   14:    
+        -:   15:    // Test object: 
+       1*:   16:    EXPECT_EQ(newTransaction.getItemId(), itemId);
+       1*:   17:    EXPECT_EQ(newTransaction.getUserId(), userId);
+       1*:   18:    EXPECT_EQ(newTransaction.getDate(), date);
+       1*:   19:    EXPECT_EQ(newTransaction.getType(), ActionType::borrowItem);
+        1:   20:}
+------------------
+_ZN37LibManagerTests_TransactionTests_TestC2Ev:
+        1:    7:TEST(LibManagerTests, TransactionTests) {
+------------------
+_ZN37LibManagerTests_TransactionTests_TestD0Ev:
+        1:    7:TEST(LibManagerTests, TransactionTests) {
+------------------
+_ZN37LibManagerTests_TransactionTests_TestD2Ev:
+        1:    7:TEST(LibManagerTests, TransactionTests) {
+------------------
+_ZN37LibManagerTests_TransactionTests_Test8TestBodyEv:
+        1:    7:TEST(LibManagerTests, TransactionTests) {
+        -:    8:    // Create object: 
+        2:    9:    std::string itemId = "A01";
+        2:   10:    std::string userId = "JS02";
+        2:   11:    std::string date = "2025-11-09";
+        1:   12:    ActionType actionType = ActionType::borrowItem;
+        1:   13:    Transaction newTransaction(itemId, userId, date, actionType);
+        -:   14:    
+        -:   15:    // Test object: 
+       1*:   16:    EXPECT_EQ(newTransaction.getItemId(), itemId);
+       1*:   17:    EXPECT_EQ(newTransaction.getUserId(), userId);
+       1*:   18:    EXPECT_EQ(newTransaction.getDate(), date);
+       1*:   19:    EXPECT_EQ(newTransaction.getType(), ActionType::borrowItem);
+        1:   20:}
+------------------
+        -:   21:
+        4:   22:TEST(LibManagerTests, BookTests) {
+        -:   23:
+        -:   24:    // Create object: Book
+        2:   25:    std::string title = "My Book Title";
+        2:   26:    std::string id = "A01";
+        1:   27:    int year = 1958;
+        2:   28:    std::string author = "Aristotle";
+        2:   29:    std::string isbn = "123456";
+        1:   30:    int pages = 256;
+        1:   31:    Book book(title, id, year, author, isbn, pages); 
+        -:   32:    
+        -:   33:    // Test 1: getType
+       1*:   34:    EXPECT_TRUE(book.getType() == "Book");
+        -:   35:    
+        -:   36:    // Test 2: 
+        2:   37:    std::string infoStr = "Book: " + title + "\nAuthor: " + author;
+       1*:   38:    EXPECT_TRUE(book.getDisplayInfo() == infoStr);
+        1:   39:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+        -:   40:    
+        -:   41:    // Test 3: Item pure virtual function implementations
+       1*:   42:    EXPECT_TRUE(book.getAuthor() == author);
+       1*:   43:    EXPECT_TRUE(book.getIsbn() == isbn);
+       1*:   44:    EXPECT_TRUE(book.getPages() == pages);
+        1:   45:    double delta = 0.0001;
+        1:   46:    double result = book.calculateLateFee(2);
+       1*:   47:    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
+        -:   48:    
+        -:   49:    // Test 4: base class methods: 
+       1*:   50:    EXPECT_EQ(book.getId(), id); 
+       1*:   51:    EXPECT_EQ(book.getTitle(), title);
+       1*:   52:    EXPECT_TRUE(book.getIsAvailable());
+       1*:   53:    EXPECT_EQ(book.getYear(), year);
+        -:   54:    
+        -:   55:    // Test 5: base virtual methods: 
+        1:   56:    book.checkout();
+       1*:   57:    EXPECT_FALSE(book.getIsAvailable());
+        1:   58:    book.returnItem();
+       1*:   59:    EXPECT_TRUE(book.getIsAvailable());
+        1:   60:}
 ------------------
 _ZN30LibManagerTests_BookTests_TestC2Ev:
-        1:    7:TEST(LibManagerTests, BookTests) {
+        1:   22:TEST(LibManagerTests, BookTests) {
 ------------------
 _ZN30LibManagerTests_BookTests_TestD0Ev:
-        1:    7:TEST(LibManagerTests, BookTests) {
+        1:   22:TEST(LibManagerTests, BookTests) {
 ------------------
 _ZN30LibManagerTests_BookTests_TestD2Ev:
-        1:    7:TEST(LibManagerTests, BookTests) {
+        1:   22:TEST(LibManagerTests, BookTests) {
 ------------------
 _ZN30LibManagerTests_BookTests_Test8TestBodyEv:
-        1:    7:TEST(LibManagerTests, BookTests) {
-        -:    8:
-        -:    9:    // Create object: Book
-        2:   10:    std::string title = "My Book Title";
-        2:   11:    std::string id = "A01";
-        1:   12:    int year = 1958;
-        2:   13:    std::string author = "Aristotle";
-        2:   14:    std::string isbn = "123456";
-        1:   15:    int pages = 256;
-        1:   16:    Book book(title, id, year, author, isbn, pages); 
-        -:   17:    
-        -:   18:    // Test 1: getType
-       1*:   19:    EXPECT_TRUE(book.getType() == "Book");
-        -:   20:    
-        -:   21:    // Test 2: 
-        2:   22:    std::string infoStr = "Book: " + title + "\nAuthor: " + author;
-       1*:   23:    EXPECT_TRUE(book.getDisplayInfo() == infoStr);
-        1:   24:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
-        -:   25:    
-        -:   26:    // Test 3: Item pure virtual function implementations
-       1*:   27:    EXPECT_TRUE(book.getAuthor() == author);
-       1*:   28:    EXPECT_TRUE(book.getIsbn() == isbn);
-       1*:   29:    EXPECT_TRUE(book.getPages() == pages);
-        1:   30:    double delta = 0.0001;
-        1:   31:    double result = book.calculateLateFee(2);
-       1*:   32:    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
-        -:   33:    
-        -:   34:    // Test 4: base class methods: 
-       1*:   35:    EXPECT_EQ(book.getId(), id); 
-       1*:   36:    EXPECT_EQ(book.getTitle(), title);
-       1*:   37:    EXPECT_TRUE(book.getIsAvailable());
-       1*:   38:    EXPECT_EQ(book.getYear(), year);
-        -:   39:    
-        -:   40:    // Test 5: base virtual methods: 
-        1:   41:    book.checkout();
-       1*:   42:    EXPECT_FALSE(book.getIsAvailable());
-        1:   43:    book.returnItem();
-       1*:   44:    EXPECT_TRUE(book.getIsAvailable());
-        1:   45:}
+        1:   22:TEST(LibManagerTests, BookTests) {
+        -:   23:
+        -:   24:    // Create object: Book
+        2:   25:    std::string title = "My Book Title";
+        2:   26:    std::string id = "A01";
+        1:   27:    int year = 1958;
+        2:   28:    std::string author = "Aristotle";
+        2:   29:    std::string isbn = "123456";
+        1:   30:    int pages = 256;
+        1:   31:    Book book(title, id, year, author, isbn, pages); 
+        -:   32:    
+        -:   33:    // Test 1: getType
+       1*:   34:    EXPECT_TRUE(book.getType() == "Book");
+        -:   35:    
+        -:   36:    // Test 2: 
+        2:   37:    std::string infoStr = "Book: " + title + "\nAuthor: " + author;
+       1*:   38:    EXPECT_TRUE(book.getDisplayInfo() == infoStr);
+        1:   39:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+        -:   40:    
+        -:   41:    // Test 3: Item pure virtual function implementations
+       1*:   42:    EXPECT_TRUE(book.getAuthor() == author);
+       1*:   43:    EXPECT_TRUE(book.getIsbn() == isbn);
+       1*:   44:    EXPECT_TRUE(book.getPages() == pages);
+        1:   45:    double delta = 0.0001;
+        1:   46:    double result = book.calculateLateFee(2);
+       1*:   47:    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
+        -:   48:    
+        -:   49:    // Test 4: base class methods: 
+       1*:   50:    EXPECT_EQ(book.getId(), id); 
+       1*:   51:    EXPECT_EQ(book.getTitle(), title);
+       1*:   52:    EXPECT_TRUE(book.getIsAvailable());
+       1*:   53:    EXPECT_EQ(book.getYear(), year);
+        -:   54:    
+        -:   55:    // Test 5: base virtual methods: 
+        1:   56:    book.checkout();
+       1*:   57:    EXPECT_FALSE(book.getIsAvailable());
+        1:   58:    book.returnItem();
+       1*:   59:    EXPECT_TRUE(book.getIsAvailable());
+        1:   60:}
 ------------------
-        -:   46:
-        4:   47:TEST(LibManagerTests, MagTests) {
-        -:   48:
-        -:   49:    // Create object: Book
-        2:   50:    std::string title = "Spiderman the 3rd one";
-        2:   51:    std::string id = "X01";
-        1:   52:    int year = 1990;
-        1:   53:    int issueNr = 1;
-        2:   54:    std::string month = "November";
-        1:   55:    Magazine mag(title, id, year, month, issueNr); 
-        -:   56:    
-        -:   57:    // Test 1: getType
-       1*:   58:    EXPECT_TRUE(mag.getType() == "Magazine");
-        -:   59:    
-        -:   60:    // Test 2: displayInfo
-        2:   61:    std::string infoStr = "Magazine: " + month;
-       1*:   62:    EXPECT_TRUE(mag.getDisplayInfo() == infoStr);
-        1:   63:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
-        -:   64:    
-        -:   65:    // Test 3: calculateLateFee
-        1:   66:    double delta = 0.0001;
-        1:   67:    double result = mag.calculateLateFee(2);
-       1*:   68:    EXPECT_TRUE((result > 60.0 - delta) && (result < 60.0 + delta));
-        1:   69:}
+        -:   61:
+        4:   62:TEST(LibManagerTests, MagTests) {
+        -:   63:
+        -:   64:    // Create object: Book
+        2:   65:    std::string title = "Spiderman the 3rd one";
+        2:   66:    std::string id = "X01";
+        1:   67:    int year = 1990;
+        1:   68:    int issueNr = 1;
+        2:   69:    std::string month = "November";
+        1:   70:    Magazine mag(title, id, year, month, issueNr); 
+        -:   71:    
+        -:   72:    // Test 1: getType
+       1*:   73:    EXPECT_TRUE(mag.getType() == "Magazine");
+        -:   74:    
+        -:   75:    // Test 2: displayInfo
+        2:   76:    std::string infoStr = "Magazine: " + month;
+       1*:   77:    EXPECT_TRUE(mag.getDisplayInfo() == infoStr);
+        1:   78:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+        -:   79:    
+        -:   80:    // Test 3: calculateLateFee
+        1:   81:    double delta = 0.0001;
+        1:   82:    double result = mag.calculateLateFee(2);
+       1*:   83:    EXPECT_TRUE((result > 60.0 - delta) && (result < 60.0 + delta));
+        1:   84:}
 ------------------
 _ZN29LibManagerTests_MagTests_TestC2Ev:
-        1:   47:TEST(LibManagerTests, MagTests) {
+        1:   62:TEST(LibManagerTests, MagTests) {
 ------------------
 _ZN29LibManagerTests_MagTests_TestD0Ev:
-        1:   47:TEST(LibManagerTests, MagTests) {
+        1:   62:TEST(LibManagerTests, MagTests) {
 ------------------
 _ZN29LibManagerTests_MagTests_TestD2Ev:
-        1:   47:TEST(LibManagerTests, MagTests) {
+        1:   62:TEST(LibManagerTests, MagTests) {
 ------------------
 _ZN29LibManagerTests_MagTests_Test8TestBodyEv:
-        1:   47:TEST(LibManagerTests, MagTests) {
-        -:   48:
-        -:   49:    // Create object: Book
-        2:   50:    std::string title = "Spiderman the 3rd one";
-        2:   51:    std::string id = "X01";
-        1:   52:    int year = 1990;
-        1:   53:    int issueNr = 1;
-        2:   54:    std::string month = "November";
-        1:   55:    Magazine mag(title, id, year, month, issueNr); 
-        -:   56:    
-        -:   57:    // Test 1: getType
-       1*:   58:    EXPECT_TRUE(mag.getType() == "Magazine");
-        -:   59:    
-        -:   60:    // Test 2: displayInfo
-        2:   61:    std::string infoStr = "Magazine: " + month;
-       1*:   62:    EXPECT_TRUE(mag.getDisplayInfo() == infoStr);
-        1:   63:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
-        -:   64:    
-        -:   65:    // Test 3: calculateLateFee
-        1:   66:    double delta = 0.0001;
-        1:   67:    double result = mag.calculateLateFee(2);
-       1*:   68:    EXPECT_TRUE((result > 60.0 - delta) && (result < 60.0 + delta));
-        1:   69:}
+        1:   62:TEST(LibManagerTests, MagTests) {
+        -:   63:
+        -:   64:    // Create object: Book
+        2:   65:    std::string title = "Spiderman the 3rd one";
+        2:   66:    std::string id = "X01";
+        1:   67:    int year = 1990;
+        1:   68:    int issueNr = 1;
+        2:   69:    std::string month = "November";
+        1:   70:    Magazine mag(title, id, year, month, issueNr); 
+        -:   71:    
+        -:   72:    // Test 1: getType
+       1*:   73:    EXPECT_TRUE(mag.getType() == "Magazine");
+        -:   74:    
+        -:   75:    // Test 2: displayInfo
+        2:   76:    std::string infoStr = "Magazine: " + month;
+       1*:   77:    EXPECT_TRUE(mag.getDisplayInfo() == infoStr);
+        1:   78:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+        -:   79:    
+        -:   80:    // Test 3: calculateLateFee
+        1:   81:    double delta = 0.0001;
+        1:   82:    double result = mag.calculateLateFee(2);
+       1*:   83:    EXPECT_TRUE((result > 60.0 - delta) && (result < 60.0 + delta));
+        1:   84:}
 ------------------
-        -:   70:
-        4:   71:TEST(LibManagerTests, dvdTests) {
-        -:   72:
-        -:   73:    // Create object: Book
-        2:   74:    std::string title = "Noo, not the goat!";
-        2:   75:    std::string director = "the Spielberg";
-        2:   76:    std::string id = "W01";
-        1:   77:    int year = 1993;
-        1:   78:    int duration = 126;
-        2:   79:    std::string rating = "MASTERPIECE!";
-        1:   80:    DVD dvd(title, id, year, director, duration, rating); 
-        -:   81:    
-        -:   82:    // Test 1: getType
-       1*:   83:    EXPECT_TRUE(dvd.getType() == "DVD");
-        -:   84:    
-        -:   85:    // Test 2: displayInfo
-        2:   86:    std::string infoStr = "DVD: " + title + "\ndirector: " + director + "\nrating: " + rating;
-       1*:   87:    EXPECT_TRUE(dvd.getDisplayInfo() == infoStr);
-        1:   88:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
-        -:   89:    
-        -:   90:    // Test 3: calculateLateFee
-        1:   91:    double delta = 0.0001;
-        1:   92:    double result = dvd.calculateLateFee(2);
-       1*:   93:    EXPECT_TRUE((result > 200.0 - delta) && (result < 200.0 + delta));
-        1:   94:}
+        -:   85:
+        4:   86:TEST(LibManagerTests, dvdTests) {
+        -:   87:
+        -:   88:    // Create object: Book
+        2:   89:    std::string title = "Noo, not the goat!";
+        2:   90:    std::string director = "the Spielberg";
+        2:   91:    std::string id = "W01";
+        1:   92:    int year = 1993;
+        1:   93:    int duration = 126;
+        2:   94:    std::string rating = "MASTERPIECE!";
+        1:   95:    DVD dvd(title, id, year, director, duration, rating); 
+        -:   96:    
+        -:   97:    // Test 1: getType
+       1*:   98:    EXPECT_TRUE(dvd.getType() == "DVD");
+        -:   99:    
+        -:  100:    // Test 2: displayInfo
+        2:  101:    std::string infoStr = "DVD: " + title + "\ndirector: " + director + "\nrating: " + rating;
+       1*:  102:    EXPECT_TRUE(dvd.getDisplayInfo() == infoStr);
+        1:  103:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+        -:  104:    
+        -:  105:    // Test 3: calculateLateFee
+        1:  106:    double delta = 0.0001;
+        1:  107:    double result = dvd.calculateLateFee(2);
+       1*:  108:    EXPECT_TRUE((result > 200.0 - delta) && (result < 200.0 + delta));
+        1:  109:}
 ------------------
 _ZN29LibManagerTests_dvdTests_TestC2Ev:
-        1:   71:TEST(LibManagerTests, dvdTests) {
+        1:   86:TEST(LibManagerTests, dvdTests) {
 ------------------
 _ZN29LibManagerTests_dvdTests_TestD0Ev:
-        1:   71:TEST(LibManagerTests, dvdTests) {
+        1:   86:TEST(LibManagerTests, dvdTests) {
 ------------------
 _ZN29LibManagerTests_dvdTests_TestD2Ev:
-        1:   71:TEST(LibManagerTests, dvdTests) {
+        1:   86:TEST(LibManagerTests, dvdTests) {
 ------------------
 _ZN29LibManagerTests_dvdTests_Test8TestBodyEv:
-        1:   71:TEST(LibManagerTests, dvdTests) {
-        -:   72:
-        -:   73:    // Create object: Book
-        2:   74:    std::string title = "Noo, not the goat!";
-        2:   75:    std::string director = "the Spielberg";
-        2:   76:    std::string id = "W01";
-        1:   77:    int year = 1993;
-        1:   78:    int duration = 126;
-        2:   79:    std::string rating = "MASTERPIECE!";
-        1:   80:    DVD dvd(title, id, year, director, duration, rating); 
-        -:   81:    
-        -:   82:    // Test 1: getType
-       1*:   83:    EXPECT_TRUE(dvd.getType() == "DVD");
-        -:   84:    
-        -:   85:    // Test 2: displayInfo
-        2:   86:    std::string infoStr = "DVD: " + title + "\ndirector: " + director + "\nrating: " + rating;
-       1*:   87:    EXPECT_TRUE(dvd.getDisplayInfo() == infoStr);
-        1:   88:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
-        -:   89:    
-        -:   90:    // Test 3: calculateLateFee
-        1:   91:    double delta = 0.0001;
-        1:   92:    double result = dvd.calculateLateFee(2);
-       1*:   93:    EXPECT_TRUE((result > 200.0 - delta) && (result < 200.0 + delta));
-        1:   94:}
+        1:   86:TEST(LibManagerTests, dvdTests) {
+        -:   87:
+        -:   88:    // Create object: Book
+        2:   89:    std::string title = "Noo, not the goat!";
+        2:   90:    std::string director = "the Spielberg";
+        2:   91:    std::string id = "W01";
+        1:   92:    int year = 1993;
+        1:   93:    int duration = 126;
+        2:   94:    std::string rating = "MASTERPIECE!";
+        1:   95:    DVD dvd(title, id, year, director, duration, rating); 
+        -:   96:    
+        -:   97:    // Test 1: getType
+       1*:   98:    EXPECT_TRUE(dvd.getType() == "DVD");
+        -:   99:    
+        -:  100:    // Test 2: displayInfo
+        2:  101:    std::string infoStr = "DVD: " + title + "\ndirector: " + director + "\nrating: " + rating;
+       1*:  102:    EXPECT_TRUE(dvd.getDisplayInfo() == infoStr);
+        1:  103:    std::cout << "DisplayInfo() output:\n" << infoStr << std::endl;
+        -:  104:    
+        -:  105:    // Test 3: calculateLateFee
+        1:  106:    double delta = 0.0001;
+        1:  107:    double result = dvd.calculateLateFee(2);
+       1*:  108:    EXPECT_TRUE((result > 200.0 - delta) && (result < 200.0 + delta));
+        1:  109:}
 ------------------
-        -:   95:
-        4:   96:TEST(LibManagerTests, ManagerTests) {
-        -:   97:      
-        -:   98:    // Create objects: Book 1 & 2
-        2:   99:    std::string title = "My Book Title";
-        2:  100:    std::string id = "A01";
-        1:  101:    int year = 1958;
-        2:  102:    std::string author = "Aristotle";
-        2:  103:    std::string isbn = "123456";
-        1:  104:    int pages = 256;
-        -:  105:    //auto rateProvider = std::make_shared<MarketRateProvider>(0.05);
-        1:  106:    std::unique_ptr<Item> bookPtr1
-        1:  107:        = std::make_unique<Book>(title, id, year, author, isbn, pages);  
-        -:  108:    
-        2:  109:    std::string title2 = "My 2nd Book Title";
-        2:  110:    std::string id2 = "B02";
-        1:  111:    int year2 = 1966;
-        2:  112:    std::string author2 = "Plato";
-        2:  113:    std::string isbn2 = "987654";
-        1:  114:    int pages2 = 512; 
-        1:  115:    std::unique_ptr<Item> bookPtr2 
-        1:  116:        = std::make_unique<Book>(title2, id2, year2, author2, isbn2, pages2);   
-        -:  117:    
-        -:  118:    // Add books to libraryManager: 
-       10:  119:    Library libMan("MyMan", 100); 
-        1:  120:    libMan.addItem(bookPtr1);
-        1:  121:    libMan.addItem(bookPtr2);
-        -:  122:    
-        -:  123:    // Test 1: 
-        1:  124:    size_t nbrOfBooks = 2;
-        1:  125:    size_t checkedOut = 0;
-       1*:  126:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
-       1*:  127:    EXPECT_EQ(libMan.getAvailableCount(), nbrOfBooks);
-       1*:  128:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
-        -:  129:    
-        -:  130:    // Test : find-functions: 
-        1:  131:    Item* itemPtr = libMan.findItemById(id);
-       1*:  132:    EXPECT_EQ(itemPtr->getId(), id);
-        -:  133:    
-        1:  134:    itemPtr = libMan.findItemById("C01");
-       1*:  135:    EXPECT_EQ(itemPtr, nullptr);
-        -:  136:    
-        1:  137:    size_t numItems = 1;
-        3:  138:    std::vector<Item*> items = libMan.findItemsByTitle("2nd");
-       1*:  139:    EXPECT_EQ(items.size(), numItems);
-        1:  140:    std::cout << "Found: " << numItems << " items." << std::endl;
-        -:  141:    
-        1:  142:    numItems = 2;
-        3:  143:    std::vector<Item*> items2 = libMan.findItemsByTitle("Title");
-       1*:  144:    EXPECT_EQ(items2.size(), numItems);
-        1:  145:    std::cout << "Found: " << numItems << " items." << std::endl;
-        -:  146:    
-        1:  147:    numItems = 0;
-        3:  148:    std::vector<Item*> items3 = libMan.findItemsByTitle("Lord of The Rings");
-       1*:  149:    EXPECT_EQ(items3.size(), numItems);
-        1:  150:    std::cout << "Found: " << numItems << " items." << std::endl;
+        -:  110:
+        4:  111:TEST(LibManagerTests, ManagerTests) {
+        -:  112:      
+        -:  113:    // Create objects: Book 1 & 2
+        2:  114:    std::string title = "My Book Title";
+        2:  115:    std::string id = "A01";
+        1:  116:    int year = 1958;
+        2:  117:    std::string author = "Aristotle";
+        2:  118:    std::string isbn = "123456";
+        1:  119:    int pages = 256;
+        -:  120:    //auto rateProvider = std::make_shared<MarketRateProvider>(0.05);
+        1:  121:    std::unique_ptr<Item> bookPtr1
+        1:  122:        = std::make_unique<Book>(title, id, year, author, isbn, pages);  
+        -:  123:    
+        2:  124:    std::string title2 = "My 2nd Book Title";
+        2:  125:    std::string id2 = "B02";
+        1:  126:    int year2 = 1966;
+        2:  127:    std::string author2 = "Plato";
+        2:  128:    std::string isbn2 = "987654";
+        1:  129:    int pages2 = 512; 
+        1:  130:    std::unique_ptr<Item> bookPtr2 
+        1:  131:        = std::make_unique<Book>(title2, id2, year2, author2, isbn2, pages2);   
+        -:  132:    
+        -:  133:    // Add books to libraryManager: 
+       10:  134:    Library libMan("MyMan", 100); 
+        1:  135:    libMan.addItem(bookPtr1);
+        1:  136:    libMan.addItem(bookPtr2);
+        -:  137:    
+        -:  138:    // Test 1: 
+        1:  139:    size_t nbrOfBooks = 2;
+        1:  140:    size_t checkedOut = 0;
+       1*:  141:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
+       1*:  142:    EXPECT_EQ(libMan.getAvailableCount(), nbrOfBooks);
+       1*:  143:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
+        -:  144:    
+        -:  145:    // Test : find-functions: 
+        1:  146:    Item* itemPtr = libMan.findItemById(id);
+       1*:  147:    EXPECT_EQ(itemPtr->getId(), id);
+        -:  148:    
+        1:  149:    itemPtr = libMan.findItemById("C01");
+       1*:  150:    EXPECT_EQ(itemPtr, nullptr);
         -:  151:    
-       1*:  152:    EXPECT_TRUE(libMan.checkoutItem(id2));
-        1:  153:    nbrOfBooks = 2;
-        1:  154:    checkedOut = 1;
-        1:  155:    size_t numAvailable = 1;
-       1*:  156:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
-       1*:  157:    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
-       1*:  158:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
-        -:  159:    
-        2:  160:    std::vector<Item*> checkedItems = libMan.getCheckedOutItems();
-       1*:  161:    EXPECT_EQ(checkedItems.size(), 1);
-        -:  162:    
-        -:  163:    // calculateTotalLateFees
-        1:  164:    double delta = 0.0001;
-        1:  165:    double result = libMan.calculateTotalLateFees(2);
-       1*:  166:    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
-        -:  167:    
-       1*:  168:    EXPECT_TRUE(libMan.returnItem(id2));
-        1:  169:    nbrOfBooks = 2;
-        1:  170:    checkedOut = 0;
-        1:  171:    numAvailable = 2;
-       1*:  172:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
-       1*:  173:    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
-       1*:  174:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
-        -:  175:    
-        2:  176:    std::vector<Item*> availableItems = libMan.getAvailableItems();
-       1*:  177:    EXPECT_EQ(availableItems.size(), 2);
-        -:  178:    
-        2:  179:    std::vector<Item*> checkedItems2 = libMan.getCheckedOutItems();
-       1*:  180:    EXPECT_EQ(checkedItems2.size(), 0);
-        -:  181:    
-        -:  182:    // calculateTotalLateFees
-        1:  183:    result = libMan.calculateTotalLateFees(2);
-       1*:  184:    EXPECT_TRUE((result > 0.0 - delta) && (result < 0.0 + delta));
-        -:  185:    
-        -:  186:    /*double result = calculator.calculateCompoundInterest(100.0, 3);
-        -:  187:    
-        -:  188:    // This test fails due to inevitable round-off errors:
-        -:  189:    //EXPECT_DOUBLE_EQ(result, 21.0);
+        1:  152:    size_t numItems = 1;
+        3:  153:    std::vector<Item*> items = libMan.findItemsByTitle("2nd");
+       1*:  154:    EXPECT_EQ(items.size(), numItems);
+        1:  155:    std::cout << "Found: " << numItems << " items." << std::endl;
+        -:  156:    
+        1:  157:    numItems = 2;
+        3:  158:    std::vector<Item*> items2 = libMan.findItemsByTitle("Title");
+       1*:  159:    EXPECT_EQ(items2.size(), numItems);
+        1:  160:    std::cout << "Found: " << numItems << " items." << std::endl;
+        -:  161:    
+        1:  162:    numItems = 0;
+        3:  163:    std::vector<Item*> items3 = libMan.findItemsByTitle("Lord of The Rings");
+       1*:  164:    EXPECT_EQ(items3.size(), numItems);
+        1:  165:    std::cout << "Found: " << numItems << " items." << std::endl;
+        -:  166:    
+       1*:  167:    EXPECT_TRUE(libMan.checkoutItem(id2));
+        1:  168:    nbrOfBooks = 2;
+        1:  169:    checkedOut = 1;
+        1:  170:    size_t numAvailable = 1;
+       1*:  171:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
+       1*:  172:    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
+       1*:  173:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
+        -:  174:    
+        2:  175:    std::vector<Item*> checkedItems = libMan.getCheckedOutItems();
+       1*:  176:    EXPECT_EQ(checkedItems.size(), 1);
+        -:  177:    
+        -:  178:    // calculateTotalLateFees
+        1:  179:    double delta = 0.0001;
+        1:  180:    double result = libMan.calculateTotalLateFees(2);
+       1*:  181:    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
+        -:  182:    
+       1*:  183:    EXPECT_TRUE(libMan.returnItem(id2));
+        1:  184:    nbrOfBooks = 2;
+        1:  185:    checkedOut = 0;
+        1:  186:    numAvailable = 2;
+       1*:  187:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
+       1*:  188:    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
+       1*:  189:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
         -:  190:    
-        -:  191:    // This test will instead pass without errors: 
-        -:  192:    double delta = 0.0001;
-        -:  193:    EXPECT_TRUE((result > 21.0 - delta) && (result < 21.0 + delta));
-        -:  194:    
-        -:  195:    // portfolio sum test: 
-        -:  196:    std::array<double, 2> investments = {50, 80};
-        -:  197:    double result2 = calculator.calculatePortfolioValue(investments);
-        -:  198:    EXPECT_TRUE((result2 > 130.0 - delta) && (result2 < 130.0 + delta));
-        -:  199:    */
-        1:  200:}
+        2:  191:    std::vector<Item*> availableItems = libMan.getAvailableItems();
+       1*:  192:    EXPECT_EQ(availableItems.size(), 2);
+        -:  193:    
+        2:  194:    std::vector<Item*> checkedItems2 = libMan.getCheckedOutItems();
+       1*:  195:    EXPECT_EQ(checkedItems2.size(), 0);
+        -:  196:    
+        -:  197:    // calculateTotalLateFees
+        1:  198:    result = libMan.calculateTotalLateFees(2);
+       1*:  199:    EXPECT_TRUE((result > 0.0 - delta) && (result < 0.0 + delta));
+        -:  200:    
+        -:  201:    /*double result = calculator.calculateCompoundInterest(100.0, 3);
+        -:  202:    
+        -:  203:    // This test fails due to inevitable round-off errors:
+        -:  204:    //EXPECT_DOUBLE_EQ(result, 21.0);
+        -:  205:    
+        -:  206:    // This test will instead pass without errors: 
+        -:  207:    double delta = 0.0001;
+        -:  208:    EXPECT_TRUE((result > 21.0 - delta) && (result < 21.0 + delta));
+        -:  209:    
+        -:  210:    // portfolio sum test: 
+        -:  211:    std::array<double, 2> investments = {50, 80};
+        -:  212:    double result2 = calculator.calculatePortfolioValue(investments);
+        -:  213:    EXPECT_TRUE((result2 > 130.0 - delta) && (result2 < 130.0 + delta));
+        -:  214:    */
+        1:  215:}
 ------------------
 _ZN33LibManagerTests_ManagerTests_TestC2Ev:
-        1:   96:TEST(LibManagerTests, ManagerTests) {
+        1:  111:TEST(LibManagerTests, ManagerTests) {
 ------------------
 _ZN33LibManagerTests_ManagerTests_TestD0Ev:
-        1:   96:TEST(LibManagerTests, ManagerTests) {
+        1:  111:TEST(LibManagerTests, ManagerTests) {
 ------------------
 _ZN33LibManagerTests_ManagerTests_TestD2Ev:
-        1:   96:TEST(LibManagerTests, ManagerTests) {
+        1:  111:TEST(LibManagerTests, ManagerTests) {
 ------------------
 _ZN33LibManagerTests_ManagerTests_Test8TestBodyEv:
-        1:   96:TEST(LibManagerTests, ManagerTests) {
-        -:   97:      
-        -:   98:    // Create objects: Book 1 & 2
-        2:   99:    std::string title = "My Book Title";
-        2:  100:    std::string id = "A01";
-        1:  101:    int year = 1958;
-        2:  102:    std::string author = "Aristotle";
-        2:  103:    std::string isbn = "123456";
-        1:  104:    int pages = 256;
-        -:  105:    //auto rateProvider = std::make_shared<MarketRateProvider>(0.05);
-        1:  106:    std::unique_ptr<Item> bookPtr1
-        1:  107:        = std::make_unique<Book>(title, id, year, author, isbn, pages);  
-        -:  108:    
-        2:  109:    std::string title2 = "My 2nd Book Title";
-        2:  110:    std::string id2 = "B02";
-        1:  111:    int year2 = 1966;
-        2:  112:    std::string author2 = "Plato";
-        2:  113:    std::string isbn2 = "987654";
-        1:  114:    int pages2 = 512; 
-        1:  115:    std::unique_ptr<Item> bookPtr2 
-        1:  116:        = std::make_unique<Book>(title2, id2, year2, author2, isbn2, pages2);   
-        -:  117:    
-        -:  118:    // Add books to libraryManager: 
-        2:  119:    Library libMan("MyMan", 100); 
-        1:  120:    libMan.addItem(bookPtr1);
-        1:  121:    libMan.addItem(bookPtr2);
-        -:  122:    
-        -:  123:    // Test 1: 
-        1:  124:    size_t nbrOfBooks = 2;
-        1:  125:    size_t checkedOut = 0;
-       1*:  126:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
-       1*:  127:    EXPECT_EQ(libMan.getAvailableCount(), nbrOfBooks);
-       1*:  128:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
-        -:  129:    
-        -:  130:    // Test : find-functions: 
-        1:  131:    Item* itemPtr = libMan.findItemById(id);
-       1*:  132:    EXPECT_EQ(itemPtr->getId(), id);
-        -:  133:    
-        1:  134:    itemPtr = libMan.findItemById("C01");
-       1*:  135:    EXPECT_EQ(itemPtr, nullptr);
-        -:  136:    
-        1:  137:    size_t numItems = 1;
-        3:  138:    std::vector<Item*> items = libMan.findItemsByTitle("2nd");
-       1*:  139:    EXPECT_EQ(items.size(), numItems);
-        1:  140:    std::cout << "Found: " << numItems << " items." << std::endl;
-        -:  141:    
-        1:  142:    numItems = 2;
-        3:  143:    std::vector<Item*> items2 = libMan.findItemsByTitle("Title");
-       1*:  144:    EXPECT_EQ(items2.size(), numItems);
-        1:  145:    std::cout << "Found: " << numItems << " items." << std::endl;
-        -:  146:    
-        1:  147:    numItems = 0;
-        3:  148:    std::vector<Item*> items3 = libMan.findItemsByTitle("Lord of The Rings");
-       1*:  149:    EXPECT_EQ(items3.size(), numItems);
-        1:  150:    std::cout << "Found: " << numItems << " items." << std::endl;
+        1:  111:TEST(LibManagerTests, ManagerTests) {
+        -:  112:      
+        -:  113:    // Create objects: Book 1 & 2
+        2:  114:    std::string title = "My Book Title";
+        2:  115:    std::string id = "A01";
+        1:  116:    int year = 1958;
+        2:  117:    std::string author = "Aristotle";
+        2:  118:    std::string isbn = "123456";
+        1:  119:    int pages = 256;
+        -:  120:    //auto rateProvider = std::make_shared<MarketRateProvider>(0.05);
+        1:  121:    std::unique_ptr<Item> bookPtr1
+        1:  122:        = std::make_unique<Book>(title, id, year, author, isbn, pages);  
+        -:  123:    
+        2:  124:    std::string title2 = "My 2nd Book Title";
+        2:  125:    std::string id2 = "B02";
+        1:  126:    int year2 = 1966;
+        2:  127:    std::string author2 = "Plato";
+        2:  128:    std::string isbn2 = "987654";
+        1:  129:    int pages2 = 512; 
+        1:  130:    std::unique_ptr<Item> bookPtr2 
+        1:  131:        = std::make_unique<Book>(title2, id2, year2, author2, isbn2, pages2);   
+        -:  132:    
+        -:  133:    // Add books to libraryManager: 
+        2:  134:    Library libMan("MyMan", 100); 
+        1:  135:    libMan.addItem(bookPtr1);
+        1:  136:    libMan.addItem(bookPtr2);
+        -:  137:    
+        -:  138:    // Test 1: 
+        1:  139:    size_t nbrOfBooks = 2;
+        1:  140:    size_t checkedOut = 0;
+       1*:  141:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
+       1*:  142:    EXPECT_EQ(libMan.getAvailableCount(), nbrOfBooks);
+       1*:  143:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
+        -:  144:    
+        -:  145:    // Test : find-functions: 
+        1:  146:    Item* itemPtr = libMan.findItemById(id);
+       1*:  147:    EXPECT_EQ(itemPtr->getId(), id);
+        -:  148:    
+        1:  149:    itemPtr = libMan.findItemById("C01");
+       1*:  150:    EXPECT_EQ(itemPtr, nullptr);
         -:  151:    
-       1*:  152:    EXPECT_TRUE(libMan.checkoutItem(id2));
-        1:  153:    nbrOfBooks = 2;
-        1:  154:    checkedOut = 1;
-        1:  155:    size_t numAvailable = 1;
-       1*:  156:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
-       1*:  157:    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
-       1*:  158:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
-        -:  159:    
-        2:  160:    std::vector<Item*> checkedItems = libMan.getCheckedOutItems();
-       1*:  161:    EXPECT_EQ(checkedItems.size(), 1);
-        -:  162:    
-        -:  163:    // calculateTotalLateFees
-        1:  164:    double delta = 0.0001;
-        1:  165:    double result = libMan.calculateTotalLateFees(2);
-       1*:  166:    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
-        -:  167:    
-       1*:  168:    EXPECT_TRUE(libMan.returnItem(id2));
-        1:  169:    nbrOfBooks = 2;
-        1:  170:    checkedOut = 0;
-        1:  171:    numAvailable = 2;
-       1*:  172:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
-       1*:  173:    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
-       1*:  174:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
-        -:  175:    
-        2:  176:    std::vector<Item*> availableItems = libMan.getAvailableItems();
-       1*:  177:    EXPECT_EQ(availableItems.size(), 2);
-        -:  178:    
-        2:  179:    std::vector<Item*> checkedItems2 = libMan.getCheckedOutItems();
-       1*:  180:    EXPECT_EQ(checkedItems2.size(), 0);
-        -:  181:    
-        -:  182:    // calculateTotalLateFees
-        1:  183:    result = libMan.calculateTotalLateFees(2);
-       1*:  184:    EXPECT_TRUE((result > 0.0 - delta) && (result < 0.0 + delta));
-        -:  185:    
-        -:  186:    /*double result = calculator.calculateCompoundInterest(100.0, 3);
-        -:  187:    
-        -:  188:    // This test fails due to inevitable round-off errors:
-        -:  189:    //EXPECT_DOUBLE_EQ(result, 21.0);
+        1:  152:    size_t numItems = 1;
+        3:  153:    std::vector<Item*> items = libMan.findItemsByTitle("2nd");
+       1*:  154:    EXPECT_EQ(items.size(), numItems);
+        1:  155:    std::cout << "Found: " << numItems << " items." << std::endl;
+        -:  156:    
+        1:  157:    numItems = 2;
+        3:  158:    std::vector<Item*> items2 = libMan.findItemsByTitle("Title");
+       1*:  159:    EXPECT_EQ(items2.size(), numItems);
+        1:  160:    std::cout << "Found: " << numItems << " items." << std::endl;
+        -:  161:    
+        1:  162:    numItems = 0;
+        3:  163:    std::vector<Item*> items3 = libMan.findItemsByTitle("Lord of The Rings");
+       1*:  164:    EXPECT_EQ(items3.size(), numItems);
+        1:  165:    std::cout << "Found: " << numItems << " items." << std::endl;
+        -:  166:    
+       1*:  167:    EXPECT_TRUE(libMan.checkoutItem(id2));
+        1:  168:    nbrOfBooks = 2;
+        1:  169:    checkedOut = 1;
+        1:  170:    size_t numAvailable = 1;
+       1*:  171:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
+       1*:  172:    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
+       1*:  173:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
+        -:  174:    
+        2:  175:    std::vector<Item*> checkedItems = libMan.getCheckedOutItems();
+       1*:  176:    EXPECT_EQ(checkedItems.size(), 1);
+        -:  177:    
+        -:  178:    // calculateTotalLateFees
+        1:  179:    double delta = 0.0001;
+        1:  180:    double result = libMan.calculateTotalLateFees(2);
+       1*:  181:    EXPECT_TRUE((result > 100.0 - delta) && (result < 100.0 + delta));
+        -:  182:    
+       1*:  183:    EXPECT_TRUE(libMan.returnItem(id2));
+        1:  184:    nbrOfBooks = 2;
+        1:  185:    checkedOut = 0;
+        1:  186:    numAvailable = 2;
+       1*:  187:    EXPECT_EQ(libMan.getTotalItems(), nbrOfBooks);
+       1*:  188:    EXPECT_EQ(libMan.getAvailableCount(), numAvailable);
+       1*:  189:    EXPECT_EQ(libMan.getCheckedOutCount(), checkedOut);
         -:  190:    
-        -:  191:    // This test will instead pass without errors: 
-        -:  192:    double delta = 0.0001;
-        -:  193:    EXPECT_TRUE((result > 21.0 - delta) && (result < 21.0 + delta));
-        -:  194:    
-        -:  195:    // portfolio sum test: 
-        -:  196:    std::array<double, 2> investments = {50, 80};
-        -:  197:    double result2 = calculator.calculatePortfolioValue(investments);
-        -:  198:    EXPECT_TRUE((result2 > 130.0 - delta) && (result2 < 130.0 + delta));
-        -:  199:    */
-        1:  200:}
+        2:  191:    std::vector<Item*> availableItems = libMan.getAvailableItems();
+       1*:  192:    EXPECT_EQ(availableItems.size(), 2);
+        -:  193:    
+        2:  194:    std::vector<Item*> checkedItems2 = libMan.getCheckedOutItems();
+       1*:  195:    EXPECT_EQ(checkedItems2.size(), 0);
+        -:  196:    
+        -:  197:    // calculateTotalLateFees
+        1:  198:    result = libMan.calculateTotalLateFees(2);
+       1*:  199:    EXPECT_TRUE((result > 0.0 - delta) && (result < 0.0 + delta));
+        -:  200:    
+        -:  201:    /*double result = calculator.calculateCompoundInterest(100.0, 3);
+        -:  202:    
+        -:  203:    // This test fails due to inevitable round-off errors:
+        -:  204:    //EXPECT_DOUBLE_EQ(result, 21.0);
+        -:  205:    
+        -:  206:    // This test will instead pass without errors: 
+        -:  207:    double delta = 0.0001;
+        -:  208:    EXPECT_TRUE((result > 21.0 - delta) && (result < 21.0 + delta));
+        -:  209:    
+        -:  210:    // portfolio sum test: 
+        -:  211:    std::array<double, 2> investments = {50, 80};
+        -:  212:    double result2 = calculator.calculatePortfolioValue(investments);
+        -:  213:    EXPECT_TRUE((result2 > 130.0 - delta) && (result2 < 130.0 + delta));
+        -:  214:    */
+        1:  215:}
 ------------------
-        -:  201:
+        -:  216:

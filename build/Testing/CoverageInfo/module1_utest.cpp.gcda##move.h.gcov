@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/move.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Move, forward and identity for C++11 + swap -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2007-2026 Free Software Foundation, Inc.
@@ -140,7 +140,7 @@
         -:  136:    [[__nodiscard__,__gnu__::__always_inline__]]
         -:  137:    constexpr typename std::remove_reference<_Tp>::type&&
         -:  138:    move(_Tp&& __t) noexcept
-     142*:  139:    { return static_cast<typename std::remove_reference<_Tp>::type&&>(__t); }
+     181*:  139:    { return static_cast<typename std::remove_reference<_Tp>::type&&>(__t); }
         -:  140:
         -:  141:
         -:  142:  template<typename _Tp>
@@ -178,7 +178,7 @@
         -:  174:    [[__nodiscard__,__gnu__::__always_inline__]]
         -:  175:    inline _GLIBCXX17_CONSTEXPR _Tp*
         -:  176:    addressof(_Tp& __r) noexcept
-      768:  177:    { return __builtin_addressof(__r); }
+     942*:  177:    { return __builtin_addressof(__r); }
         -:  178:
         -:  179:  // _GLIBCXX_RESOLVE_LIB_DEFECTS
         -:  180:  // 2598. addressof works on temporaries

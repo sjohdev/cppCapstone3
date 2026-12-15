@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/stl_algobase.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Core algorithmic facilities -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2001-2026 Free Software Foundation, Inc.
@@ -233,14 +233,14 @@
         -:  229:  template<typename _Tp>
         -:  230:    _GLIBCXX_NODISCARD _GLIBCXX14_CONSTEXPR
         -:  231:    inline const _Tp&
-      920:  232:    min(const _Tp& __a, const _Tp& __b)
+     1063:  232:    min(const _Tp& __a, const _Tp& __b)
         -:  233:    {
         -:  234:      // concept requirements
         -:  235:      __glibcxx_function_requires(_LessThanComparableConcept<_Tp>)
         -:  236:      //return __b < __a ? __b : __a;
-      920:  237:      if (__b < __a)
+     1063:  237:      if (__b < __a)
     #####:  238:	return __b;
-      920:  239:      return __a;
+     1063:  239:      return __a;
         -:  240:    }
         -:  241:
         -:  242:  /**

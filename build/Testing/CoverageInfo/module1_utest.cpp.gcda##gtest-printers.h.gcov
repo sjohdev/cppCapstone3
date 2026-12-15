@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/gtest/gtest-printers.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Copyright 2007, Google Inc.
         -:    2:// All rights reserved.
         -:    3://
@@ -333,13 +333,13 @@ _ZN7testing8internal52internal_stream_operator_without_lexical_name_lookup13Stre
         -:  312:struct RawBytesPrinter {
         -:  313:  // SFINAE on `sizeof` to make sure we have a complete type.
         -:  314:  template <typename T, size_t = sizeof(T)>
-        -:  315:  static void PrintValue(const T& value, ::std::ostream* os) {
-        -:  316:    PrintBytesInObjectTo(
+    #####:  315:  static void PrintValue(const T& value, ::std::ostream* os) {
+    #####:  316:    PrintBytesInObjectTo(
         -:  317:        static_cast<const unsigned char*>(
         -:  318:            // Load bearing cast to void* to support iOS
-        -:  319:            reinterpret_cast<const void*>(std::addressof(value))),
+    #####:  319:            reinterpret_cast<const void*>(std::addressof(value))),
         -:  320:        sizeof(value), os);
-        -:  321:  }
+    #####:  321:  }
         -:  322:};
         -:  323:
         -:  324:struct FallbackPrinter {
@@ -425,6 +425,20 @@ _ZN7testing8internal17PrintWithFallbackIiEEvRKT_PSo:
     #####:  362:  Printer::PrintValue(value, os);
     #####:  363:}
 ------------------
+_ZN7testing8internal17PrintWithFallbackIW8LibItems10ActionTypeEEvRKT_PSo:
+    #####:  352:void PrintWithFallback(const T& value, ::std::ostream* os) {
+        -:  353:  using Printer = typename FindFirstPrinter<
+        -:  354:      T, void, ContainerPrinter, FunctionPointerPrinter, PointerPrinter,
+        -:  355:      ProtobufPrinter,
+        -:  356:#ifdef GTEST_HAS_ABSL
+        -:  357:      ConvertibleToAbslStringifyPrinter,
+        -:  358:#endif  // GTEST_HAS_ABSL
+        -:  359:      internal_stream_operator_without_lexical_name_lookup::StreamPrinter,
+        -:  360:      ConvertibleToIntegerPrinter, ConvertibleToStringViewPrinter,
+        -:  361:      RawBytesPrinter, FallbackPrinter>::type;
+    #####:  362:  Printer::PrintValue(value, os);
+    #####:  363:}
+------------------
         -:  364:
         -:  365:// FormatForComparison<ToPrint, OtherOperand>::Format(value) formats a
         -:  366:// value of type ToPrint that is an operand of a comparison assertion
@@ -474,6 +488,11 @@ _ZN7testing8internal19FormatForComparisonImmE6FormatB5cxx11ERKm:
         -:  385:  }
 ------------------
 _ZN7testing8internal19FormatForComparisonIiiE6FormatB5cxx11ERKi:
+    #####:  383:  static ::std::string Format(const ToPrint& value) {
+    #####:  384:    return ::testing::PrintToString(value);
+        -:  385:  }
+------------------
+_ZN7testing8internal19FormatForComparisonIW8LibItems10ActionTypeS3_E6FormatB5cxx11ERKS3_:
     #####:  383:  static ::std::string Format(const ToPrint& value) {
     #####:  384:    return ::testing::PrintToString(value);
         -:  385:  }
@@ -601,6 +620,12 @@ _ZN7testing8internal33FormatForComparisonFailureMessageIiiEENSt7__cxx1112basic_s
     #####:  465:  return FormatForComparison<T1, T2>::Format(value);
         -:  466:}
 ------------------
+_ZN7testing8internal33FormatForComparisonFailureMessageIW8LibItems10ActionTypeS3_EENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKT_RKT0_:
+    #####:  463:std::string FormatForComparisonFailureMessage(const T1& value,
+        -:  464:                                              const T2& /* other_operand */) {
+    #####:  465:  return FormatForComparison<T1, T2>::Format(value);
+        -:  466:}
+------------------
 _ZN7testing8internal33FormatForComparisonFailureMessageINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_EES7_RKT_RKT0_:
     #####:  463:std::string FormatForComparisonFailureMessage(const T1& value,
         -:  464:                                              const T2& /* other_operand */) {
@@ -645,6 +670,11 @@ _ZN7testing8internal7PrintToImEEvRKT_PSo:
     #####:  492:}
 ------------------
 _ZN7testing8internal7PrintToIiEEvRKT_PSo:
+    #####:  490:void PrintTo(const T& value, ::std::ostream* os) {
+    #####:  491:  internal::PrintWithFallback(value, os);
+    #####:  492:}
+------------------
+_ZN7testing8internal7PrintToIW8LibItems10ActionTypeEEvRKT_PSo:
     #####:  490:void PrintTo(const T& value, ::std::ostream* os) {
     #####:  491:  internal::PrintWithFallback(value, os);
     #####:  492:}
@@ -1094,6 +1124,19 @@ _ZN7testing8internal16UniversalPrinterIiE5PrintERKiPSo:
     #####:  883:    PrintTo(value, os);
     #####:  884:  }
 ------------------
+_ZN7testing8internal16UniversalPrinterIW8LibItems10ActionTypeE5PrintERKS3_PSo:
+    #####:  874:  static void Print(const T& value, ::std::ostream* os) {
+        -:  875:    // By default, ::testing::internal::PrintTo() is used for printing
+        -:  876:    // the value.
+        -:  877:    //
+        -:  878:    // Thanks to Koenig look-up, if T is a class and has its own
+        -:  879:    // PrintTo() function defined in its namespace, that function will
+        -:  880:    // be visible here.  Since it is more specific than the generic ones
+        -:  881:    // in ::testing::internal, it will be picked by the compiler in the
+        -:  882:    // following statement - exactly what we want.
+    #####:  883:    PrintTo(value, os);
+    #####:  884:  }
+------------------
 _ZN7testing8internal16UniversalPrinterINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE5PrintERKS7_PSo:
     #####:  874:  static void Print(const T& value, ::std::ostream* os) {
         -:  875:    // By default, ::testing::internal::PrintTo() is used for printing
@@ -1310,6 +1353,11 @@ _ZN7testing8internal21UniversalTersePrinterIiE5PrintERKiPSo:
     #####: 1065:    UniversalPrint(value, os);
     #####: 1066:  }
 ------------------
+_ZN7testing8internal21UniversalTersePrinterIW8LibItems10ActionTypeE5PrintERKS3_PSo:
+    #####: 1064:  static void Print(const T& value, ::std::ostream* os) {
+    #####: 1065:    UniversalPrint(value, os);
+    #####: 1066:  }
+------------------
 _ZN7testing8internal21UniversalTersePrinterINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE5PrintERKS7_PSo:
     #####: 1064:  static void Print(const T& value, ::std::ostream* os) {
     #####: 1065:    UniversalPrint(value, os);
@@ -1470,6 +1518,14 @@ _ZN7testing8internal14UniversalPrintIiEEvRKT_PSo:
     #####: 1187:  UniversalPrinter<T1>::Print(value, os);
     #####: 1188:}
 ------------------
+_ZN7testing8internal14UniversalPrintIW8LibItems10ActionTypeEEvRKT_PSo:
+    #####: 1183:void UniversalPrint(const T& value, ::std::ostream* os) {
+        -: 1184:  // A workarond for the bug in VC++ 7.1 that prevents us from instantiating
+        -: 1185:  // UniversalPrinter with T directly.
+        -: 1186:  typedef T T1;
+    #####: 1187:  UniversalPrinter<T1>::Print(value, os);
+    #####: 1188:}
+------------------
 _ZN7testing8internal14UniversalPrintINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEEEvRKT_PSo:
     #####: 1183:void UniversalPrint(const T& value, ::std::ostream* os) {
         -: 1184:  // A workarond for the bug in VC++ 7.1 that prevents us from instantiating
@@ -1540,6 +1596,13 @@ _ZN7testing13PrintToStringImEENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcE
     #####: 1227:}
 ------------------
 _ZN7testing13PrintToStringIiEENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKT_:
+    #####: 1223:::std::string PrintToString(const T& value) {
+    #####: 1224:  ::std::stringstream ss;
+    #####: 1225:  internal::UniversalTersePrinter<T>::Print(value, &ss);
+    #####: 1226:  return ss.str();
+    #####: 1227:}
+------------------
+_ZN7testing13PrintToStringIW8LibItems10ActionTypeEENSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKT_:
     #####: 1223:::std::string PrintToString(const T& value) {
     #####: 1224:  ::std::stringstream ss;
     #####: 1225:  internal::UniversalTersePrinter<T>::Print(value, &ss);

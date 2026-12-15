@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/stl_iterator.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Iterators -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2001-2026 Free Software Foundation, Inc.
@@ -3025,7 +3025,7 @@
         -: 3021:    inline _Iterator
         -: 3022:    __niter_base(_Iterator __it)
         -: 3023:    _GLIBCXX_NOEXCEPT_IF(std::is_nothrow_copy_constructible<_Iterator>::value)
-       67: 3024:    { return __it; }
+       90: 3024:    { return __it; }
         -: 3025:
         -: 3026:  // Overload for _Safe_iterator needs to be declared before uses of
         -: 3027:  // std::__niter_base because we call it qualified so isn't found by ADL.

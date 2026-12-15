@@ -4,6 +4,21 @@
 
 import LibItems;
 
+TEST(LibManagerTests, TransactionTests) {
+    // Create object: 
+    std::string itemId = "A01";
+    std::string userId = "JS02";
+    std::string date = "2025-11-09";
+    ActionType actionType = ActionType::borrowItem;
+    Transaction newTransaction(itemId, userId, date, actionType);
+    
+    // Test object: 
+    EXPECT_EQ(newTransaction.getItemId(), itemId);
+    EXPECT_EQ(newTransaction.getUserId(), userId);
+    EXPECT_EQ(newTransaction.getDate(), date);
+    EXPECT_EQ(newTransaction.getType(), ActionType::borrowItem);
+}
+
 TEST(LibManagerTests, BookTests) {
 
     // Create object: Book

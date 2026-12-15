@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/stl_iterator_base_funcs.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Functions used by iterators -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2001-2026 Free Software Foundation, Inc.
@@ -186,7 +186,7 @@
         -:  182:      if constexpr (__detail::__promotable_iterator<_InputIterator>)
         -:  183:	{
         -:  184:	  if constexpr (random_access_iterator<_InputIterator>)
-       67:  185:	    return __last - __first;
+       90:  185:	    return __last - __first;
         -:  186:	  else
         -:  187:	    return std::__distance(std::move(__first), std::move(__last),
         -:  188:				   input_iterator_tag());

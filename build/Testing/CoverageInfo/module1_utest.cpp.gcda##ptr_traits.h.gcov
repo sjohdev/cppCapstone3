@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/ptr_traits.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Pointer Traits -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2011-2026 Free Software Foundation, Inc.
@@ -135,16 +135,16 @@
         -:  131:       *  @return `addressof(__r)`
         -:  132:      */
         -:  133:      static _GLIBCXX20_CONSTEXPR pointer
-      766:  134:      pointer_to(element_type& __r) noexcept
-      766:  135:      { return std::addressof(__r); }
+      940:  134:      pointer_to(element_type& __r) noexcept
+      940:  135:      { return std::addressof(__r); }
 ------------------
 _ZNSt19__ptr_traits_ptr_toIPKcS0_Lb0EE10pointer_toERS0_:
-      585:  134:      pointer_to(element_type& __r) noexcept
-      585:  135:      { return std::addressof(__r); }
+      707:  134:      pointer_to(element_type& __r) noexcept
+      707:  135:      { return std::addressof(__r); }
 ------------------
 _ZNSt19__ptr_traits_ptr_toIPccLb0EE10pointer_toERc:
-      181:  134:      pointer_to(element_type& __r) noexcept
-      181:  135:      { return std::addressof(__r); }
+      233:  134:      pointer_to(element_type& __r) noexcept
+      233:  135:      { return std::addressof(__r); }
 ------------------
         -:  136:    };
         -:  137:

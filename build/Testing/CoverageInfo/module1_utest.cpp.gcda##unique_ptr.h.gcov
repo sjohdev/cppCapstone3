@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/unique_ptr.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// unique_ptr implementation -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2008-2026 Free Software Foundation, Inc.
@@ -232,13 +232,13 @@ _ZNKSt14default_deleteIW8LibItems4ItemEclEPS1_:
         -:  187:      }
         -:  188:
         -:  189:      _GLIBCXX23_CONSTEXPR
-      53*:  190:      pointer&   _M_ptr() noexcept { return std::get<0>(_M_t); }
+      57*:  190:      pointer&   _M_ptr() noexcept { return std::get<0>(_M_t); }
 ------------------
 _ZNSt15__uniq_ptr_implIW8LibItems4BookSt14default_deleteIS1_EE6_M_ptrEv:
         8:  190:      pointer&   _M_ptr() noexcept { return std::get<0>(_M_t); }
 ------------------
 _ZNSt15__uniq_ptr_implINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt14default_deleteIS5_EE6_M_ptrEv:
-       39:  190:      pointer&   _M_ptr() noexcept { return std::get<0>(_M_t); }
+       43:  190:      pointer&   _M_ptr() noexcept { return std::get<0>(_M_t); }
 ------------------
 _ZNSt15__uniq_ptr_implINSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEESt14default_deleteIS5_EE6_M_ptrEv:
     #####:  190:      pointer&   _M_ptr() noexcept { return std::get<0>(_M_t); }
@@ -470,15 +470,15 @@ _ZNSt15__uniq_ptr_implIW8LibItems4ItemSt14default_deleteIS1_EE10_M_deleterEv:
         -:  399:#if __cplusplus > 202002L && __cpp_constexpr_dynamic_alloc
         -:  400:      constexpr
         -:  401:#endif
-      45*:  402:      ~unique_ptr() noexcept
+      49*:  402:      ~unique_ptr() noexcept
         -:  403:      {
         -:  404:	static_assert(__is_invocable<deleter_type&, pointer>::value,
         -:  405:		      "unique_ptr's deleter must be invocable with a pointer");
-      45*:  406:	auto& __ptr = _M_t._M_ptr();
-      45*:  407:	if (__ptr != nullptr)
+      49*:  406:	auto& __ptr = _M_t._M_ptr();
+      49*:  407:	if (__ptr != nullptr)
        4*:  408:	  get_deleter()(std::move(__ptr));
-      45*:  409:	__ptr = pointer();
-      45*:  410:      }
+      49*:  409:	__ptr = pointer();
+      49*:  410:      }
 ------------------
 _ZNSt10unique_ptrIW8LibItems4BookSt14default_deleteIS1_EED2Ev:
         2:  402:      ~unique_ptr() noexcept
@@ -492,15 +492,15 @@ _ZNSt10unique_ptrIW8LibItems4BookSt14default_deleteIS1_EED2Ev:
         2:  410:      }
 ------------------
 _ZNSt10unique_ptrINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt14default_deleteIS5_EED2Ev:
-       39:  402:      ~unique_ptr() noexcept
+       43:  402:      ~unique_ptr() noexcept
         -:  403:      {
         -:  404:	static_assert(__is_invocable<deleter_type&, pointer>::value,
         -:  405:		      "unique_ptr's deleter must be invocable with a pointer");
-       39:  406:	auto& __ptr = _M_t._M_ptr();
-       39:  407:	if (__ptr != nullptr)
+       43:  406:	auto& __ptr = _M_t._M_ptr();
+       43:  407:	if (__ptr != nullptr)
     #####:  408:	  get_deleter()(std::move(__ptr));
-       39:  409:	__ptr = pointer();
-       39:  410:      }
+       43:  409:	__ptr = pointer();
+       43:  410:      }
 ------------------
 _ZNSt10unique_ptrINSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEESt14default_deleteIS5_EED2Ev:
     #####:  402:      ~unique_ptr() noexcept

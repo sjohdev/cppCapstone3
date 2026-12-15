@@ -13,6 +13,26 @@ export module LibItems;
 
 using namespace std;
 
+export enum class ActionType { borrowItem, returnItem };
+
+export class Transaction {
+private: 
+    string itemId;
+    string userId;
+    string date;
+    ActionType actionType;
+public:
+    // Constructor: 
+    Transaction(string itemid, string userid, string date, ActionType type)
+     : itemId(itemid), userId(userid), date(date), actionType(type) {}
+     
+    // Getters: 
+    string getItemId() { return itemId; }
+    string getUserId() { return userId; }
+    string getDate() { return date; }
+    ActionType getType() { return actionType; }
+};
+
 export class Item {
 protected:
     // TODO: Add protected members

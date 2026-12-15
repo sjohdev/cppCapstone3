@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/basic_string.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Components for manipulating sequences of characters -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 1997-2026 Free Software Foundation, Inc.
@@ -140,9 +140,9 @@
         -:  136:
         -:  137:    private:
         -:  138:      static _GLIBCXX20_CONSTEXPR pointer
-      217:  139:      _S_allocate(_Char_alloc_type& __a, size_type __n)
+      262:  139:      _S_allocate(_Char_alloc_type& __a, size_type __n)
         -:  140:      {
-      217:  141:	pointer __p = _Alloc_traits::allocate(__a, __n);
+      262:  141:	pointer __p = _Alloc_traits::allocate(__a, __n);
         -:  142:#if __glibcxx_constexpr_string >= 201907L
         -:  143:	// std::char_traits begins the lifetime of characters,
         -:  144:	// but custom traits might not, so do it here.
@@ -152,7 +152,7 @@
         -:  148:	    for (size_type __i = 0; __i < __n; ++__i)
         -:  149:	      std::construct_at(__builtin_addressof(__p[__i]));
         -:  150:#endif
-      217:  151:	return __p;
+      262:  151:	return __p;
         -:  152:      }
         -:  153:
         -:  154:#ifdef __glibcxx_string_view // >= C++17
@@ -204,12 +204,12 @@
         -:  200:	: allocator_type(__a), _M_p(__dat) { }
         -:  201:#else
         -:  202:	_GLIBCXX20_CONSTEXPR
-       75:  203:	_Alloc_hider(pointer __dat, const _Alloc& __a)
-       75:  204:	: allocator_type(__a), _M_p(__dat) { }
+       98:  203:	_Alloc_hider(pointer __dat, const _Alloc& __a)
+       98:  204:	: allocator_type(__a), _M_p(__dat) { }
         -:  205:
         -:  206:	_GLIBCXX20_CONSTEXPR
-       72:  207:	_Alloc_hider(pointer __dat, _Alloc&& __a = _Alloc())
-       72:  208:	: allocator_type(std::move(__a)), _M_p(__dat) { }
+       91:  207:	_Alloc_hider(pointer __dat, _Alloc&& __a = _Alloc())
+       91:  208:	: allocator_type(std::move(__a)), _M_p(__dat) { }
         -:  209:#endif
         -:  210:
         -:  211:	pointer _M_p; // The actual data.
@@ -228,25 +228,25 @@
         -:  224:
         -:  225:      _GLIBCXX20_CONSTEXPR
         -:  226:      void
-      285:  227:      _M_data(pointer __p)
-      285:  228:      { _M_dataplus._M_p = __p; }
+      350:  227:      _M_data(pointer __p)
+      350:  228:      { _M_dataplus._M_p = __p; }
         -:  229:
         -:  230:      _GLIBCXX20_CONSTEXPR
         -:  231:      void
-      211:  232:      _M_length(size_type __length)
-      211:  233:      { _M_string_length = __length; }
+      263:  232:      _M_length(size_type __length)
+      263:  233:      { _M_string_length = __length; }
         -:  234:
         -:  235:      _GLIBCXX20_CONSTEXPR
         -:  236:      pointer
-     1195:  237:      _M_data() const
-     1195:  238:      { return _M_dataplus._M_p; }
+     1442:  237:      _M_data() const
+     1442:  238:      { return _M_dataplus._M_p; }
         -:  239:
         -:  240:      _GLIBCXX20_CONSTEXPR
         -:  241:      pointer
-      181:  242:      _M_local_data()
+      233:  242:      _M_local_data()
         -:  243:      {
         -:  244:#if __cplusplus >= 201103L
-      181:  245:	return std::pointer_traits<pointer>::pointer_to(*_M_local_buf);
+      233:  245:	return std::pointer_traits<pointer>::pointer_to(*_M_local_buf);
         -:  246:#else
         -:  247:	return pointer(_M_local_buf);
         -:  248:#endif
@@ -254,10 +254,10 @@
         -:  250:
         -:  251:      _GLIBCXX20_CONSTEXPR
         -:  252:      const_pointer
-      585:  253:      _M_local_data() const
+      707:  253:      _M_local_data() const
         -:  254:      {
         -:  255:#if __cplusplus >= 201103L
-      585:  256:	return std::pointer_traits<const_pointer>::pointer_to(*_M_local_buf);
+      707:  256:	return std::pointer_traits<const_pointer>::pointer_to(*_M_local_buf);
         -:  257:#else
         -:  258:	return const_pointer(_M_local_buf);
         -:  259:#endif
@@ -265,42 +265,42 @@
         -:  261:
         -:  262:      _GLIBCXX20_CONSTEXPR
         -:  263:      void
-      251:  264:      _M_capacity(size_type __capacity)
-      251:  265:      { _M_allocated_capacity = __capacity; }
+      306:  264:      _M_capacity(size_type __capacity)
+      306:  265:      { _M_allocated_capacity = __capacity; }
         -:  266:
         -:  267:      _GLIBCXX20_CONSTEXPR
         -:  268:      void
-      139:  269:      _M_set_length(size_type __n)
+      172:  269:      _M_set_length(size_type __n)
         -:  270:      {
-      139:  271:	traits_type::assign(_M_data()[__n], _CharT());
-      139:  272:	_M_length(__n);
-      139:  273:      }
+      172:  271:	traits_type::assign(_M_data()[__n], _CharT());
+      172:  272:	_M_length(__n);
+      172:  273:      }
         -:  274:
         -:  275:      _GLIBCXX20_CONSTEXPR
         -:  276:      bool
-      585:  277:      _M_is_local() const
+      707:  277:      _M_is_local() const
         -:  278:      {
-      585:  279:	if (_M_data() == _M_local_data())
+      707:  279:	if (_M_data() == _M_local_data())
         -:  280:	  {
-      487:  281:	    if (_M_string_length > _S_local_capacity)
+      599:  281:	    if (_M_string_length > _S_local_capacity)
     #####:  282:	      __builtin_unreachable();
-      487:  283:	    return true;
+      599:  283:	    return true;
         -:  284:	  }
-       98:  285:	return false;
+      108:  285:	return false;
         -:  286:      }
         -:  287:
         -:  288:      // Create & Destroy
         -:  289:      _GLIBCXX20_CONSTEXPR
         -:  290:      pointer
-      217:  291:      _M_create(size_type&, size_type);
+      262:  291:      _M_create(size_type&, size_type);
         -:  292:
         -:  293:      _GLIBCXX20_CONSTEXPR
         -:  294:      void
-      334:  295:      _M_dispose()
+      411:  295:      _M_dispose()
         -:  296:      {
-      334:  297:	if (!_M_is_local())
+      411:  297:	if (!_M_is_local())
        26:  298:	  _M_destroy(_M_allocated_capacity);
-      334:  299:      }
+      411:  299:      }
         -:  300:
         -:  301:      _GLIBCXX20_CONSTEXPR
         -:  302:      void
@@ -364,13 +364,13 @@
         -:  360:
         -:  361:      _GLIBCXX20_CONSTEXPR
         -:  362:      allocator_type&
-      277:  363:      _M_get_allocator()
-      277:  364:      { return _M_dataplus; }
+      332:  363:      _M_get_allocator()
+      332:  364:      { return _M_dataplus; }
         -:  365:
         -:  366:      _GLIBCXX20_CONSTEXPR
         -:  367:      const allocator_type&
-       46:  368:      _M_get_allocator() const
-       46:  369:      { return _M_dataplus; }
+       55:  368:      _M_get_allocator() const
+       55:  369:      { return _M_dataplus; }
         -:  370:
         -:  371:      // Ensure that _M_local_buf is the active member of the union.
         -:  372:      __attribute__((__always_inline__))
@@ -383,7 +383,7 @@
         -:  379:	  for (size_type __i = 0; __i <= _S_local_capacity; ++__i)
         -:  380:	    _M_local_buf[__i] = _CharT();
         -:  381:#endif
-      85*:  382:      }
+     149*:  382:      }
         -:  383:
         -:  384:      __attribute__((__always_inline__))
         -:  385:      _GLIBCXX14_CONSTEXPR
@@ -393,7 +393,7 @@
         -:  389:#if __cpp_lib_is_constant_evaluated
         -:  390:	_M_init_local_buf();
         -:  391:#endif
-       34:  392:	return _M_local_data();
+       44:  392:	return _M_local_data();
         -:  393:      }
         -:  394:
         -:  395:    private:
@@ -453,13 +453,13 @@
         -:  449:      // traits_type::copy/move/assign.
         -:  450:      _GLIBCXX20_CONSTEXPR
         -:  451:      static void
-      322:  452:      _S_copy(_CharT* __d, const _CharT* __s, size_type __n)
+      389:  452:      _S_copy(_CharT* __d, const _CharT* __s, size_type __n)
         -:  453:      {
-      322:  454:	if (__n == 1)
-      179:  455:	  traits_type::assign(*__d, *__s);
+      389:  454:	if (__n == 1)
+      214:  455:	  traits_type::assign(*__d, *__s);
         -:  456:	else
-      143:  457:	  traits_type::copy(__d, __s, __n);
-      322:  458:      }
+      175:  457:	  traits_type::copy(__d, __s, __n);
+      389:  458:      }
         -:  459:
         -:  460:      _GLIBCXX20_CONSTEXPR
         -:  461:      static void
@@ -488,13 +488,13 @@
         -:  484:      template<class _Iterator>
         -:  485:	_GLIBCXX20_CONSTEXPR
         -:  486:        static void
-       67:  487:        _S_copy_chars(_CharT* __p, _Iterator __k1, _Iterator __k2)
+       90:  487:        _S_copy_chars(_CharT* __p, _Iterator __k1, _Iterator __k2)
         -:  488:        {
         -:  489:#if __cplusplus >= 201103L
         -:  490:	  using _IterBase = decltype(std::__niter_base(__k1));
         -:  491:	  if constexpr (__or_<is_same<_IterBase, _CharT*>,
         -:  492:			      is_same<_IterBase, const _CharT*>>::value)
-      134:  493:	    _S_copy(__p, std::__niter_base(__k1), __k2 - __k1);
+      180:  493:	    _S_copy(__p, std::__niter_base(__k1), __k2 - __k1);
         -:  494:#if __cpp_lib_concepts
         -:  495:	  else if constexpr (requires {
         -:  496:			       requires contiguous_iterator<_Iterator>;
@@ -511,7 +511,7 @@
         -:  507:#endif
         -:  508:	  for (; __k1 != __k2; ++__k1, (void)++__p)
         -:  509:	    traits_type::assign(*__p, static_cast<_CharT>(*__k1));
-       67:  510:	}
+       90:  510:	}
         -:  511:#pragma GCC diagnostic pop
         -:  512:
         -:  513:#if __cplusplus < 201103L || defined _GLIBCXX_DEFINING_STRING_INSTANTIATIONS
@@ -618,12 +618,12 @@
         -:  614:       *  @param  __str  Source string.
         -:  615:       */
         -:  616:      _GLIBCXX20_CONSTEXPR
-        -:  617:      basic_string(const basic_string& __str)
-        -:  618:      : _M_dataplus(_M_local_data(),
-        -:  619:		    _Alloc_traits::_S_select_on_copy(__str._M_get_allocator()))
+       47:  617:      basic_string(const basic_string& __str)
+       47:  618:      : _M_dataplus(_M_local_data(),
+       47:  619:		    _Alloc_traits::_S_select_on_copy(__str._M_get_allocator()))
         -:  620:      {
-        -:  621:	_M_construct<true>(__str._M_data(), __str.length());
-        -:  622:      }
+       47:  621:	_M_construct<true>(__str._M_data(), __str.length());
+    =====:  622:      }
         -:  623:
         -:  624:      // _GLIBCXX_RESOLVE_LIB_DEFECTS
         -:  625:      // 2583. no way to supply an allocator for basic_string(str, pos)
@@ -731,16 +731,16 @@
         -:  727:      template<typename = _RequireAllocator<_Alloc>>
         -:  728:#endif
         -:  729:      _GLIBCXX20_CONSTEXPR
-       67:  730:      basic_string(const _CharT* __s, const _Alloc& __a = _Alloc())
-       67:  731:      : _M_dataplus(_M_local_data(), __a)
+       90:  730:      basic_string(const _CharT* __s, const _Alloc& __a = _Alloc())
+       90:  731:      : _M_dataplus(_M_local_data(), __a)
         -:  732:      {
         -:  733:	// NB: Not required, but considered best practice.
-       67:  734:	if (__s == 0)
+       90:  734:	if (__s == 0)
     #####:  735:	  std::__throw_logic_error(__N("basic_string: "
         -:  736:				       "construction from null is not valid"));
-       67:  737:	const _CharT* __end = __s + traits_type::length(__s);
-       67:  738:	_M_construct(__s, __end, forward_iterator_tag());
-       67:  739:      }
+       90:  737:	const _CharT* __end = __s + traits_type::length(__s);
+       90:  738:	_M_construct(__s, __end, forward_iterator_tag());
+       90:  739:      }
         -:  740:
         -:  741:      /**
         -:  742:       *  @brief  Construct string as multiple characters.
@@ -767,10 +767,10 @@
         -:  763:       *  @a __str is a valid, but unspecified string.
         -:  764:       */
         -:  765:      _GLIBCXX20_CONSTEXPR
-       34:  766:      basic_string(basic_string&& __str) noexcept
-       68:  767:      : _M_dataplus(_M_local_data(), std::move(__str._M_get_allocator()))
+       44:  766:      basic_string(basic_string&& __str) noexcept
+       88:  767:      : _M_dataplus(_M_local_data(), std::move(__str._M_get_allocator()))
         -:  768:      {
-       34:  769:	if (__str._M_is_local())
+       44:  769:	if (__str._M_is_local())
         -:  770:	  {
         -:  771:	    _M_init_local_buf();
     #####:  772:	    traits_type::copy(_M_local_buf, __str._M_local_buf,
@@ -778,16 +778,16 @@
         -:  774:	  }
         -:  775:	else
         -:  776:	  {
-       34:  777:	    _M_data(__str._M_data());
-       34:  778:	    _M_capacity(__str._M_allocated_capacity);
+       44:  777:	    _M_data(__str._M_data());
+       44:  778:	    _M_capacity(__str._M_allocated_capacity);
         -:  779:	  }
         -:  780:
         -:  781:	// Must use _M_length() here not _M_set_length() because
         -:  782:	// basic_stringbuf relies on writing into unallocated capacity so
         -:  783:	// we mess up the contents if we put a '\0' in the string.
-       34:  784:	_M_length(__str.length());
-       34:  785:	__str._M_data(__str._M_use_local_data());
-       34:  786:	__str._M_set_length(0);
+       44:  784:	_M_length(__str.length());
+       44:  785:	__str._M_data(__str._M_use_local_data());
+       44:  786:	__str._M_set_length(0);
         -:  787:      }
         -:  788:
         -:  789:#if __glibcxx_containers_ranges // C++ >= 23
@@ -920,8 +920,8 @@
         -:  916:       *  @brief  Destroy the string instance.
         -:  917:       */
         -:  918:      _GLIBCXX20_CONSTEXPR
-      147:  919:      ~basic_string()
-      147:  920:      { _M_dispose(); }
+      189:  919:      ~basic_string()
+      189:  920:      { _M_dispose(); }
         -:  921:
         -:  922:      /**
         -:  923:       *  @brief  Assign the value of @a str to this string.
@@ -1188,30 +1188,30 @@
         -: 1184:      ///  null-termination.
         -: 1185:      _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
         -: 1186:      size_type
-      434: 1187:      size() const _GLIBCXX_NOEXCEPT
+      497: 1187:      size() const _GLIBCXX_NOEXCEPT
         -: 1188:      {
-      434: 1189:	size_type __sz = _M_string_length;
-      434: 1190:	if (__sz > max_size ())
+      497: 1189:	size_type __sz = _M_string_length;
+      497: 1190:	if (__sz > max_size ())
     #####: 1191:	  __builtin_unreachable();
-      434: 1192:	return __sz;
+      497: 1192:	return __sz;
         -: 1193:      }
         -: 1194:
         -: 1195:      ///  Returns the number of characters in the string, not including any
         -: 1196:      ///  null-termination.
         -: 1197:      _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
         -: 1198:      size_type
-      267: 1199:      length() const _GLIBCXX_NOEXCEPT
-      267: 1200:      { return size(); }
+      321: 1199:      length() const _GLIBCXX_NOEXCEPT
+      321: 1200:      { return size(); }
         -: 1201:
         -: 1202:      ///  Returns the size() of the largest possible %string.
         -: 1203:      _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
         -: 1204:      size_type
-      913: 1205:      max_size() const _GLIBCXX_NOEXCEPT
+     1056: 1205:      max_size() const _GLIBCXX_NOEXCEPT
         -: 1206:      {
-      913: 1207:	const size_t __diffmax
+     1056: 1207:	const size_t __diffmax
         -: 1208:	  = __gnu_cxx::__numeric_traits<ptrdiff_t>::__max / sizeof(_CharT);
-      913: 1209:	const size_t __allocmax = _Alloc_traits::max_size(_M_get_allocator());
-      913: 1210:	return (std::min)(__diffmax, __allocmax) - 1;
+     1056: 1209:	const size_t __allocmax = _Alloc_traits::max_size(_M_get_allocator());
+     1056: 1210:	return (std::min)(__diffmax, __allocmax) - 1;
         -: 1211:      }
         -: 1212:
         -: 1213:      /**
@@ -1302,13 +1302,13 @@
         -: 1298:       */
         -: 1299:      _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
         -: 1300:      size_type
-      217: 1301:      capacity() const _GLIBCXX_NOEXCEPT
+      252: 1301:      capacity() const _GLIBCXX_NOEXCEPT
         -: 1302:      {
-      217: 1303:	size_t __sz = _M_is_local() ? size_type(_S_local_capacity)
+      252: 1303:	size_t __sz = _M_is_local() ? size_type(_S_local_capacity)
         -: 1304:				     : _M_allocated_capacity;
-     217*: 1305:	if (__sz < _S_local_capacity || __sz > max_size ())
+     252*: 1305:	if (__sz < _S_local_capacity || __sz > max_size ())
     #####: 1306:	  __builtin_unreachable();
-      217: 1307:	return __sz;
+      252: 1307:	return __sz;
         -: 1308:      }
         -: 1309:
         -: 1310:      /**
@@ -1330,7 +1330,7 @@
         -: 1326:       */
         -: 1327:      _GLIBCXX20_CONSTEXPR
         -: 1328:      void
-      179: 1329:      reserve(size_type __res_arg);
+      214: 1329:      reserve(size_type __res_arg);
         -: 1330:
         -: 1331:      /**
         -: 1332:       *  Equivalent to shrink_to_fit().
@@ -2911,8 +2911,8 @@
         -: 2907:      */
         -: 2908:      _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
         -: 2909:      const _CharT*
-       45: 2910:      data() const _GLIBCXX_NOEXCEPT
-       45: 2911:      { return _M_data(); }
+       51: 2910:      data() const _GLIBCXX_NOEXCEPT
+       51: 2911:      { return _M_data(); }
         -: 2912:
         -: 2913:#if __cplusplus >= 201703L
         -: 2914:      /**
@@ -4101,12 +4101,12 @@
         -: 4097:  template<typename _CharT, typename _Traits, typename _Alloc>
         -: 4098:    _GLIBCXX_NODISCARD _GLIBCXX20_CONSTEXPR
         -: 4099:    inline bool
-       15: 4100:    operator==(const basic_string<_CharT, _Traits, _Alloc>& __lhs,
+       18: 4100:    operator==(const basic_string<_CharT, _Traits, _Alloc>& __lhs,
         -: 4101:	       const basic_string<_CharT, _Traits, _Alloc>& __rhs)
         -: 4102:    _GLIBCXX_NOEXCEPT
         -: 4103:    {
-       15: 4104:      return __lhs.size() == __rhs.size()
-       15: 4105:	       && !_Traits::compare(__lhs.data(), __rhs.data(), __lhs.size());
+       18: 4104:      return __lhs.size() == __rhs.size()
+       18: 4105:	       && !_Traits::compare(__lhs.data(), __rhs.data(), __lhs.size());
         -: 4106:    }
         -: 4107:
         -: 4108:  /**

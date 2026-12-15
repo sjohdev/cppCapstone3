@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Site BuildName="Linux-c++"
-	BuildStamp="20261214-2253-Experimental"
+	BuildStamp="20261215-0017-Experimental"
 	Name="lv426"
 	Generator="ctest-4.3.0"
 	CompilerName="/usr/bin/c++"
@@ -22,29 +22,29 @@
 	TotalVirtualMemory="3783"
 	TotalPhysicalMemory="3784"
 	LogicalProcessorsPerPhysical="2"
-	ProcessorClockFrequency="1297.96"
+	ProcessorClockFrequency="1575.06"
 	>
 	<Coverage>
-		<StartDateTime>Dec 14 23:53 CET</StartDateTime>
-		<StartTime>1797288814</StartTime>
+		<StartDateTime>Dec 15 01:17 CET</StartDateTime>
+		<StartTime>1797293835</StartTime>
 		<File Name="module1.cppm" FullPath="./module1.cppm" Covered="true">
-			<LOCTested>101</LOCTested>
+			<LOCTested>107</LOCTested>
 			<LOCUnTested>3</LOCUnTested>
-			<PercentCoverage>97.12</PercentCoverage>
-			<CoverageMetric>0.97</CoverageMetric>
+			<PercentCoverage>97.27</PercentCoverage>
+			<CoverageMetric>0.98</CoverageMetric>
 		</File>
 		<File Name="module1_utest.cpp" FullPath="./tests/module1_utest.cpp" Covered="true">
-			<LOCTested>125</LOCTested>
+			<LOCTested>136</LOCTested>
 			<LOCUnTested>0</LOCUnTested>
 			<PercentCoverage>100.00</PercentCoverage>
 			<CoverageMetric>1.00</CoverageMetric>
 		</File>
-		<LOCTested>226</LOCTested>
+		<LOCTested>243</LOCTested>
 		<LOCUntested>3</LOCUntested>
-		<LOC>229</LOC>
-		<PercentCoverage>98.69</PercentCoverage>
-		<EndDateTime>Dec 14 23:53 CET</EndDateTime>
-		<EndTime>1797288814</EndTime>
+		<LOC>246</LOC>
+		<PercentCoverage>98.78</PercentCoverage>
+		<EndDateTime>Dec 15 01:17 CET</EndDateTime>
+		<EndTime>1797293835</EndTime>
 		<ElapsedMinutes>0</ElapsedMinutes>
 	</Coverage>
 </Site>

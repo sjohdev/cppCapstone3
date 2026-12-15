@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/ext/alloc_traits.h
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Allocator traits -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 2011-2026 Free Software Foundation, Inc.
@@ -101,7 +101,7 @@
         -:   97:
         -:   98:    [[__gnu__::__always_inline__]]
         -:   99:    static constexpr _Alloc _S_select_on_copy(const _Alloc& __a)
-        8:  100:    { return _Base_type::select_on_container_copy_construction(__a); }
+       55:  100:    { return _Base_type::select_on_container_copy_construction(__a); }
         -:  101:
         -:  102:    [[__gnu__::__always_inline__]]
         -:  103:    static _GLIBCXX14_CONSTEXPR void _S_on_swap(_Alloc& __a, _Alloc& __b)

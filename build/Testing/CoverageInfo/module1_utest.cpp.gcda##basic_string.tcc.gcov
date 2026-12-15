@@ -1,7 +1,7 @@
         -:    0:Source:/usr/include/c++/16/bits/basic_string.tcc
         -:    0:Graph:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcno
         -:    0:Data:/home/badblob/coding/cppdev/cppCapstone3/build/CMakeFiles/unit_tests.dir/tests/module1_utest.cpp.gcda
-        -:    0:Runs:5
+        -:    0:Runs:6
         -:    1:// Components for manipulating sequences of characters -*- C++ -*-
         -:    2:
         -:    3:// Copyright (C) 1997-2026 Free Software Foundation, Inc.
@@ -149,13 +149,13 @@
         -:  145:    {
         -:  146:      // _GLIBCXX_RESOLVE_LIB_DEFECTS
         -:  147:      // 83.  String::npos vs. string::max_size()
-      217:  148:      if (__capacity > max_size())
+      262:  148:      if (__capacity > max_size())
     #####:  149:	std::__throw_length_error(__N("basic_string::_M_create"));
         -:  150:
         -:  151:      // The below implements an exponential growth policy, necessary to
         -:  152:      // meet amortized linear time requirements of the library: see
         -:  153:      // http://gcc.gnu.org/ml/libstdc++/2001-07/msg00085.html.
-      217:  154:      if (__capacity > __old_capacity && __capacity < 2 * __old_capacity)
+      262:  154:      if (__capacity > __old_capacity && __capacity < 2 * __old_capacity)
         -:  155:	{
        15:  156:	  __capacity = 2 * __old_capacity;
         -:  157:	  // Never allocate a string bigger than max_size.
@@ -165,7 +165,7 @@
         -:  161:
         -:  162:      // NB: Need an array of char_type[__capacity], plus a terminating
         -:  163:      // null char_type() element.
-      217:  164:      return _S_allocate(_M_get_allocator(), __capacity + 1);
+      262:  164:      return _S_allocate(_M_get_allocator(), __capacity + 1);
         -:  165:    }
         -:  166:
         -:  167:  // NB: This is the special case for Input Iterators, used in
@@ -228,16 +228,16 @@
         -:  224:    template<typename _InIterator>
         -:  225:      _GLIBCXX20_CONSTEXPR
         -:  226:      void
-       67:  227:      basic_string<_CharT, _Traits, _Alloc>::
+       90:  227:      basic_string<_CharT, _Traits, _Alloc>::
         -:  228:      _M_construct(_InIterator __beg, _InIterator __end,
         -:  229:		   std::forward_iterator_tag)
         -:  230:      {
-       67:  231:	size_type __dnew = static_cast<size_type>(std::distance(__beg, __end));
+       90:  231:	size_type __dnew = static_cast<size_type>(std::distance(__beg, __end));
         -:  232:
-       67:  233:	if (__dnew > size_type(_S_local_capacity))
+       90:  233:	if (__dnew > size_type(_S_local_capacity))
         -:  234:	  {
-       24:  235:	    _M_data(_M_create(__dnew, size_type(0)));
-       24:  236:	    _M_capacity(__dnew);
+       34:  235:	    _M_data(_M_create(__dnew, size_type(0)));
+       34:  236:	    _M_capacity(__dnew);
         -:  237:	  }
         -:  238:	else
         -:  239:	  _M_init_local_buf();
@@ -246,20 +246,20 @@
         -:  242:	struct _Guard
         -:  243:	{
         -:  244:	  _GLIBCXX20_CONSTEXPR
-       67:  245:	  explicit _Guard(basic_string* __s) : _M_guarded(__s) { }
+       90:  245:	  explicit _Guard(basic_string* __s) : _M_guarded(__s) { }
         -:  246:
         -:  247:	  _GLIBCXX20_CONSTEXPR
-      67*:  248:	  ~_Guard() { if (_M_guarded) _M_guarded->_M_dispose(); }
+      90*:  248:	  ~_Guard() { if (_M_guarded) _M_guarded->_M_dispose(); }
         -:  249:
         -:  250:	  basic_string* _M_guarded;
-       67:  251:	} __guard(this);
+       90:  251:	} __guard(this);
         -:  252:
-       67:  253:	this->_S_copy_chars(_M_data(), __beg, __end);
+       90:  253:	this->_S_copy_chars(_M_data(), __beg, __end);
         -:  254:
-       67:  255:	__guard._M_guarded = 0;
+       90:  255:	__guard._M_guarded = 0;
         -:  256:
-       67:  257:	_M_set_length(__dnew);
-       67:  258:      }
+       90:  257:	_M_set_length(__dnew);
+       90:  258:      }
         -:  259:
         -:  260:  template<typename _CharT, typename _Traits, typename _Alloc>
         -:  261:    _GLIBCXX20_CONSTEXPR
@@ -287,24 +287,24 @@
         -:  283:    template<bool _Terminated>
         -:  284:    _GLIBCXX20_CONSTEXPR 
         -:  285:    void
-        -:  286:    basic_string<_CharT, _Traits, _Alloc>::
+       47:  286:    basic_string<_CharT, _Traits, _Alloc>::
         -:  287:    _M_construct(const _CharT* __str, size_type __n)
         -:  288:    {
-        -:  289:      if (__n > size_type(_S_local_capacity))
+       47:  289:      if (__n > size_type(_S_local_capacity))
         -:  290:	{
-        -:  291:	  _M_data(_M_create(__n, size_type(0)));
-        -:  292:	  _M_capacity(__n);
+        6:  291:	  _M_data(_M_create(__n, size_type(0)));
+        6:  292:	  _M_capacity(__n);
         -:  293:	}
         -:  294:      else
         -:  295:	_M_init_local_buf();
         -:  296:
         -:  297:      if (__n || _Terminated)
-        -:  298:	this->_S_copy(_M_data(), __str, __n + _Terminated);
+       47:  298:	this->_S_copy(_M_data(), __str, __n + _Terminated);
         -:  299:
-        -:  300:      _M_length(__n);
+       47:  300:      _M_length(__n);
         -:  301:      if (!_Terminated)
         -:  302:	traits_type::assign(_M_data()[__n], _CharT());
-        -:  303:    }
+       47:  303:    }
         -:  304:
         -:  305:#if __cplusplus >= 202302L
         -:  306:  template<typename _CharT, typename _Traits, typename _Alloc>
@@ -371,19 +371,19 @@
         -:  367:    basic_string<_CharT, _Traits, _Alloc>::
         -:  368:    reserve(size_type __res)
         -:  369:    {
-      179:  370:      const size_type __capacity = capacity();
+      214:  370:      const size_type __capacity = capacity();
         -:  371:      // _GLIBCXX_RESOLVE_LIB_DEFECTS
         -:  372:      // 2968. Inconsistencies between basic_string reserve and
         -:  373:      // vector/unordered_map/unordered_set reserve functions
         -:  374:      // P0966 reserve should not shrink
-      179:  375:      if (__res <= __capacity)
+      214:  375:      if (__res <= __capacity)
     #####:  376:	return;
         -:  377:
-      179:  378:      pointer __tmp = _M_create(__res, __capacity);
-      179:  379:      this->_S_copy(__tmp, _M_data(), length() + 1);
-      179:  380:      _M_dispose();
-      179:  381:      _M_data(__tmp);
-      179:  382:      _M_capacity(__res);
+      214:  378:      pointer __tmp = _M_create(__res, __capacity);
+      214:  379:      this->_S_copy(__tmp, _M_data(), length() + 1);
+      214:  380:      _M_dispose();
+      214:  381:      _M_data(__tmp);
+      214:  382:      _M_capacity(__res);
         -:  383:    }
         -:  384:
         -:  385:  template<typename _CharT, typename _Traits, typename _Alloc>
